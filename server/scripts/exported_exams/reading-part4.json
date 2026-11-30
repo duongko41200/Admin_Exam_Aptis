@@ -131,6 +131,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "697cc3476d2610a5acfd7b90"
       },
       "skill": "READING",
@@ -138,7 +139,7 @@
       "id": "69ce8f13650c2c0a4a1a6fcf"
     },
     "createdAt": "2026-01-01T02:13:01.789Z",
-    "updatedAt": "2026-10-13T03:49:48.541Z",
+    "updatedAt": "2026-11-30T08:32:28.692Z",
     "__v": 0
   },
   {
@@ -273,6 +274,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "697cc2ff6d2610a5acfd7aae"
       },
       "skill": "READING",
@@ -280,7 +282,7 @@
       "id": "69ce8f13650c2c0a4a1a6fdf"
     },
     "createdAt": "2026-01-01T02:59:33.124Z",
-    "updatedAt": "2026-10-13T03:49:48.591Z",
+    "updatedAt": "2026-11-30T08:32:28.740Z",
     "__v": 0
   },
   {
@@ -415,6 +417,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1323827e8fed251495eea"
       },
       "skill": "READING",
@@ -422,7 +425,7 @@
       "id": "69ce8f13650c2c0a4a1a6fef"
     },
     "createdAt": "2026-01-11T02:52:30.280Z",
-    "updatedAt": "2026-10-13T03:49:48.643Z",
+    "updatedAt": "2026-11-30T08:32:28.791Z",
     "__v": 0
   },
   {
@@ -557,6 +560,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1328727e8fed251496015"
       },
       "skill": "READING",
@@ -564,7 +568,7 @@
       "id": "69ce8f13650c2c0a4a1a6fff"
     },
     "createdAt": "2026-01-11T08:48:17.797Z",
-    "updatedAt": "2026-10-13T03:49:48.695Z",
+    "updatedAt": "2026-11-30T08:32:28.836Z",
     "__v": 0
   },
   {
@@ -699,6 +703,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b132bf27e8fed2514960ba"
       },
       "skill": "READING",
@@ -706,7 +711,7 @@
       "id": "69ce8f13650c2c0a4a1a700f"
     },
     "createdAt": "2026-01-11T08:53:39.906Z",
-    "updatedAt": "2026-10-13T03:49:48.745Z",
+    "updatedAt": "2026-11-30T08:32:28.882Z",
     "__v": 0
   },
   {
@@ -841,6 +846,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1333327e8fed25149615f"
       },
       "skill": "READING",
@@ -848,7 +854,7 @@
       "id": "69ce8f13650c2c0a4a1a701f"
     },
     "createdAt": "2026-01-11T09:00:51.824Z",
-    "updatedAt": "2026-10-13T03:49:48.795Z",
+    "updatedAt": "2026-11-30T08:32:28.929Z",
     "__v": 0
   },
   {
@@ -983,6 +989,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1337927e8fed251496322"
       },
       "skill": "READING",
@@ -990,7 +997,7 @@
       "id": "69ce8f13650c2c0a4a1a702f"
     },
     "createdAt": "2026-01-11T09:07:47.203Z",
-    "updatedAt": "2026-10-13T03:49:48.845Z",
+    "updatedAt": "2026-11-30T08:32:28.978Z",
     "__v": 0
   },
   {
@@ -1125,6 +1132,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b133af27e8fed2514963ec"
       },
       "skill": "READING",
@@ -1132,7 +1140,7 @@
       "id": "69ce8f13650c2c0a4a1a703f"
     },
     "createdAt": "2026-01-11T09:32:33.667Z",
-    "updatedAt": "2026-10-13T03:49:48.895Z",
+    "updatedAt": "2026-11-30T08:32:29.023Z",
     "__v": 0
   },
   {
@@ -1267,6 +1275,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b133cc27e8fed251496498"
       },
       "skill": "READING",
@@ -1274,7 +1283,7 @@
       "id": "69ce8f13650c2c0a4a1a704f"
     },
     "createdAt": "2026-01-11T09:39:51.306Z",
-    "updatedAt": "2026-10-13T03:49:48.945Z",
+    "updatedAt": "2026-11-30T08:32:29.068Z",
     "__v": 0
   },
   {
@@ -1409,6 +1418,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b133e227e8fed25149651b"
       },
       "skill": "READING",
@@ -1416,7 +1426,7 @@
       "id": "69ce8f13650c2c0a4a1a705f"
     },
     "createdAt": "2026-01-11T09:43:44.105Z",
-    "updatedAt": "2026-10-13T03:49:48.996Z",
+    "updatedAt": "2026-11-30T08:32:29.113Z",
     "__v": 0
   },
   {
@@ -1551,6 +1561,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b133f927e8fed25149659e"
       },
       "skill": "READING",
@@ -1558,7 +1569,7 @@
       "id": "69ce8f13650c2c0a4a1a706f"
     },
     "createdAt": "2026-01-11T09:48:38.824Z",
-    "updatedAt": "2026-10-13T03:49:49.049Z",
+    "updatedAt": "2026-11-30T08:32:29.158Z",
     "__v": 0
   },
   {
@@ -1693,6 +1704,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1342027e8fed251496631"
       },
       "skill": "READING",
@@ -1700,7 +1712,7 @@
       "id": "69ce8f13650c2c0a4a1a707f"
     },
     "createdAt": "2026-01-11T09:52:18.585Z",
-    "updatedAt": "2026-10-13T03:49:49.101Z",
+    "updatedAt": "2026-11-30T08:32:29.204Z",
     "__v": 0
   },
   {
@@ -1835,6 +1847,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "697cc9486d2610a5acfd8b30"
       },
       "skill": "READING",
@@ -1842,7 +1855,7 @@
       "id": "69ce8f13650c2c0a4a1a708f"
     },
     "createdAt": "2026-01-11T15:24:51.979Z",
-    "updatedAt": "2026-10-13T03:49:49.155Z",
+    "updatedAt": "2026-11-30T08:32:29.250Z",
     "__v": 0
   },
   {
@@ -1977,6 +1990,7 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "697cc91e6d2610a5acfd89e9"
       },
       "skill": "READING",
@@ -1984,7 +1998,7 @@
       "id": "69ce8f13650c2c0a4a1a709f"
     },
     "createdAt": "2026-01-30T09:10:51.114Z",
-    "updatedAt": "2026-10-13T03:49:49.209Z",
+    "updatedAt": "2026-11-30T08:32:29.296Z",
     "__v": 0
   },
   {
@@ -2121,13 +2135,14 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1334b27e8fed251496214"
       },
       "skill": "READING",
       "description": null,
       "id": "69ce8f13650c2c0a4a1a70af"
     },
-    "updatedAt": "2026-10-13T03:49:49.262Z"
+    "updatedAt": "2026-11-30T08:32:29.342Z"
   },
   {
     "_id": "697cc8bf6d2610a5acfd84f1",
@@ -2263,12 +2278,156 @@
         "isExample": false,
         "questionPart": "FOUR",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1346127e8fed251496749"
       },
       "skill": "READING",
       "description": null,
       "id": "69ce8f13650c2c0a4a1a70bf"
     },
-    "updatedAt": "2026-10-13T03:49:49.313Z"
+    "updatedAt": "2026-11-30T08:32:29.388Z"
+  },
+  {
+    "_id": "6b0d40d86ecf97ba4a591aed",
+    "data": {
+      "title": "Responsible travel",
+      "timeToDo": 35,
+      "questions": {
+        "questionTitle": "Responsible travel",
+        "content": "<p><strong style=\"color: rgb(0, 0, 0);\">1.</strong><span style=\"color: rgb(92, 92, 92);\"> During the holidays, families would often travel to famous places in the city and visit well-known tourist attractions. They took photographs of the same monuments as everyone else and spent most of their time in large hotels. The aim was simply to see as many famous places as possible in a short time.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">2.</strong><span style=\"color: rgb(92, 92, 92);\"> Over the last few decades, however, travellers have become increasingly aware that mass tourism can damage the places they visit. Crowded beaches, polluted rivers and disappearing wildlife made people ask whether their holidays were doing more harm than good. Out of these concerns, a new idea was born: ecotourism.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">3.</strong><span style=\"color: rgb(92, 92, 92);\"> Ecotourism can be described as travel to natural areas that protects the environment and supports the well-being of local people. Rather than building large resorts, ecotourism projects use small, low-impact accommodation, limit the number of visitors, and educate tourists about the landscapes and wildlife around them.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">4.</strong><span style=\"color: rgb(92, 92, 92);\"> One of the biggest attractions of ecotourism is the chance to meet local communities in a more genuine way. Instead of watching staged performances, visitors may stay with families, eat home-cooked food and learn traditional skills. Many travellers say these experiences are far more memorable than any famous monument.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">5.</strong><span style=\"color: rgb(92, 92, 92);\"> Ecotourism also has clear economic benefits. Because visitors spend their money on local guides, family-run guesthouses and handmade products, more of the income stays in the area. This gives communities a strong reason to protect the forests, coasts and animals that bring tourists there in the first place.</span></p><p><strong style=\"color: rgb(0, 0, 0);\">6.</strong><span style=\"color: rgb(92, 92, 92);\"> The travel industry has started to respond to these changes. Tour operators now advertise smaller group sizes, carbon-neutral transport and partnerships with local organisations. Some companies have even stopped offering trips to places that are already overcrowded.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">7.</strong><span style=\"color: rgb(92, 92, 92);\"> Governments are changing their approach as well, introducing protected areas and stricter rules for developers. Even so, many experts remain worried. As the number of visitors keeps rising, they fear that some fragile natural landscapes may prove almost impossible to protect.</span></p><p><br></p><p><br></p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "numberOrder": null,
+            "content": "A traditional approach to holidays",
+            "_id": "6b0d40d86ecf97ba4a591aef",
+            "id": "6b0d40d86ecf97ba4a591af0"
+          },
+          {
+            "numberOrder": null,
+            "content": "Rising awareness of environmental damage",
+            "_id": "6b0d40d86ecf97ba4a591af1",
+            "id": "6b0d40d86ecf97ba4a591af2"
+          },
+          {
+            "numberOrder": null,
+            "content": "Defining a new kind of travel",
+            "_id": "6b0d40d86ecf97ba4a591af3",
+            "id": "6b0d40d86ecf97ba4a591af4"
+          },
+          {
+            "numberOrder": null,
+            "content": "Authentic contact with local people",
+            "_id": "6b0d40d86ecf97ba4a591af5",
+            "id": "6b0d40d86ecf97ba4a591af6"
+          },
+          {
+            "numberOrder": null,
+            "content": "Keeping money within the community",
+            "_id": "6b0d40d86ecf97ba4a591af7",
+            "id": "6b0d40d86ecf97ba4a591af8"
+          },
+          {
+            "numberOrder": null,
+            "content": "How tour companies are adapting",
+            "_id": "6b0d40d86ecf97ba4a591af9",
+            "id": "6b0d40d86ecf97ba4a591afa"
+          },
+          {
+            "numberOrder": null,
+            "content": "Official action and remaining concerns",
+            "_id": "6b0d40d86ecf97ba4a591afb",
+            "id": "6b0d40d86ecf97ba4a591afc"
+          },
+          {
+            "numberOrder": null,
+            "content": "The high cost of eco-friendly holidays",
+            "_id": "6b0d40d86ecf97ba4a591afd",
+            "id": "6b0d40d86ecf97ba4a591afe"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "",
+        "subQuestion": [
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "A traditional approach to holidays",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d40d86ecf97ba4a591aff"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Rising awareness of environmental damage",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d40d86ecf97ba4a591b00"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Defining a new kind of travel",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d40d86ecf97ba4a591b01"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Authentic contact with local people",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d40d86ecf97ba4a591b02"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Keeping money within the community",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d40d86ecf97ba4a591b03"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "How tour companies are adapting",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d40d86ecf97ba4a591b04"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Official action and remaining concerns",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d40d86ecf97ba4a591b05"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "FOUR",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "6b0d40d86ecf97ba4a591aee",
+        "id": "6b0d40d86ecf97ba4a591b06"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "6b0d40d86ecf97ba4a591b07"
+    },
+    "createdAt": "2026-11-30T09:24:40.138Z",
+    "updatedAt": "2026-11-30T09:24:40.138Z",
+    "__v": 0
   }
 ]

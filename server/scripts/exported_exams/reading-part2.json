@@ -55,6 +55,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "In 1895, the first film was presented to an audience in Paris, France.",
         "_id": "6955d4ed5723012229d3efa1"
       },
       "skill": "READING",
@@ -62,7 +63,7 @@
       "id": "6955d4ed5723012229d3efad"
     },
     "createdAt": "2026-01-01T01:59:09.344Z",
-    "updatedAt": "2026-10-13T03:49:45.252Z",
+    "updatedAt": "2026-11-30T08:32:25.787Z",
     "__v": 0
   },
   {
@@ -121,6 +122,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Many young people dream of becoming a famous singer one day.",
         "_id": "6955d53d5723012229d3efb4"
       },
       "skill": "READING",
@@ -128,7 +130,7 @@
       "id": "6955d53d5723012229d3efc0"
     },
     "createdAt": "2026-01-01T02:00:29.947Z",
-    "updatedAt": "2026-10-13T03:49:45.302Z",
+    "updatedAt": "2026-11-30T08:32:25.831Z",
     "__v": 0
   },
   {
@@ -187,6 +189,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "As health awareness has grown over the years, people's eating habits have changed significantly.",
         "_id": "6955dc9d5723012229d3fbcd"
       },
       "skill": "READING",
@@ -194,7 +197,7 @@
       "id": "6955dc9d5723012229d3fbd9"
     },
     "createdAt": "2026-01-01T02:31:57.705Z",
-    "updatedAt": "2026-10-13T03:49:45.360Z",
+    "updatedAt": "2026-11-30T08:32:25.875Z",
     "__v": 0
   },
   {
@@ -253,6 +256,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Our neighborhood decided to hold a special festival for all the families.",
         "_id": "6955dceb5723012229d3fbe0"
       },
       "skill": "READING",
@@ -260,7 +264,7 @@
       "id": "6955dceb5723012229d3fbec"
     },
     "createdAt": "2026-01-01T02:33:15.173Z",
-    "updatedAt": "2026-10-13T03:49:45.413Z",
+    "updatedAt": "2026-11-30T08:32:25.919Z",
     "__v": 0
   },
   {
@@ -319,6 +323,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Our community organized a special sports day for families last weekend.",
         "_id": "6955dd3f5723012229d3fbf3"
       },
       "skill": "READING",
@@ -326,7 +331,7 @@
       "id": "6955dd3f5723012229d3fbff"
     },
     "createdAt": "2026-01-01T02:34:39.656Z",
-    "updatedAt": "2026-10-13T03:49:45.469Z",
+    "updatedAt": "2026-11-30T08:32:25.963Z",
     "__v": 0
   },
   {
@@ -385,6 +390,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Mae Jemison's father works as a skilled worker, and her mother is a teacher.",
         "_id": "6955e09a5723012229d3fd16"
       },
       "skill": "READING",
@@ -392,7 +398,7 @@
       "id": "6955e09a5723012229d3fd22"
     },
     "createdAt": "2026-01-01T02:48:58.134Z",
-    "updatedAt": "2026-10-13T03:49:45.518Z",
+    "updatedAt": "2026-11-30T08:32:26.007Z",
     "__v": 0
   },
   {
@@ -451,6 +457,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "The town hosted a major music event last Saturday, attracting people from across the region.",
         "_id": "6955e0e75723012229d3fd29"
       },
       "skill": "READING",
@@ -458,7 +465,7 @@
       "id": "6955e0e75723012229d3fd35"
     },
     "createdAt": "2026-01-01T02:50:15.247Z",
-    "updatedAt": "2026-10-13T03:49:45.567Z",
+    "updatedAt": "2026-11-30T08:32:26.052Z",
     "__v": 0
   },
   {
@@ -517,6 +524,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "In 1895, the first film was presented to an audience in Paris, France.",
         "_id": "698059d483ed47779e0509fc"
       },
       "skill": "READING",
@@ -524,7 +532,7 @@
       "id": "69ce8f13650c2c0a4a1a73bf"
     },
     "createdAt": "2026-01-04T09:51:07.954Z",
-    "updatedAt": "2026-10-13T03:49:45.617Z",
+    "updatedAt": "2026-11-30T08:32:26.095Z",
     "__v": 0
   },
   {
@@ -583,6 +591,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Our community organized a special sports day for families last weekend.",
         "_id": "698059dd83ed47779e050a56"
       },
       "skill": "READING",
@@ -590,7 +599,7 @@
       "id": "69ce8f13650c2c0a4a1a73c5"
     },
     "createdAt": "2026-01-04T09:52:15.077Z",
-    "updatedAt": "2026-10-13T03:49:45.666Z",
+    "updatedAt": "2026-11-30T08:32:26.137Z",
     "__v": 0
   },
   {
@@ -649,6 +658,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Some people become well-known singers when they are still very young.",
         "_id": "6980593b83ed47779e0505b8"
       },
       "skill": "READING",
@@ -656,7 +666,7 @@
       "id": "69ce8f13650c2c0a4a1a73cb"
     },
     "createdAt": "2026-01-04T09:53:17.265Z",
-    "updatedAt": "2026-10-13T03:49:45.716Z",
+    "updatedAt": "2026-11-30T08:32:26.182Z",
     "__v": 0
   },
   {
@@ -715,6 +725,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "For next week, our homework will focus on describing a place in a town.",
         "_id": "69b12a3e27e8fed2514940de"
       },
       "skill": "READING",
@@ -722,7 +733,7 @@
       "id": "69ce8f13650c2c0a4a1a73d7"
     },
     "createdAt": "2026-01-04T09:55:40.764Z",
-    "updatedAt": "2026-10-13T03:49:45.856Z",
+    "updatedAt": "2026-11-30T08:32:26.269Z",
     "__v": 0
   },
   {
@@ -781,6 +792,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "In the past, travel was very different compared to what it is today.",
         "_id": "69b12caf27e8fed25149467a"
       },
       "skill": "READING",
@@ -788,7 +800,7 @@
       "id": "69ce8f13650c2c0a4a1a73e3"
     },
     "createdAt": "2026-01-04T09:57:32.233Z",
-    "updatedAt": "2026-10-13T03:49:45.955Z",
+    "updatedAt": "2026-11-30T08:32:26.356Z",
     "__v": 0
   },
   {
@@ -847,6 +859,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Last week, a new coffee shop opened near my house, and I wanted to try it.",
         "_id": "6980597c83ed47779e05079b"
       },
       "skill": "READING",
@@ -854,7 +867,7 @@
       "id": "69ce8f13650c2c0a4a1a73e9"
     },
     "createdAt": "2026-01-04T09:58:44.141Z",
-    "updatedAt": "2026-10-13T03:49:46.005Z",
+    "updatedAt": "2026-11-30T08:32:26.400Z",
     "__v": 0
   },
   {
@@ -913,6 +926,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Technology has changed the way people live and work in many countries.",
         "_id": "6980598783ed47779e0507fa"
       },
       "skill": "READING",
@@ -920,7 +934,7 @@
       "id": "69ce8f13650c2c0a4a1a73ef"
     },
     "createdAt": "2026-01-04T10:00:02.057Z",
-    "updatedAt": "2026-10-13T03:49:46.054Z",
+    "updatedAt": "2026-11-30T08:32:26.443Z",
     "__v": 0
   },
   {
@@ -979,6 +993,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "The community held a special event last weekend to encourage people to lead healthier lives.",
         "_id": "6980599383ed47779e05085a"
       },
       "skill": "READING",
@@ -986,7 +1001,7 @@
       "id": "69ce8f13650c2c0a4a1a73f5"
     },
     "createdAt": "2026-01-04T10:01:15.215Z",
-    "updatedAt": "2026-10-13T03:49:46.102Z",
+    "updatedAt": "2026-11-30T08:32:26.487Z",
     "__v": 0
   },
   {
@@ -1045,6 +1060,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "From the past to the present, workplaces have undergone significant changes.",
         "_id": "698059a383ed47779e0508bb"
       },
       "skill": "READING",
@@ -1052,7 +1068,7 @@
       "id": "69ce8f13650c2c0a4a1a73fb"
     },
     "createdAt": "2026-01-04T10:02:10.272Z",
-    "updatedAt": "2026-10-13T03:49:46.150Z",
+    "updatedAt": "2026-11-30T08:32:26.530Z",
     "__v": 0
   },
   {
@@ -1111,6 +1127,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "The town hosted a major music event last Saturday, attracting people from across the region.",
         "_id": "698059ae83ed47779e05091d"
       },
       "skill": "READING",
@@ -1118,7 +1135,7 @@
       "id": "69ce8f13650c2c0a4a1a7401"
     },
     "createdAt": "2026-01-04T11:33:16.065Z",
-    "updatedAt": "2026-10-13T03:49:46.200Z",
+    "updatedAt": "2026-11-30T08:32:26.575Z",
     "__v": 0
   },
   {
@@ -1177,6 +1194,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Mae grew up in a small family that loved learning and education.",
         "_id": "698059ee83ed47779e050b2b"
       },
       "skill": "READING",
@@ -1184,7 +1202,7 @@
       "id": "69ce8f13650c2c0a4a1a7407"
     },
     "createdAt": "2026-01-04T11:35:26.695Z",
-    "updatedAt": "2026-10-13T03:49:46.249Z",
+    "updatedAt": "2026-11-30T08:32:26.622Z",
     "__v": 0
   },
   {
@@ -1243,6 +1261,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "My friend told me about a nice place to eat near our school.",
         "_id": "698059f883ed47779e050b85"
       },
       "skill": "READING",
@@ -1250,7 +1269,7 @@
       "id": "69ce8f13650c2c0a4a1a740d"
     },
     "createdAt": "2026-01-04T11:36:55.474Z",
-    "updatedAt": "2026-10-13T03:49:46.299Z",
+    "updatedAt": "2026-11-30T08:32:26.666Z",
     "__v": 0
   },
   {
@@ -1309,6 +1328,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "This week, our class is preparing group presentations together.",
         "_id": "69805a2483ed47779e050c1a"
       },
       "skill": "READING",
@@ -1316,7 +1336,7 @@
       "id": "69ce8f13650c2c0a4a1a7413"
     },
     "createdAt": "2026-01-04T11:37:42.009Z",
-    "updatedAt": "2026-10-13T03:49:46.347Z",
+    "updatedAt": "2026-11-30T08:32:26.710Z",
     "__v": 0
   },
   {
@@ -1375,6 +1395,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "From the past to the present, workplaces have undergone significant changes.",
         "_id": "69805a3383ed47779e050c76"
       },
       "skill": "READING",
@@ -1382,7 +1403,7 @@
       "id": "69ce8f13650c2c0a4a1a7419"
     },
     "createdAt": "2026-01-04T11:39:09.696Z",
-    "updatedAt": "2026-10-13T03:49:46.396Z",
+    "updatedAt": "2026-11-30T08:32:26.756Z",
     "__v": 0
   },
   {
@@ -1441,6 +1462,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Mae Jemison's father works as a skilled worker, and her mother is a teacher.",
         "_id": "69805a4183ed47779e050cd3"
       },
       "skill": "READING",
@@ -1448,7 +1470,7 @@
       "id": "69ce8f13650c2c0a4a1a741f"
     },
     "createdAt": "2026-01-04T11:40:11.369Z",
-    "updatedAt": "2026-10-13T03:49:46.446Z",
+    "updatedAt": "2026-11-30T08:32:26.803Z",
     "__v": 0
   },
   {
@@ -1507,6 +1529,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Social media has become a major part of daily life for millions of people worldwide.",
         "_id": "69b1294127e8fed251493d5a"
       },
       "skill": "READING",
@@ -1514,7 +1537,7 @@
       "id": "69ce8f13650c2c0a4a1a7425"
     },
     "createdAt": "2026-01-04T11:41:02.919Z",
-    "updatedAt": "2026-10-13T03:49:46.495Z",
+    "updatedAt": "2026-11-30T08:32:26.846Z",
     "__v": 0
   },
   {
@@ -1573,6 +1596,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "We are happy to invite you to visit our university this Saturday.",
         "_id": "69b1295227e8fed251493da0"
       },
       "skill": "READING",
@@ -1580,7 +1604,7 @@
       "id": "69ce8f13650c2c0a4a1a742b"
     },
     "createdAt": "2026-01-04T11:41:50.635Z",
-    "updatedAt": "2026-10-13T03:49:46.546Z",
+    "updatedAt": "2026-11-30T08:32:26.894Z",
     "__v": 0
   },
   {
@@ -1639,6 +1663,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Computers and smart machines are now used in many parts of our daily life.",
         "_id": "69b1296c27e8fed251493de6"
       },
       "skill": "READING",
@@ -1646,7 +1671,7 @@
       "id": "69ce8f13650c2c0a4a1a7431"
     },
     "createdAt": "2026-01-04T11:42:46.027Z",
-    "updatedAt": "2026-10-13T03:49:46.596Z",
+    "updatedAt": "2026-11-30T08:32:26.938Z",
     "__v": 0
   },
   {
@@ -1705,6 +1730,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Many people in our town want to learn more about how to stay healthy.",
         "_id": "69b129ca27e8fed251493f27"
       },
       "skill": "READING",
@@ -1712,7 +1738,7 @@
       "id": "69ce8f13650c2c0a4a1a743d"
     },
     "createdAt": "2026-01-04T11:44:44.589Z",
-    "updatedAt": "2026-10-13T03:49:46.693Z",
+    "updatedAt": "2026-11-30T08:32:27.027Z",
     "__v": 0
   },
   {
@@ -1771,6 +1797,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Many people enjoy listening to music and following their favorite singers.",
         "_id": "69b129f127e8fed251493f91"
       },
       "skill": "READING",
@@ -1778,7 +1805,7 @@
       "id": "69ce8f13650c2c0a4a1a7443"
     },
     "createdAt": "2026-01-04T11:45:53.153Z",
-    "updatedAt": "2026-10-13T03:49:46.742Z",
+    "updatedAt": "2026-11-30T08:32:27.071Z",
     "__v": 0
   },
   {
@@ -1837,6 +1864,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Many singers today started learning music when they were very young.",
         "_id": "69b12a1227e8fed251494029"
       },
       "skill": "READING",
@@ -1844,7 +1872,7 @@
       "id": "69ce8f13650c2c0a4a1a7449"
     },
     "createdAt": "2026-01-04T11:46:46.296Z",
-    "updatedAt": "2026-10-13T03:49:46.795Z",
+    "updatedAt": "2026-11-30T08:32:27.116Z",
     "__v": 0
   },
   {
@@ -1903,6 +1931,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "For next week, our homework will focus on describing a place in a town.",
         "_id": "69b12a3427e8fed2514940aa"
       },
       "skill": "READING",
@@ -1910,7 +1939,7 @@
       "id": "69ce8f13650c2c0a4a1a744f"
     },
     "createdAt": "2026-01-04T11:48:00.580Z",
-    "updatedAt": "2026-10-13T03:49:46.849Z",
+    "updatedAt": "2026-11-30T08:32:27.159Z",
     "__v": 0
   },
   {
@@ -1969,6 +1998,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "I heard from a friend about a new coffee shop and wanted to try it.",
         "_id": "69b12a7a27e8fed25149417c"
       },
       "skill": "READING",
@@ -1976,7 +2006,7 @@
       "id": "69ce8f13650c2c0a4a1a745b"
     },
     "createdAt": "2026-01-04T11:51:52.994Z",
-    "updatedAt": "2026-10-13T03:49:46.950Z",
+    "updatedAt": "2026-11-30T08:32:27.245Z",
     "__v": 0
   },
   {
@@ -2035,6 +2065,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "People in our area enjoy learning about different cultures and traditions.",
         "_id": "69b12ac027e8fed251494290"
       },
       "skill": "READING",
@@ -2042,7 +2073,7 @@
       "id": "69ce8f13650c2c0a4a1a746d"
     },
     "createdAt": "2026-01-04T11:53:49.165Z",
-    "updatedAt": "2026-10-13T03:49:47.096Z",
+    "updatedAt": "2026-11-30T08:32:27.379Z",
     "__v": 0
   },
   {
@@ -2101,6 +2132,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Public transportation has changed a lot over the years in many cities.",
         "_id": "69b12bc127e8fed251494333"
       },
       "skill": "READING",
@@ -2108,7 +2140,7 @@
       "id": "69ce8f13650c2c0a4a1a7473"
     },
     "createdAt": "2026-01-04T11:54:51.315Z",
-    "updatedAt": "2026-10-13T03:49:47.146Z",
+    "updatedAt": "2026-11-30T08:32:27.424Z",
     "__v": 0
   },
   {
@@ -2167,6 +2199,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Traveling to new places has always been a popular thing for people to do.",
         "_id": "69b12be127e8fed251494390"
       },
       "skill": "READING",
@@ -2174,7 +2207,7 @@
       "id": "69ce8f13650c2c0a4a1a7479"
     },
     "createdAt": "2026-01-04T11:56:05.244Z",
-    "updatedAt": "2026-10-13T03:49:47.195Z",
+    "updatedAt": "2026-11-30T08:32:27.468Z",
     "__v": 0
   },
   {
@@ -2233,6 +2266,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Last weekend, I went to try a new coffee shop that just opened near my home.",
         "_id": "69b12c0b27e8fed2514943e8"
       },
       "skill": "READING",
@@ -2240,7 +2274,7 @@
       "id": "69ce8f13650c2c0a4a1a747f"
     },
     "createdAt": "2026-01-04T11:57:02.642Z",
-    "updatedAt": "2026-10-13T03:49:47.245Z",
+    "updatedAt": "2026-11-30T08:32:27.511Z",
     "__v": 0
   },
   {
@@ -2299,6 +2333,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "The way people eat has changed a lot compared to many years ago.",
         "_id": "69b12c4a27e8fed25149454c"
       },
       "skill": "READING",
@@ -2306,7 +2341,7 @@
       "id": "69ce8f13650c2c0a4a1a7485"
     },
     "createdAt": "2026-01-04T11:57:48.595Z",
-    "updatedAt": "2026-10-13T03:49:47.297Z",
+    "updatedAt": "2026-11-30T08:32:27.554Z",
     "__v": 0
   },
   {
@@ -2365,6 +2400,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Our school organized a special event to show the latest technology.",
         "_id": "69b12c6327e8fed2514945a8"
       },
       "skill": "READING",
@@ -2372,7 +2408,7 @@
       "id": "69ce8f13650c2c0a4a1a748b"
     },
     "createdAt": "2026-01-04T11:58:41.162Z",
-    "updatedAt": "2026-10-13T03:49:47.348Z",
+    "updatedAt": "2026-11-30T08:32:27.598Z",
     "__v": 0
   },
   {
@@ -2431,6 +2467,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "We have studied several chapters about local history this semester.",
         "_id": "69b12c7927e8fed2514945ee"
       },
       "skill": "READING",
@@ -2438,7 +2475,7 @@
       "id": "69ce8f13650c2c0a4a1a7491"
     },
     "createdAt": "2026-01-04T12:00:03.529Z",
-    "updatedAt": "2026-10-13T03:49:47.398Z",
+    "updatedAt": "2026-11-30T08:32:27.642Z",
     "__v": 0
   },
   {
@@ -2497,6 +2534,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Welcome to our college! We have planned a special day for all new students.",
         "_id": "69b12c9027e8fed251494634"
       },
       "skill": "READING",
@@ -2504,7 +2542,7 @@
       "id": "69ce8f13650c2c0a4a1a7497"
     },
     "createdAt": "2026-01-04T12:01:27.916Z",
-    "updatedAt": "2026-10-13T03:49:47.448Z",
+    "updatedAt": "2026-11-30T08:32:27.685Z",
     "__v": 0
   },
   {
@@ -2563,6 +2601,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Today, many things in our homes can connect to the internet and work together.",
         "_id": "69805b8e83ed47779e05156c"
       },
       "skill": "READING",
@@ -2570,7 +2609,7 @@
       "id": "69ce8f13650c2c0a4a1a749d"
     },
     "createdAt": "2026-01-04T12:05:54.638Z",
-    "updatedAt": "2026-10-13T03:49:47.497Z",
+    "updatedAt": "2026-11-30T08:32:27.729Z",
     "__v": 0
   },
   {
@@ -2629,6 +2668,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Over time, transportation has developed greatly, becoming faster and more convenient for people around the world.",
         "_id": "69b12d2927e8fed25149469e"
       },
       "skill": "READING",
@@ -2636,7 +2676,7 @@
       "id": "69b12d2927e8fed2514946aa"
     },
     "createdAt": "2026-03-11T08:51:53.783Z",
-    "updatedAt": "2026-10-13T03:49:47.546Z",
+    "updatedAt": "2026-11-30T08:32:27.773Z",
     "__v": 0
   },
   {
@@ -2697,13 +2737,14 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "In 1895, the first film was presented to an audience in Paris, France.",
         "_id": "695299dc17d3f9f552a54420"
       },
       "skill": "READING",
       "description": null,
       "id": "695299dc17d3f9f552a5442c"
     },
-    "updatedAt": "2026-10-13T03:49:45.202Z"
+    "updatedAt": "2026-11-30T08:32:25.741Z"
   },
   {
     "_id": "695a38df10b9d3fe9bd39327",
@@ -2763,13 +2804,14 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Our community organized a special sports day for families last weekend.",
         "_id": "6980594683ed47779e050612"
       },
       "skill": "READING",
       "description": null,
       "id": "69ce8f13650c2c0a4a1a73d1"
     },
-    "updatedAt": "2026-10-13T03:49:45.766Z"
+    "updatedAt": "2026-11-30T08:32:26.225Z"
   },
   {
     "_id": "695a394e10b9d3fe9bd3934d",
@@ -2829,13 +2871,14 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "In 1895, the first film was presented to an audience in Paris, France.",
         "_id": "6980596383ed47779e0506e0"
       },
       "skill": "READING",
       "description": null,
       "id": "69ce8f13650c2c0a4a1a73dd"
     },
-    "updatedAt": "2026-10-13T03:49:45.905Z"
+    "updatedAt": "2026-11-30T08:32:26.312Z"
   },
   {
     "_id": "695a527910b9d3fe9bd3946a",
@@ -2895,13 +2938,14 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Over the years, people have learned more about eating well and staying healthy.",
         "_id": "69b12c4127e8fed2514944f1"
       },
       "skill": "READING",
       "description": null,
       "id": "69ce8f13650c2c0a4a1a7437"
     },
-    "updatedAt": "2026-10-13T03:49:46.645Z"
+    "updatedAt": "2026-11-30T08:32:26.983Z"
   },
   {
     "_id": "695a541910b9d3fe9bd398f0",
@@ -2961,13 +3005,14 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "A new coffee shop just opened on the main street of our town.",
         "_id": "69b12a5727e8fed251494130"
       },
       "skill": "READING",
       "description": null,
       "id": "69ce8f13650c2c0a4a1a7455"
     },
-    "updatedAt": "2026-10-13T03:49:46.900Z"
+    "updatedAt": "2026-11-30T08:32:27.202Z"
   },
   {
     "_id": "695a545910b9d3fe9bd39916",
@@ -3027,13 +3072,14 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "A friend told me about a new coffee shop nearby, so I decided to visit it.",
         "_id": "69b12a8427e8fed2514941b0"
       },
       "skill": "READING",
       "description": null,
       "id": "69ce8f13650c2c0a4a1a7461"
     },
-    "updatedAt": "2026-10-13T03:49:46.999Z"
+    "updatedAt": "2026-11-30T08:32:27.291Z"
   },
   {
     "_id": "695a549110b9d3fe9bd39929",
@@ -3093,13 +3139,14 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "Many companies today try to make the workplace better for their workers.",
         "_id": "69b12aab27e8fed25149421a"
       },
       "skill": "READING",
       "description": null,
       "id": "69ce8f13650c2c0a4a1a7467"
     },
-    "updatedAt": "2026-10-13T03:49:47.048Z"
+    "updatedAt": "2026-11-30T08:32:27.335Z"
   },
   {
     "_id": "69c0ea9ee521b65aeedbcb96",
@@ -3159,13 +3206,14 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "At just 18 years old, Jaden Nobelton is already a famous singer.",
         "_id": "69c0ea9ee521b65aeedbcb97"
       },
       "skill": "READING",
       "description": null,
       "id": "69c0ea9ee521b65aeedbcba3"
     },
-    "updatedAt": "2026-10-13T03:49:47.595Z"
+    "updatedAt": "2026-11-30T08:32:27.822Z"
   },
   {
     "_id": "6a62ce979e697c44c86f1095",
@@ -3223,6 +3271,7 @@
         "isExample": false,
         "questionPart": "TWO",
         "image": null,
+        "exampleSentence": "For next week, our homework will focus on describing a place in a town.",
         "_id": "6a62ce979e697c44c86f1096"
       },
       "skill": "READING",
@@ -3230,7 +3279,141 @@
       "id": "6a62ce979e697c44c86f10a2"
     },
     "createdAt": "2026-07-24T02:31:51.953Z",
-    "updatedAt": "2026-10-13T03:49:47.644Z",
+    "updatedAt": "2026-11-30T08:32:27.866Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b0d3f316ecf97ba4a5918f9",
+    "data": {
+      "title": "Travelling to our country",
+      "timeToDo": 35,
+      "questions": {
+        "questionTitle": "Travelling to our country",
+        "content": "<p><span style=\"background-color: transparent; color: rgb(51, 51, 51);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "file": null,
+        "answerList": [
+          {
+            "numberOrder": 3,
+            "content": "Either way, our staff will explain which documents you need and help you complete the application form.",
+            "_id": "6b0d3f316ecf97ba4a5918fb",
+            "id": "6b0d3f316ecf97ba4a5918fc"
+          },
+          {
+            "numberOrder": 2,
+            "content": "You can find the address of your nearest office by calling our hotline or by sending us an email.",
+            "_id": "6b0d3f316ecf97ba4a5918fd",
+            "id": "6b0d3f316ecf97ba4a5918fe"
+          },
+          {
+            "numberOrder": 5,
+            "content": "During this interview, you will be asked about the purpose of your trip and how long you plan to stay.",
+            "_id": "6b0d3f316ecf97ba4a5918ff",
+            "id": "6b0d3f316ecf97ba4a591900"
+          },
+          {
+            "numberOrder": 1,
+            "content": "First, you need to go to one of our regional offices to start the application process.",
+            "_id": "6b0d3f316ecf97ba4a591901",
+            "id": "6b0d3f316ecf97ba4a591902"
+          },
+          {
+            "numberOrder": 4,
+            "content": "Once your documents have been checked, you will be invited to attend a short interview.",
+            "_id": "6b0d3f316ecf97ba4a591903",
+            "id": "6b0d3f316ecf97ba4a591904"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "",
+        "subQuestion": [],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "If you want to visit our country, there are a few steps you need to follow before you travel.",
+        "_id": "6b0d3f316ecf97ba4a5918fa",
+        "id": "6b0d3f316ecf97ba4a591905"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "6b0d3f316ecf97ba4a591906"
+    },
+    "createdAt": "2026-11-30T09:17:37.729Z",
+    "updatedAt": "2026-11-30T09:17:37.729Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b0d3fc66ecf97ba4a59197c",
+    "data": {
+      "title": "The new public library ",
+      "timeToDo": 35,
+      "questions": {
+        "questionTitle": "The new public library ",
+        "content": "<p><span style=\"background-color: transparent; color: rgb(51, 51, 51);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "file": null,
+        "answerList": [
+          {
+            "numberOrder": 2,
+            "content": "It also stays open until nine o'clock in the evening, which is two hours later than before.",
+            "_id": "6b0d3fc66ecf97ba4a59197e",
+            "id": "6b0d3fc66ecf97ba4a59197f"
+          },
+          {
+            "numberOrder": 1,
+            "content": "The building is much larger than the old one and has a quiet study area on every floor.",
+            "_id": "6b0d3fc66ecf97ba4a591980",
+            "id": "6b0d3fc66ecf97ba4a591981"
+          },
+          {
+            "numberOrder": 4,
+            "content": "The staff decided to build a diverse collection of books to attract readers of all kinds.",
+            "_id": "6b0d3fc66ecf97ba4a591982",
+            "id": "6b0d3fc66ecf97ba4a591983"
+          },
+          {
+            "numberOrder": 3,
+            "content": "Because of this, it quickly became a popular place for students to study after school.",
+            "_id": "6b0d3fc66ecf97ba4a591984",
+            "id": "6b0d3fc66ecf97ba4a591985"
+          },
+          {
+            "numberOrder": 5,
+            "content": "These books cover a wide range of genres, from works by famous authors to those written by local writers.",
+            "_id": "6b0d3fc66ecf97ba4a591986",
+            "id": "6b0d3fc66ecf97ba4a591987"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "",
+        "subQuestion": [],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "Last month, the government opened a new public library in the centre of our town.",
+        "_id": "6b0d3fc66ecf97ba4a59197d",
+        "id": "6b0d3fc66ecf97ba4a591988"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "6b0d3fc66ecf97ba4a591989"
+    },
+    "createdAt": "2026-11-30T09:20:06.019Z",
+    "updatedAt": "2026-11-30T09:20:06.019Z",
     "__v": 0
   }
 ]

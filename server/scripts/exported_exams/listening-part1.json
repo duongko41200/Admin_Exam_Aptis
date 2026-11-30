@@ -54,23 +54,23 @@
             "_id": "6970e2fa58cb12223e942870"
           },
           {
-            "content": "What time do they meet?",
-            "correctAnswer": "6.30pm",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1769004018393_f3ccde5275d3b787_audiotp_q3.mp3",
+            "content": "What is the same about his aunt and his mother?",
+            "correctAnswer": "Thin",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866434339_e1007c9b5ec204a0_c1.mp3",
             "answerList": [
               {
-                "content": "6.30pm"
+                "content": "They both have short hair"
               },
               {
-                "content": "8.00pm"
+                "content": "Thin"
               },
               {
-                "content": "7.00pm"
+                "content": "They both have blue eyes"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,4.56],\"text\":\" Hey, I was just checking in to confirm what time we're meeting up tonight.\"},{\"timestamp\":[4.56,8.48],\"text\":\" I know we've been talking about hanging out, but I wanted to make sure.\"},{\"timestamp\":[8.48,12.88],\"text\":\" Are we still on for 6.30? That time works great for me,\"},{\"timestamp\":[12.88,16.08],\"text\":\" so I just wanted to double check if it's good for you too.\"},{\"timestamp\":[16.08,19.44],\"text\":\" Alright. Looking forward to it. See you then?\"}]</p>",
-            "_id": "6970e2fa58cb12223e942871"
+            "suggestion": "<p>[{\"timestamp\":[0,3],\"text\":\" I'm meeting my aunt for the first time this Saturday.\"},{\"timestamp\":[3,4.8],\"text\":\" My mom told me a bit about her.\"},{\"timestamp\":[4.8,7.88],\"text\":\" She's much taller, and her hair is short and dark,\"},{\"timestamp\":[7.88,10],\"text\":\" while my mom keeps her as long.\"},{\"timestamp\":[10,13.36],\"text\":\" But they're both really thin because they stay active and eat well.\"},{\"timestamp\":[13.36,20.35],\"text\":\" They even wear the same clothing size. As for eyes, my aunt's are blue, but mine are brown just like my mom's. [BLANK_AUDIO]\"}]</p>",
+            "_id": "6acdb672e5b45b4063c399e7"
           },
           {
             "content": "Where does she go shopping?",
@@ -272,7 +272,7 @@
     "questionType": "LISTENING",
     "id": "695634bd0731243929b0c8fc",
     "createdAt": "2026-01-01T08:47:57.309Z",
-    "updatedAt": "2026-10-13T03:49:37.253Z",
+    "updatedAt": "2026-11-30T08:32:19.123Z",
     "__v": 0
   },
   {
@@ -387,23 +387,23 @@
             "_id": "697054f8f5a181c9bea1f9c2"
           },
           {
-            "content": "What item did the man leave behind at his friend's place?",
-            "correctAnswer": "His bag",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/09/1790060830010_e06a7bf02095e792_c__u7.mp3",
+            "content": "Which destination does the woman choose?",
+            "correctAnswer": "Going to the south",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866479495_c014e3f153b021f9_c2.mp3",
             "answerList": [
               {
-                "content": "His bag"
+                "content": "The central park"
               },
               {
-                "content": "His glasses"
+                "content": "The mountains in the north"
               },
               {
-                "content": "His phone"
+                "content": "Going to the south"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,1.72],\"text\":\" Guess what happened last night?\"},{\"timestamp\":[1.72,6.12],\"text\":\" I went around to Tom's place for dinner, and when I got home I realized my bag was missing.\"},{\"timestamp\":[6.12,8.52],\"text\":\" I must have left it by a sofa.\"},{\"timestamp\":[8.52,13.44],\"text\":\" Good thing my phone and glasses were both in my pocket the whole time, so at least I didn't lose those.\"},{\"timestamp\":[13.44,15.48],\"text\":\" I'll swing by tomorrow to pick it up.\"}]</p>",
-            "_id": "6ab2291ec007e40dd20f5748"
+            "suggestion": "<p>[{\"timestamp\":[0,3.4],\"text\":\" I've got a few days off and I want to get away from the city.\"},{\"timestamp\":[3.4,7.6],\"text\":\" The central park sounded nice at first, but it's too close to home.\"},{\"timestamp\":[7.6,11.64],\"text\":\" The mountains in the north would be great for cycling, but a four-hour drive is too far\"},{\"timestamp\":[11.64,13.76],\"text\":\" for a short break.\"},{\"timestamp\":[13.76,null],\"text\":\" In the end, I've decided I'm going to the south. It's only an hour away, and the hills there are perfect for a quiet bike ride. by grind.\"}]</p>",
+            "_id": "6acdb672e5b45b4063c399e8"
           },
           {
             "content": "A woman is talking about her job. What encouraged her to become a scientist?",
@@ -548,7 +548,7 @@
     "questionType": "LISTENING",
     "id": "695639700731243929b0c911",
     "createdAt": "2026-01-01T09:08:00.336Z",
-    "updatedAt": "2026-10-13T03:49:37.641Z",
+    "updatedAt": "2026-11-30T08:32:18.832Z",
     "__v": 0
   },
   {
@@ -568,23 +568,23 @@
         "subSuggestion": "",
         "subQuestion": [
           {
-            "content": "What did the mother call her daughter to help her buy?",
-            "correctAnswer": "eggs",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768920068098_af90e96dbab15544_audio_de3_q1.mp3",
+            "content": "Why is John calling?",
+            "correctAnswer": "To suggest meeting for a drink",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/11/1793978293892_3436ccfdfc867c32_c__u1.mp3",
             "answerList": [
               {
-                "content": "eggs"
+                "content": "To suggest meeting for a drink"
               },
               {
-                "content": "bread"
+                "content": "To invite him to visit his home"
               },
               {
-                "content": "milk"
+                "content": "To recommend a new café"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,5],\"text\":\" Hi Sally, it's Mom. How are you? I just wanted to remind you about dinner tonight.\"},{\"timestamp\":[5,10],\"text\":\" We're having your favorite spaghetti. Don't forget to pick up your brother from school at 4 o'clock.\"},{\"timestamp\":[10,16],\"text\":\" Oh, and can you stop by the store on your way home? We're out of eggs and I need some to finish baking the cake.\"},{\"timestamp\":[16,18],\"text\":\" Thanks, sweetie.\"}]</p>",
-            "_id": "69705931f5a181c9bea1fb29"
+            "suggestion": "<p>[{\"timestamp\":[0,2],\"text\":\" Hello Oliver, John here.\"},{\"timestamp\":[2,5.54],\"text\":\" I haven't heard from you for ages, so I thought I'd give you a call and see how things\"},{\"timestamp\":[5.54,6.54],\"text\":\" are.\"},{\"timestamp\":[6.54,8.64],\"text\":\" Are you free to meet up for a drink this evening?\"},{\"timestamp\":[8.64,11.9],\"text\":\" There's a new cafe near my office and their tea is really good.\"},{\"timestamp\":[11.9,14.12],\"text\":\" Next time you come over, I'll take you there.\"},{\"timestamp\":[14.12,15.4],\"text\":\" Send me a message when you get this.\"}]</p>",
+            "_id": "6aedf15ab0b9987f2a335d97"
           },
           {
             "content": "Why doesn't he want to eat at the Italian restaurant?",
@@ -720,23 +720,23 @@
             "_id": "69705931f5a181c9bea1fb30"
           },
           {
-            "content": "A man is talking to his friend. Why does he need to learn to drive?",
-            "correctAnswer": "He has to drive to work",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768920081964_a2bd9b29bc484320_audio_de3_q9.mp3",
+            "content": "When are they going to have their meal?",
+            "correctAnswer": "2:00 PM",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866479911_f1fdf95ccb521c77_c3.mp3",
             "answerList": [
               {
-                "content": "To go on a road trip"
+                "content": "2:00 PM"
               },
               {
-                "content": "To take his family on vacations"
+                "content": "1:00 PM"
               },
               {
-                "content": "He has to drive to work"
+                "content": "12:00 PM"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,4],\"text\":\" Hey Sarah, I've got some news. I'm moving to a new place.\"},{\"timestamp\":[4,7],\"text\":\" Oh really? That sounds exciting. Where's your new place?\"},{\"timestamp\":[7,12],\"text\":\" It's actually pretty far from my workplace and the public transport there isn't great.\"},{\"timestamp\":[12,16],\"text\":\" So I've been thinking, I need to learn how to drive.\"},{\"timestamp\":[16,21],\"text\":\" Yeah, that makes sense. It's hard to rely on public transport if it's not reliable.\"},{\"timestamp\":[21,23],\"text\":\" Have you ever driven before?\"},{\"timestamp\":[23,25.96],\"text\":\" Not really. I've always used buses and\"},{\"timestamp\":[25.96,30.2],\"text\":\" trains, but now it looks like I don't have a choice. I need to get a license.\"},{\"timestamp\":[30.2,34.28],\"text\":\" You'll get the hang of it. Driving will definitely make your commute easier.\"},{\"timestamp\":[34.28,39.2],\"text\":\" Are you planning to take lessons soon? Yeah, I'm gonna sign up for a\"},{\"timestamp\":[39.2,null],\"text\":\" driving school next week. Hopefully I can get it done quickly.\"}]</p>",
-            "_id": "69705931f5a181c9bea1fb31"
+            "suggestion": "<p>[{\"timestamp\":[0,2.36],\"text\":\" Hi, I'm running late today.\"},{\"timestamp\":[2.36,4.48],\"text\":\" I had to stop at the pharmacy first,\"},{\"timestamp\":[4.48,6.04],\"text\":\" and now I'm still at the market\"},{\"timestamp\":[6.04,8.24],\"text\":\" picking up vegetables for our meal.\"},{\"timestamp\":[8.24,9.68],\"text\":\" I've got a lot left to buy,\"},{\"timestamp\":[9.68,12.28],\"text\":\" so I won't be back anytime soon.\"},{\"timestamp\":[12.28,13.92],\"text\":\" Just relax at home.\"},{\"timestamp\":[13.92,16.16],\"text\":\" We'll probably sit down to eat at about 2 p.m.\"},{\"timestamp\":[16.16,17.52],\"text\":\" once I get everything sorted.\"}]</p>",
+            "_id": "6acdb672e5b45b4063c399e9"
           },
           {
             "content": "Two friends are talking with each other. What did they both buy?",
@@ -824,7 +824,7 @@
     "questionType": "LISTENING",
     "id": "69563db80731243929b0c926",
     "createdAt": "2026-01-01T09:26:16.483Z",
-    "updatedAt": "2026-10-13T03:49:37.693Z",
+    "updatedAt": "2026-11-30T08:32:18.975Z",
     "__v": 0
   },
   {
@@ -901,23 +901,23 @@
             "_id": "6abcd32293772eddabfd3eeb"
           },
           {
-            "content": "Where should the visitors gather for the bus?",
-            "correctAnswer": "At the hotel's main entrance",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/09/1790060354080_c27e69a7389f76af_c__u2.mp3",
+            "content": "What was his main reason for picking this coat?",
+            "correctAnswer": "Because it will keep him warm",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866480223_92c0435a8fc2d3d5_c4.mp3",
             "answerList": [
               {
-                "content": "At the hotel's main entrance"
+                "content": "Because it was the cheapest"
               },
               {
-                "content": "By the hotel's side entrance"
+                "content": "Because it was fashionable"
               },
               {
-                "content": "In front of the cinema"
+                "content": "Because it will keep him warm"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,4.5],\"text\":\" For this evening's meal, let's gather by the side entrance of the hotel.\"},{\"timestamp\":[4.5,8.7],\"text\":\" No bus needed since the restaurant is within walking distance.\"},{\"timestamp\":[8.7,12.2],\"text\":\" Around midday tomorrow though, a coach will pick us up,\"},{\"timestamp\":[12.2,15.66],\"text\":\" so please be at the hotel's main entrance.\"},{\"timestamp\":[15.66,18.9],\"text\":\" Then tomorrow night, we'll all meet in front of the cinema.\"}]</p>",
-            "_id": "6ab2291ec007e40dd20f5744"
+            "suggestion": "<p>[{\"timestamp\":[0,2.54],\"text\":\" I bought a new coat for our camping trip.\"},{\"timestamp\":[2.54,6.9],\"text\":\" It wasn't the cheapest in the store, and the color isn't exactly fashionable, but that\"},{\"timestamp\":[6.9,8.4],\"text\":\" doesn't matter to me.\"},{\"timestamp\":[8.4,12.58],\"text\":\" We'll be outdoors at high altitude, where it gets very cold at night.\"},{\"timestamp\":[12.58,15.26],\"text\":\" I picked this one because it will keep me warm.\"},{\"timestamp\":[15.26,18.32],\"text\":\" It has a thick lining, but is still light enough to carry in my bag.\"}]</p>",
+            "_id": "6acdb672e5b45b4063c399ea"
           },
           {
             "content": "How many people live in the town?",
@@ -1100,7 +1100,7 @@
     "questionType": "LISTENING",
     "id": "695651040731243929b0c98e",
     "createdAt": "2026-01-01T10:48:36.418Z",
-    "updatedAt": "2026-10-13T03:49:37.747Z",
+    "updatedAt": "2026-11-30T08:32:19.025Z",
     "__v": 0
   },
   {
@@ -1177,23 +1177,23 @@
             "_id": "6970e5f158cb12223e942bcb"
           },
           {
-            "content": "What time does the class begin?",
-            "correctAnswer": "6:30",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/09/1790759713764_50c9999127a1f8a6_cau4.mp3",
+            "content": "What will they do tomorrow evening?",
+            "correctAnswer": "They will decide later",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/11/1793978712151_938c294e3d2184a6_cau4.mp3",
             "answerList": [
               {
-                "content": "6:30"
+                "content": "They will decide later"
               },
               {
-                "content": "6:15"
+                "content": "Watch a film"
               },
               {
-                "content": "6:45"
+                "content": "Go to a restaurant"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,2.44],\"text\":\" Hey quick message about tonight's workout class.\"},{\"timestamp\":[2.44,6.24],\"text\":\" I thought it kicked off at a quarter past 6 but I double checked the schedule and that's\"},{\"timestamp\":[6.24,8.08],\"text\":\" actually the kid's session.\"},{\"timestamp\":[8.08,10.32],\"text\":\" Our class really starts at half past 6.\"},{\"timestamp\":[10.32,14.72],\"text\":\" I might get that closer to 7 if traffic's bad so please don't wait around for me outside.\"}]</p>",
-            "_id": "6abcd32293772eddabfd3eec"
+            "suggestion": "<p>[{\"timestamp\":[0,1.56],\"text\":\" Hi Emma, it's Jack.\"},{\"timestamp\":[1.56,3.04],\"text\":\" About tomorrow evening.\"},{\"timestamp\":[3.04,6.24],\"text\":\" I wanted to see a film, but you said there's nothing good on it the moment.\"},{\"timestamp\":[6.24,9.8],\"text\":\" We talked about going to that Italian restaurant, but it's closed on Mondays.\"},{\"timestamp\":[9.8,12.28],\"text\":\" Maybe we could go for a walk in the park, but it might rain.\"},{\"timestamp\":[12.28,13.36],\"text\":\" Let's not choose now.\"},{\"timestamp\":[13.36,15.52],\"text\":\" We can talk again tomorrow afternoon and decide then.\"}]</p>",
+            "_id": "6aedf15ab0b9987f2a335d9a"
           },
           {
             "content": "Listen to David talking about the conference. How long did he talk in the speech?",
@@ -1310,23 +1310,23 @@
             "_id": "6970e5f158cb12223e942bd2"
           },
           {
-            "content": "Two friends are talking about their trip. What will the weather be like?",
-            "correctAnswer": "Cold and wet",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768920748820_def625d8506263df_audio_de5_q11.mp3",
+            "content": "Where exactly is the noise coming from?",
+            "correctAnswer": "The third floor",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866480616_fd4fb312f0def981_c5.mp3",
             "answerList": [
               {
-                "content": "Cold and wet"
+                "content": "A\tThe first floor"
               },
               {
-                "content": "Hot and sunny"
+                "content": "The third floor"
               },
               {
-                "content": "Mild and dry"
+                "content": "The second floor"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,4.5],\"text\":\" Hey Sarah, are you excited about our trip next week?\"},{\"timestamp\":[4.5,9],\"text\":\" Hi Mike, yes, I can't wait. I've been looking forward to it for a long time.\"},{\"timestamp\":[9,15],\"text\":\" Me too. But I heard the weather is gonna be cold and wet. We should prepare for that.\"},{\"timestamp\":[15,21],\"text\":\" Oh no, I hope it doesn't rain too much. We need to pack our rain jackets and warm clothes.\"},{\"timestamp\":[21,24],\"text\":\" Definitely. I'll also bring an umbrella just in case.\"},{\"timestamp\":[24,28],\"text\":\" Good idea. Let's plan some fun indoor activities if the weather is bad.\"},{\"timestamp\":[28,34],\"text\":\" Yes, we can visit museums or try some local food. It will still be a great trip.\"}]</p>",
-            "_id": "6970e5f158cb12223e942bd3"
+            "suggestion": "<p>[{\"timestamp\":[0,3.56],\"text\":\" Hello, I'm calling about a hammering noise in my building.\"},{\"timestamp\":[3.56,6.96],\"text\":\" I first thought it was from the second floor, directly above me,\"},{\"timestamp\":[6.96,8.6],\"text\":\" but that flat is empty.\"},{\"timestamp\":[8.6,10.8],\"text\":\" The neighbors are on holiday.\"},{\"timestamp\":[10.8,13.68],\"text\":\" I went up another flight and found the real source.\"},{\"timestamp\":[13.68,null],\"text\":\" A workman on the third floor is fitting a new kitchen. Could you ask him to stop by six? I need to study for my exams.\"}]</p>",
+            "_id": "6acdb672e5b45b4063c399eb"
           },
           {
             "content": "A customer is calling the hotline of a department store. Which number to press in order to buy a computer?",
@@ -1376,7 +1376,7 @@
     "questionType": "LISTENING",
     "id": "695653de0731243929b0c9a3",
     "createdAt": "2026-01-01T11:00:46.987Z",
-    "updatedAt": "2026-10-13T03:49:37.800Z",
+    "updatedAt": "2026-11-30T08:32:18.881Z",
     "__v": 0
   },
   {
@@ -1415,23 +1415,23 @@
             "_id": "6970e87a58cb12223e9438f5"
           },
           {
-            "content": "Jana is talking to her friend. What does Jana’s sister look like?",
-            "correctAnswer": "Short",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768920916872_2e44da87756b0865_audio_de6_q2.mp3",
+            "content": "Which activity does the student sign up for?",
+            "correctAnswer": "The art club",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866481006_2be72f6d9cd12859_c6.mp3",
             "answerList": [
               {
-                "content": "Blonde"
+                "content": "The music club"
               },
               {
-                "content": "Tall"
+                "content": "The drama club"
               },
               {
-                "content": "Short"
+                "content": "The art club"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,6.22],\"text\":\" Hey, could you do me a favor? My sister is waiting outside and I need you to give her my book.\"},{\"timestamp\":[6.84,10.54],\"text\":\" She's the one who is short and has straight hair, so you can't miss her.\"},{\"timestamp\":[10.54,16.64],\"text\":\" I also think she's wearing a blue jacket today if you see her, just hand it to her and I'll be so grateful.\"},{\"timestamp\":[17.08,19.08],\"text\":\" Thanks for helping me out.\"}]</p>",
-            "_id": "6970e87a58cb12223e9438f6"
+            "suggestion": "<p>[{\"timestamp\":[0,2.96],\"text\":\" I've been looking at the clubs available this term.\"},{\"timestamp\":[2.96,7.96],\"text\":\" The music club sounds fun, but you need your own instrument and I don't have one.\"},{\"timestamp\":[7.96,13.2],\"text\":\" My friend wants me to join the Drama Club, but I really don't enjoy performing on stage.\"},{\"timestamp\":[13.2,15.08],\"text\":\" So I've chosen the Art Club.\"},{\"timestamp\":[15.08,19.2],\"text\":\" They welcome beginners, and I'd love to learn portrait drawing rather than just copying\"},{\"timestamp\":[19.2,19.84],\"text\":\" pictures.\"}]</p>",
+            "_id": "6acdb672e5b45b4063c399ec"
           },
           {
             "content": "What does her sister drink? / Linda is talking about what she likes to eat. What does she have for lunch?",
@@ -1652,7 +1652,7 @@
     "questionType": "LISTENING",
     "id": "6956576a0731243929b0c9b8",
     "createdAt": "2026-01-01T11:15:54.321Z",
-    "updatedAt": "2026-10-13T03:49:37.852Z",
+    "updatedAt": "2026-11-30T08:32:18.781Z",
     "__v": 0
   },
   {
@@ -1691,23 +1691,23 @@
             "_id": "6aad04d1ed39c848c55788da"
           },
           {
-            "content": "The train was delayed. What time does the train leave? / Listen to a man talking about their train journey. What time did the train depart?",
-            "correctAnswer": "9:30",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921094436_f7903b555ab5a7e2_audio_de7_q2.mp3",
+            "content": "Where will the family go",
+            "correctAnswer": "In the mountains",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/11/1793978709531_add748e3b84e4bde_cau2.mp3",
             "answerList": [
               {
-                "content": "9:00"
+                "content": "In the city"
               },
               {
-                "content": "9:15"
+                "content": "By the river"
               },
               {
-                "content": "9:30"
+                "content": "In the mountains"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,4],\"text\":\" This morning was rough at the station.\"},{\"timestamp\":[4,8],\"text\":\" I thought the train would leave around 9 o'clock, but I heard it would be delayed.\"},{\"timestamp\":[8,14],\"text\":\" It finally departed at 9.30, though some people said it might be even later.\"},{\"timestamp\":[14,21.01],\"text\":\" Usually, if it's delayed, it could leave as late as 10 o'clock. I'm glad it didn't take that long today. [BLANK_AUDIO]\"}]</p>",
-            "_id": "6970eb8f58cb12223e943c1a"
+            "suggestion": "<p>[{\"timestamp\":[0,3.4],\"text\":\" We're making plans for our summer trip in Scotland.\"},{\"timestamp\":[3.4,6.54],\"text\":\" My husband would rather spend the holiday in the city,\"},{\"timestamp\":[6.54,9.5],\"text\":\" and my daughter wanted a cottage next to a river.\"},{\"timestamp\":[9.5,11.74],\"text\":\" But my son really enjoys hiking,\"},{\"timestamp\":[11.74,14.62],\"text\":\" so in the end everyone agreed on the mountains.\"},{\"timestamp\":[14.62,17.46],\"text\":\" We've booked a little wooden cabin close to the woods,\"},{\"timestamp\":[17.46,19.54],\"text\":\" where it'll be fresh and cool.\"},{\"timestamp\":[19.54,null],\"text\":\" We set off early on Saturday, and I've already started putting our warm things in the suitcase.\"}]</p>",
+            "_id": "6aedf15ab0b9987f2a335d98"
           },
           {
             "content": "A man and woman are discussing their plans for the evening. What do the man and woman decide to do in the evening?",
@@ -1805,23 +1805,23 @@
             "_id": "6970eb8f58cb12223e943c1f"
           },
           {
-            "content": "What is the phone number of the store? (0080...) / A man calls the teleshop. What is the teleshop number?",
-            "correctAnswer": "201030",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921100456_ebd4b0ebeb3cb7b8_audio_de7_q8.mp3",
+            "content": "Which place does Malik suggest visiting?",
+            "correctAnswer": "Town Hall",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866481417_ad815eab9e83ebad_c7.mp3",
             "answerList": [
               {
-                "content": "201030"
+                "content": "Town Hall"
               },
               {
-                "content": "102030"
+                "content": "The library"
               },
               {
-                "content": "301020"
+                "content": "The community center"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,4],\"text\":\" Hello, I need to call the teleshop for some information.\"},{\"timestamp\":[4,7],\"text\":\" My phone is not working. Can you remind me of the number?\"},{\"timestamp\":[7,16],\"text\":\" I think it starts with 2, 0, or 1, 0, or 3, 0, something. Is it 1, 0, 2, 0, 3, 0, 1, 0, 2, 0?\"},{\"timestamp\":[16,null],\"text\":\" No, wait, I remember now. It's 2, 0, 1, 0, 3, 0. I really need to order that new gadget. Thanks for your help.\"}]</p>",
-            "_id": "6970eb8f58cb12223e943c20"
+            "suggestion": "<p>[{\"timestamp\":[0,4.32],\"text\":\" Hey Mia, I was looking at the local events page and found something great.\"},{\"timestamp\":[4.32,7.92],\"text\":\" There's a free photography exhibition at the town hall this Saturday.\"},{\"timestamp\":[7.92,11.76],\"text\":\" I've always wanted to visit that building, so this is the perfect excuse.\"},{\"timestamp\":[11.76,13.76],\"text\":\" Let me know if you're free to come along.\"}]</p>",
+            "_id": "6acdb672e5b45b4063c399ed"
           },
           {
             "content": "Alice is calling her friend. What did she lose?",
@@ -1928,7 +1928,7 @@
     "questionType": "LISTENING",
     "id": "69565b1c0731243929b0c9cd",
     "createdAt": "2026-01-01T11:31:40.146Z",
-    "updatedAt": "2026-10-13T03:49:37.904Z",
+    "updatedAt": "2026-11-30T08:32:19.170Z",
     "__v": 0
   },
   {
@@ -2024,23 +2024,23 @@
             "_id": "6970ee3858cb12223e943ce2"
           },
           {
-            "content": "How long does it take to get to the station?",
-            "correctAnswer": "20 minutes",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921293562_9abc900e6429fbb1_audio_de8_q5.mp3",
+            "content": "How many years old is the city?",
+            "correctAnswer": "1,500 years old",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866481901_bcbf71b3a2b42c80_c8.mp3",
             "answerList": [
               {
-                "content": "20 minutes"
+                "content": "500 years old"
               },
               {
-                "content": "15 minutes"
+                "content": "1,000 years old"
               },
               {
-                "content": "25 minutes"
+                "content": "1,500 years old"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,4.5],\"text\":\" It usually takes about 20 minutes to get to the station, depending on traffic.\"},{\"timestamp\":[4.5,8],\"text\":\" It's not too far, so it's a convenient trip to catch the train.\"}]</p>",
-            "_id": "6970ee3858cb12223e943ce3"
+            "suggestion": "<p>[{\"timestamp\":[0,3.44],\"text\":\" Welcome to today's guided walk through the old quarter.\"},{\"timestamp\":[3.44,6.32],\"text\":\" Visitors always ask how old this place is.\"},{\"timestamp\":[6.32,8.72],\"text\":\" For years the exact date was debated,\"},{\"timestamp\":[8.72,10.84],\"text\":\" but researchers have now agreed.\"},{\"timestamp\":[10.84,15.16],\"text\":\" This city is approximately 1,500 years old.\"},{\"timestamp\":[15.16,18.52],\"text\":\" Take your time to look around and enjoy the history all around you.\"}]</p>",
+            "_id": "6acdb672e5b45b4063c399ee"
           },
           {
             "content": "Why was the trip to the museum delayed? / A tour guide is making an announcement. Why was the tour canceled?",
@@ -2204,7 +2204,7 @@
     "questionType": "LISTENING",
     "id": "69565e420731243929b0ca73",
     "createdAt": "2026-01-01T11:45:06.375Z",
-    "updatedAt": "2026-10-13T03:49:37.956Z",
+    "updatedAt": "2026-11-30T08:32:19.073Z",
     "__v": 0
   },
   {
@@ -2262,23 +2262,23 @@
             "_id": "6970f0bd58cb12223e943e4b"
           },
           {
-            "content": "A woman is talking about her job. How is being a writer different from other jobs?",
-            "correctAnswer": "She works at irregular times",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921459195_a7becdb144a5e7f8_audio_de10_q3.mp3",
+            "content": " How much is the small car?",
+            "correctAnswer": "3,285 pounds",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/11/1793978711136_f7acfe59383f6e68_cau3.mp3",
             "answerList": [
               {
-                "content": "She works 9 to 5"
+                "content": "3,825 pounds"
               },
               {
-                "content": "She works at irregular times"
+                "content": "3,285 pounds"
               },
               {
-                "content": "She works at a desk all day"
+                "content": "4,250 pounds"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,3.48],\"text\":\" Hello, my name is Sarah and I'm an artist.\"},{\"timestamp\":[3.48,7.68],\"text\":\" I paint pictures of nature like trees, rivers, and animals.\"},{\"timestamp\":[7.68,11.56],\"text\":\" I love using bright colors to make my art happy and full of life.\"},{\"timestamp\":[11.56,17.2],\"text\":\" My job is very fun, but I work irregular hours, sometimes late at night or on weekends.\"},{\"timestamp\":[17.2,20.96],\"text\":\" When I have inspiration, I paint for many hours without a break.\"},{\"timestamp\":[20.96,26],\"text\":\" I sell my paintings and galleries and online, and it makes me really happy when people like my work.\"},{\"timestamp\":[26,29],\"text\":\" Creating art is the best job for me.\"}]</p>",
-            "_id": "6970f0bd58cb12223e943e4c"
+            "suggestion": "<p>[{\"timestamp\":[0,3.6],\"text\":\" Yesterday I visited a garage because I'm looking for a car.\"},{\"timestamp\":[3.6,9.28],\"text\":\" The small one is 3,285 pounds, and I think that's quite cheap.\"},{\"timestamp\":[9.28,15.52],\"text\":\" They also have a family car at 3,825 pounds, but it's bigger than I need.\"},{\"timestamp\":[15.52,null],\"text\":\" The largest one is 4,250 pounds. I'll take the weekend to think it over before I make up my mind.\"}]</p>",
+            "_id": "6aedf15ab0b9987f2a335d99"
           },
           {
             "content": "A woman is talking about shopping places. Where is she going to go shopping?",
@@ -2480,7 +2480,7 @@
     "questionType": "LISTENING",
     "id": "69567b620731243929b0cac6",
     "createdAt": "2026-01-01T13:49:22.887Z",
-    "updatedAt": "2026-10-13T03:49:38.008Z",
+    "updatedAt": "2026-11-30T08:32:18.497Z",
     "__v": 0
   },
   {
@@ -2756,7 +2756,7 @@
     "questionType": "LISTENING",
     "id": "69567e6c0731243929b0cadb",
     "createdAt": "2026-01-01T14:02:20.487Z",
-    "updatedAt": "2026-10-13T03:49:38.061Z",
+    "updatedAt": "2026-11-30T08:32:18.929Z",
     "__v": 0
   },
   {
@@ -2852,23 +2852,23 @@
             "_id": "697190efd158761fc1003e56"
           },
           {
-            "content": "A woman is talking about her job. What encouraged her to become a scientist?",
-            "correctAnswer": "A large stone",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921994129_50855cd655cfe62a_audio_de12_q5.mp3",
+            "content": " How is Peter feeling?",
+            "correctAnswer": "He feels sick",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/11/1793978713058_4638e5d7dee7e25d_cau5.mp3",
             "answerList": [
               {
-                "content": "Her mother's support"
+                "content": "He feels sick"
               },
               {
-                "content": "A large stone"
+                "content": "He feels worried"
               },
               {
-                "content": "A book she read"
+                "content": " He feels tired"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,6],\"text\":\" I've always loved science, but there was a moment that really encouraged me to become a scientist.\"},{\"timestamp\":[6,11],\"text\":\" I remember when I was a child I found a large stone during a school trip.\"},{\"timestamp\":[11,14],\"text\":\" It sparked my curiosity about geology.\"},{\"timestamp\":[14,17],\"text\":\" My mother also inspired me to explore my interests in science.\"},{\"timestamp\":[17,null],\"text\":\" Of course, I used the computer a lot now for my research, but that stone was the beginning.\"}]</p>",
-            "_id": "697190efd158761fc1003e57"
+            "suggestion": "<p>[{\"timestamp\":[0,4.8],\"text\":\" \\\"Hello Lucy, Mark here. I'm ringing about Peter. He's not tired because he had a good night's sleep,\"},{\"timestamp\":[4.8,10.16],\"text\":\" and he's not nervous about the test either since he revised a lot. The problem is the fish he had for lunch.\"},{\"timestamp\":[10.16,13.12],\"text\":\" It upset his stomach and he felt ill so he left early and went home.\"},{\"timestamp\":[14.56,18.64],\"text\":\" \\\"Could you give him a call this evening? I know he'd love to hear from you.\\\"\"}]</p>",
+            "_id": "6aedf15ab0b9987f2a335d9b"
           },
           {
             "content": "Listen to David talking about the conference. How long did he talk in the speech?",
@@ -3032,7 +3032,7 @@
     "questionType": "LISTENING",
     "id": "695682170731243929b0caf0",
     "createdAt": "2026-01-01T14:17:59.753Z",
-    "updatedAt": "2026-10-13T03:49:38.115Z",
+    "updatedAt": "2026-11-30T08:32:19.218Z",
     "__v": 0
   },
   {
@@ -3308,7 +3308,7 @@
     "questionType": "LISTENING",
     "id": "696fa2e05f30844cf4a950b2",
     "createdAt": "2026-01-20T15:44:32.616Z",
-    "updatedAt": "2026-10-13T03:49:38.169Z",
+    "updatedAt": "2026-11-30T08:32:19.266Z",
     "__v": 0
   },
   {
@@ -3585,7 +3585,7 @@
     ],
     "timeToDo": "1970-01-01T00:00:00.035Z",
     "title": "Đề bổ sung",
-    "updatedAt": "2026-10-13T03:49:38.221Z"
+    "updatedAt": "2026-11-30T08:32:19.314Z"
   },
   {
     "_id": "6a60d8342063db93c80e1908",
@@ -3860,7 +3860,7 @@
     "questionType": "LISTENING",
     "id": "6a60d8342063db93c80e1917",
     "createdAt": "2026-07-22T14:48:20.654Z",
-    "updatedAt": "2026-10-13T03:49:38.273Z",
+    "updatedAt": "2026-11-30T08:32:19.360Z",
     "__v": 0
   },
   {
@@ -4136,7 +4136,7 @@
     "questionType": "LISTENING",
     "id": "6a70620d4ced4bde8e68babb",
     "createdAt": "2026-08-03T09:40:29.719Z",
-    "updatedAt": "2026-10-13T03:49:38.325Z",
+    "updatedAt": "2026-11-30T08:32:19.406Z",
     "__v": 0
   },
   {
@@ -4355,7 +4355,7 @@
     "questionType": "LISTENING",
     "id": "6a8fb740faae25015590c517",
     "createdAt": "2026-08-27T04:04:16.384Z",
-    "updatedAt": "2026-10-13T03:49:38.375Z",
+    "updatedAt": "2026-11-30T08:32:19.453Z",
     "__v": 0
   },
   {
@@ -4631,7 +4631,7 @@
     "questionType": "LISTENING",
     "id": "6aab9e1c1a79973c382967b1",
     "createdAt": "2026-09-17T08:00:28.060Z",
-    "updatedAt": "2026-10-13T03:49:38.426Z",
+    "updatedAt": "2026-11-30T08:32:19.500Z",
     "__v": 0
   },
   {
@@ -4774,7 +4774,7 @@
     "questionType": "LISTENING",
     "id": "6ab22742c007e40dd20f56c0",
     "createdAt": "2026-09-22T06:59:14.640Z",
-    "updatedAt": "2026-10-13T03:49:38.476Z",
+    "updatedAt": "2026-11-30T08:32:19.547Z",
     "__v": 0
   },
   {
@@ -4898,7 +4898,7 @@
     "questionType": "LISTENING",
     "id": "6abcd32293772eddabfd3eee",
     "createdAt": "2026-09-30T09:15:14.686Z",
-    "updatedAt": "2026-10-13T03:49:38.525Z",
+    "updatedAt": "2026-11-30T08:32:19.593Z",
     "__v": 0
   },
   {
@@ -4918,251 +4918,156 @@
         "subSuggestion": "",
         "subQuestion": [
           {
-            "content": "What is the same about his aunt and his mother?",
-            "correctAnswer": "Thin",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866434339_e1007c9b5ec204a0_c1.mp3",
+            "content": "What time do they meet?",
+            "correctAnswer": "6.30pm",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1769004018393_f3ccde5275d3b787_audiotp_q3.mp3",
             "answerList": [
               {
-                "content": "They both have short hair"
+                "content": "6.30pm"
               },
               {
-                "content": "Thin"
+                "content": "8.00pm"
               },
               {
-                "content": "They both have blue eyes"
+                "content": "7.00pm"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,3],\"text\":\" I'm meeting my aunt for the first time this Saturday.\"},{\"timestamp\":[3,4.8],\"text\":\" My mom told me a bit about her.\"},{\"timestamp\":[4.8,7.88],\"text\":\" She's much taller, and her hair is short and dark,\"},{\"timestamp\":[7.88,10],\"text\":\" while my mom keeps her as long.\"},{\"timestamp\":[10,13.36],\"text\":\" But they're both really thin because they stay active and eat well.\"},{\"timestamp\":[13.36,20.35],\"text\":\" They even wear the same clothing size. As for eyes, my aunt's are blue, but mine are brown just like my mom's. [BLANK_AUDIO]\"}]</p>",
-            "_id": "6acdb672e5b45b4063c399e7"
+            "suggestion": "<p>[{\"timestamp\":[0,4.56],\"text\":\" Hey, I was just checking in to confirm what time we're meeting up tonight.\"},{\"timestamp\":[4.56,8.48],\"text\":\" I know we've been talking about hanging out, but I wanted to make sure.\"},{\"timestamp\":[8.48,12.88],\"text\":\" Are we still on for 6.30? That time works great for me,\"},{\"timestamp\":[12.88,16.08],\"text\":\" so I just wanted to double check if it's good for you too.\"},{\"timestamp\":[16.08,19.44],\"text\":\" Alright. Looking forward to it. See you then?\"}]</p>",
+            "_id": "6970e2fa58cb12223e942871"
           },
           {
-            "content": "Which destination does the woman choose?",
-            "correctAnswer": "Going to the south",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866479495_c014e3f153b021f9_c2.mp3",
+            "content": "What item did the man leave behind at his friend's place?",
+            "correctAnswer": "His bag",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/09/1790060830010_e06a7bf02095e792_c__u7.mp3",
             "answerList": [
               {
-                "content": "The central park"
+                "content": "His bag"
               },
               {
-                "content": "The mountains in the north"
+                "content": "His glasses"
               },
               {
-                "content": "Going to the south"
+                "content": "His phone"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,3.4],\"text\":\" I've got a few days off and I want to get away from the city.\"},{\"timestamp\":[3.4,7.6],\"text\":\" The central park sounded nice at first, but it's too close to home.\"},{\"timestamp\":[7.6,11.64],\"text\":\" The mountains in the north would be great for cycling, but a four-hour drive is too far\"},{\"timestamp\":[11.64,13.76],\"text\":\" for a short break.\"},{\"timestamp\":[13.76,null],\"text\":\" In the end, I've decided I'm going to the south. It's only an hour away, and the hills there are perfect for a quiet bike ride. by grind.\"}]</p>",
-            "_id": "6acdb672e5b45b4063c399e8"
+            "suggestion": "<p>[{\"timestamp\":[0,1.72],\"text\":\" Guess what happened last night?\"},{\"timestamp\":[1.72,6.12],\"text\":\" I went around to Tom's place for dinner, and when I got home I realized my bag was missing.\"},{\"timestamp\":[6.12,8.52],\"text\":\" I must have left it by a sofa.\"},{\"timestamp\":[8.52,13.44],\"text\":\" Good thing my phone and glasses were both in my pocket the whole time, so at least I didn't lose those.\"},{\"timestamp\":[13.44,15.48],\"text\":\" I'll swing by tomorrow to pick it up.\"}]</p>",
+            "_id": "6ab2291ec007e40dd20f5748"
           },
           {
-            "content": "When are they going to have their meal?",
-            "correctAnswer": "2:00 PM",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866479911_f1fdf95ccb521c77_c3.mp3",
+            "content": "A man is talking to his friend. Why does he need to learn to drive?",
+            "correctAnswer": "He has to drive to work",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768920081964_a2bd9b29bc484320_audio_de3_q9.mp3",
             "answerList": [
               {
-                "content": "2:00 PM"
+                "content": "To go on a road trip"
               },
               {
-                "content": "1:00 PM"
+                "content": "To take his family on vacations"
               },
               {
-                "content": "12:00 PM"
+                "content": "He has to drive to work"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,2.36],\"text\":\" Hi, I'm running late today.\"},{\"timestamp\":[2.36,4.48],\"text\":\" I had to stop at the pharmacy first,\"},{\"timestamp\":[4.48,6.04],\"text\":\" and now I'm still at the market\"},{\"timestamp\":[6.04,8.24],\"text\":\" picking up vegetables for our meal.\"},{\"timestamp\":[8.24,9.68],\"text\":\" I've got a lot left to buy,\"},{\"timestamp\":[9.68,12.28],\"text\":\" so I won't be back anytime soon.\"},{\"timestamp\":[12.28,13.92],\"text\":\" Just relax at home.\"},{\"timestamp\":[13.92,16.16],\"text\":\" We'll probably sit down to eat at about 2 p.m.\"},{\"timestamp\":[16.16,17.52],\"text\":\" once I get everything sorted.\"}]</p>",
-            "_id": "6acdb672e5b45b4063c399e9"
+            "suggestion": "<p>[{\"timestamp\":[0,4],\"text\":\" Hey Sarah, I've got some news. I'm moving to a new place.\"},{\"timestamp\":[4,7],\"text\":\" Oh really? That sounds exciting. Where's your new place?\"},{\"timestamp\":[7,12],\"text\":\" It's actually pretty far from my workplace and the public transport there isn't great.\"},{\"timestamp\":[12,16],\"text\":\" So I've been thinking, I need to learn how to drive.\"},{\"timestamp\":[16,21],\"text\":\" Yeah, that makes sense. It's hard to rely on public transport if it's not reliable.\"},{\"timestamp\":[21,23],\"text\":\" Have you ever driven before?\"},{\"timestamp\":[23,25.96],\"text\":\" Not really. I've always used buses and\"},{\"timestamp\":[25.96,30.2],\"text\":\" trains, but now it looks like I don't have a choice. I need to get a license.\"},{\"timestamp\":[30.2,34.28],\"text\":\" You'll get the hang of it. Driving will definitely make your commute easier.\"},{\"timestamp\":[34.28,39.2],\"text\":\" Are you planning to take lessons soon? Yeah, I'm gonna sign up for a\"},{\"timestamp\":[39.2,null],\"text\":\" driving school next week. Hopefully I can get it done quickly.\"}]</p>",
+            "_id": "69705931f5a181c9bea1fb31"
           },
           {
-            "content": "What was his main reason for picking this coat?",
-            "correctAnswer": "Because it will keep him warm",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866480223_92c0435a8fc2d3d5_c4.mp3",
+            "content": "Where should the visitors gather for the bus?",
+            "correctAnswer": "At the hotel's main entrance",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/09/1790060354080_c27e69a7389f76af_c__u2.mp3",
             "answerList": [
               {
-                "content": "Because it was the cheapest"
+                "content": "At the hotel's main entrance"
               },
               {
-                "content": "Because it was fashionable"
+                "content": "By the hotel's side entrance"
               },
               {
-                "content": "Because it will keep him warm"
+                "content": "In front of the cinema"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,2.54],\"text\":\" I bought a new coat for our camping trip.\"},{\"timestamp\":[2.54,6.9],\"text\":\" It wasn't the cheapest in the store, and the color isn't exactly fashionable, but that\"},{\"timestamp\":[6.9,8.4],\"text\":\" doesn't matter to me.\"},{\"timestamp\":[8.4,12.58],\"text\":\" We'll be outdoors at high altitude, where it gets very cold at night.\"},{\"timestamp\":[12.58,15.26],\"text\":\" I picked this one because it will keep me warm.\"},{\"timestamp\":[15.26,18.32],\"text\":\" It has a thick lining, but is still light enough to carry in my bag.\"}]</p>",
-            "_id": "6acdb672e5b45b4063c399ea"
+            "suggestion": "<p>[{\"timestamp\":[0,4.5],\"text\":\" For this evening's meal, let's gather by the side entrance of the hotel.\"},{\"timestamp\":[4.5,8.7],\"text\":\" No bus needed since the restaurant is within walking distance.\"},{\"timestamp\":[8.7,12.2],\"text\":\" Around midday tomorrow though, a coach will pick us up,\"},{\"timestamp\":[12.2,15.66],\"text\":\" so please be at the hotel's main entrance.\"},{\"timestamp\":[15.66,18.9],\"text\":\" Then tomorrow night, we'll all meet in front of the cinema.\"}]</p>",
+            "_id": "6ab2291ec007e40dd20f5744"
           },
           {
-            "content": "Where exactly is the noise coming from?",
-            "correctAnswer": "The third floor",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866480616_fd4fb312f0def981_c5.mp3",
+            "content": "Two friends are talking about their trip. What will the weather be like?",
+            "correctAnswer": "Cold and wet",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768920748820_def625d8506263df_audio_de5_q11.mp3",
             "answerList": [
               {
-                "content": "A\tThe first floor"
+                "content": "Cold and wet"
               },
               {
-                "content": "The third floor"
+                "content": "Hot and sunny"
               },
               {
-                "content": "The second floor"
+                "content": "Mild and dry"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,3.56],\"text\":\" Hello, I'm calling about a hammering noise in my building.\"},{\"timestamp\":[3.56,6.96],\"text\":\" I first thought it was from the second floor, directly above me,\"},{\"timestamp\":[6.96,8.6],\"text\":\" but that flat is empty.\"},{\"timestamp\":[8.6,10.8],\"text\":\" The neighbors are on holiday.\"},{\"timestamp\":[10.8,13.68],\"text\":\" I went up another flight and found the real source.\"},{\"timestamp\":[13.68,null],\"text\":\" A workman on the third floor is fitting a new kitchen. Could you ask him to stop by six? I need to study for my exams.\"}]</p>",
-            "_id": "6acdb672e5b45b4063c399eb"
+            "suggestion": "<p>[{\"timestamp\":[0,4.5],\"text\":\" Hey Sarah, are you excited about our trip next week?\"},{\"timestamp\":[4.5,9],\"text\":\" Hi Mike, yes, I can't wait. I've been looking forward to it for a long time.\"},{\"timestamp\":[9,15],\"text\":\" Me too. But I heard the weather is gonna be cold and wet. We should prepare for that.\"},{\"timestamp\":[15,21],\"text\":\" Oh no, I hope it doesn't rain too much. We need to pack our rain jackets and warm clothes.\"},{\"timestamp\":[21,24],\"text\":\" Definitely. I'll also bring an umbrella just in case.\"},{\"timestamp\":[24,28],\"text\":\" Good idea. Let's plan some fun indoor activities if the weather is bad.\"},{\"timestamp\":[28,34],\"text\":\" Yes, we can visit museums or try some local food. It will still be a great trip.\"}]</p>",
+            "_id": "6970e5f158cb12223e942bd3"
           },
           {
-            "content": "Which activity does the student sign up for?",
-            "correctAnswer": "The art club",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866481006_2be72f6d9cd12859_c6.mp3",
+            "content": "Jana is talking to her friend. What does Jana’s sister look like?",
+            "correctAnswer": "Short",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768920916872_2e44da87756b0865_audio_de6_q2.mp3",
             "answerList": [
               {
-                "content": "The music club"
+                "content": "Blonde"
               },
               {
-                "content": "The drama club"
+                "content": "Tall"
               },
               {
-                "content": "The art club"
+                "content": "Short"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,2.96],\"text\":\" I've been looking at the clubs available this term.\"},{\"timestamp\":[2.96,7.96],\"text\":\" The music club sounds fun, but you need your own instrument and I don't have one.\"},{\"timestamp\":[7.96,13.2],\"text\":\" My friend wants me to join the Drama Club, but I really don't enjoy performing on stage.\"},{\"timestamp\":[13.2,15.08],\"text\":\" So I've chosen the Art Club.\"},{\"timestamp\":[15.08,19.2],\"text\":\" They welcome beginners, and I'd love to learn portrait drawing rather than just copying\"},{\"timestamp\":[19.2,19.84],\"text\":\" pictures.\"}]</p>",
-            "_id": "6acdb672e5b45b4063c399ec"
+            "suggestion": "<p>[{\"timestamp\":[0,6.22],\"text\":\" Hey, could you do me a favor? My sister is waiting outside and I need you to give her my book.\"},{\"timestamp\":[6.84,10.54],\"text\":\" She's the one who is short and has straight hair, so you can't miss her.\"},{\"timestamp\":[10.54,16.64],\"text\":\" I also think she's wearing a blue jacket today if you see her, just hand it to her and I'll be so grateful.\"},{\"timestamp\":[17.08,19.08],\"text\":\" Thanks for helping me out.\"}]</p>",
+            "_id": "6970e87a58cb12223e9438f6"
           },
           {
-            "content": "Which place does Malik suggest visiting?",
-            "correctAnswer": "Town Hall",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866481417_ad815eab9e83ebad_c7.mp3",
+            "content": "What is the phone number of the store? (0080...) / A man calls the teleshop. What is the teleshop number?",
+            "correctAnswer": "201030",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921100456_ebd4b0ebeb3cb7b8_audio_de7_q8.mp3",
             "answerList": [
               {
-                "content": "Town Hall"
+                "content": "201030"
               },
               {
-                "content": "The library"
+                "content": "102030"
               },
               {
-                "content": "The community center"
+                "content": "301020"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,4.32],\"text\":\" Hey Mia, I was looking at the local events page and found something great.\"},{\"timestamp\":[4.32,7.92],\"text\":\" There's a free photography exhibition at the town hall this Saturday.\"},{\"timestamp\":[7.92,11.76],\"text\":\" I've always wanted to visit that building, so this is the perfect excuse.\"},{\"timestamp\":[11.76,13.76],\"text\":\" Let me know if you're free to come along.\"}]</p>",
-            "_id": "6acdb672e5b45b4063c399ed"
+            "suggestion": "<p>[{\"timestamp\":[0,4],\"text\":\" Hello, I need to call the teleshop for some information.\"},{\"timestamp\":[4,7],\"text\":\" My phone is not working. Can you remind me of the number?\"},{\"timestamp\":[7,16],\"text\":\" I think it starts with 2, 0, or 1, 0, or 3, 0, something. Is it 1, 0, 2, 0, 3, 0, 1, 0, 2, 0?\"},{\"timestamp\":[16,null],\"text\":\" No, wait, I remember now. It's 2, 0, 1, 0, 3, 0. I really need to order that new gadget. Thanks for your help.\"}]</p>",
+            "_id": "6970eb8f58cb12223e943c20"
           },
           {
-            "content": "How many years old is the city?",
-            "correctAnswer": "1,500 years old",
-            "file": "https://files.aptisacademy.com.vn/listening/2026/10/1791866481901_bcbf71b3a2b42c80_c8.mp3",
+            "content": "How long does it take to get to the station?",
+            "correctAnswer": "20 minutes",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921293562_9abc900e6429fbb1_audio_de8_q5.mp3",
             "answerList": [
               {
-                "content": "500 years old"
+                "content": "20 minutes"
               },
               {
-                "content": "1,000 years old"
+                "content": "15 minutes"
               },
               {
-                "content": "1,500 years old"
+                "content": "25 minutes"
               }
             ],
             "image": null,
-            "suggestion": "<p>[{\"timestamp\":[0,3.44],\"text\":\" Welcome to today's guided walk through the old quarter.\"},{\"timestamp\":[3.44,6.32],\"text\":\" Visitors always ask how old this place is.\"},{\"timestamp\":[6.32,8.72],\"text\":\" For years the exact date was debated,\"},{\"timestamp\":[8.72,10.84],\"text\":\" but researchers have now agreed.\"},{\"timestamp\":[10.84,15.16],\"text\":\" This city is approximately 1,500 years old.\"},{\"timestamp\":[15.16,18.52],\"text\":\" Take your time to look around and enjoy the history all around you.\"}]</p>",
-            "_id": "6acdb672e5b45b4063c399ee"
-          },
-          {
-            "content": "",
-            "correctAnswer": "",
-            "file": "",
-            "answerList": [
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              }
-            ],
-            "image": null,
-            "suggestion": "",
-            "_id": "6acdb672e5b45b4063c399ef"
-          },
-          {
-            "content": "",
-            "correctAnswer": "",
-            "file": "",
-            "answerList": [
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              }
-            ],
-            "image": null,
-            "suggestion": "",
-            "_id": "6acdb672e5b45b4063c399f0"
-          },
-          {
-            "content": "",
-            "correctAnswer": "",
-            "file": "",
-            "answerList": [
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              }
-            ],
-            "image": null,
-            "suggestion": "",
-            "_id": "6acdb672e5b45b4063c399f1"
-          },
-          {
-            "content": "",
-            "correctAnswer": "",
-            "file": "",
-            "answerList": [
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              }
-            ],
-            "image": null,
-            "suggestion": "",
-            "_id": "6acdb672e5b45b4063c399f2"
-          },
-          {
-            "content": "",
-            "correctAnswer": "",
-            "file": "",
-            "answerList": [
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              },
-              {
-                "content": ""
-              }
-            ],
-            "image": null,
-            "suggestion": "",
-            "_id": "6acdb672e5b45b4063c399f3"
+            "suggestion": "<p>[{\"timestamp\":[0,4.5],\"text\":\" It usually takes about 20 minutes to get to the station, depending on traffic.\"},{\"timestamp\":[4.5,8],\"text\":\" It's not too far, so it's a convenient trip to catch the train.\"}]</p>",
+            "_id": "6970ee3858cb12223e943ce3"
           }
         ],
         "isExample": "false",
@@ -5174,7 +5079,131 @@
     "questionType": "LISTENING",
     "id": "6acdb175d87a9c1eae4fb528",
     "createdAt": "2026-10-13T04:20:05.321Z",
-    "updatedAt": "2026-10-13T04:41:22.304Z",
+    "updatedAt": "2026-11-30T08:32:19.640Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aedeba2ce225b24a1c7e65e",
+    "title": "ĐỀ 18",
+    "timeToDo": "1970-01-01T00:00:00.035Z",
+    "description": null,
+    "questions": [
+      {
+        "questionTitle": "ĐỀ 18",
+        "content": "ĐỀ 18",
+        "answerList": [],
+        "correctAnswer": "",
+        "file": null,
+        "subQuestionAnswerList": [],
+        "suggestion": null,
+        "subSuggestion": "",
+        "subQuestion": [
+          {
+            "content": "What did the mother call her daughter to help her buy?",
+            "correctAnswer": "eggs",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768920068098_af90e96dbab15544_audio_de3_q1.mp3",
+            "answerList": [
+              {
+                "content": "eggs"
+              },
+              {
+                "content": "bread"
+              },
+              {
+                "content": "milk"
+              }
+            ],
+            "image": null,
+            "suggestion": "<p>[{\"timestamp\":[0,5],\"text\":\" Hi Sally, it's Mom. How are you? I just wanted to remind you about dinner tonight.\"},{\"timestamp\":[5,10],\"text\":\" We're having your favorite spaghetti. Don't forget to pick up your brother from school at 4 o'clock.\"},{\"timestamp\":[10,16],\"text\":\" Oh, and can you stop by the store on your way home? We're out of eggs and I need some to finish baking the cake.\"},{\"timestamp\":[16,18],\"text\":\" Thanks, sweetie.\"}]</p>",
+            "_id": "69705931f5a181c9bea1fb29"
+          },
+          {
+            "content": "The train was delayed. What time does the train leave? / Listen to a man talking about their train journey. What time did the train depart?",
+            "correctAnswer": "9:30",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921094436_f7903b555ab5a7e2_audio_de7_q2.mp3",
+            "answerList": [
+              {
+                "content": "9:00"
+              },
+              {
+                "content": "9:15"
+              },
+              {
+                "content": "9:30"
+              }
+            ],
+            "image": null,
+            "suggestion": "<p>[{\"timestamp\":[0,4],\"text\":\" This morning was rough at the station.\"},{\"timestamp\":[4,8],\"text\":\" I thought the train would leave around 9 o'clock, but I heard it would be delayed.\"},{\"timestamp\":[8,14],\"text\":\" It finally departed at 9.30, though some people said it might be even later.\"},{\"timestamp\":[14,21.01],\"text\":\" Usually, if it's delayed, it could leave as late as 10 o'clock. I'm glad it didn't take that long today. [BLANK_AUDIO]\"}]</p>",
+            "_id": "6970eb8f58cb12223e943c1a"
+          },
+          {
+            "content": "A woman is talking about her job. How is being a writer different from other jobs?",
+            "correctAnswer": "She works at irregular times",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921459195_a7becdb144a5e7f8_audio_de10_q3.mp3",
+            "answerList": [
+              {
+                "content": "She works 9 to 5"
+              },
+              {
+                "content": "She works at irregular times"
+              },
+              {
+                "content": "She works at a desk all day"
+              }
+            ],
+            "image": null,
+            "suggestion": "<p>[{\"timestamp\":[0,3.48],\"text\":\" Hello, my name is Sarah and I'm an artist.\"},{\"timestamp\":[3.48,7.68],\"text\":\" I paint pictures of nature like trees, rivers, and animals.\"},{\"timestamp\":[7.68,11.56],\"text\":\" I love using bright colors to make my art happy and full of life.\"},{\"timestamp\":[11.56,17.2],\"text\":\" My job is very fun, but I work irregular hours, sometimes late at night or on weekends.\"},{\"timestamp\":[17.2,20.96],\"text\":\" When I have inspiration, I paint for many hours without a break.\"},{\"timestamp\":[20.96,26],\"text\":\" I sell my paintings and galleries and online, and it makes me really happy when people like my work.\"},{\"timestamp\":[26,29],\"text\":\" Creating art is the best job for me.\"}]</p>",
+            "_id": "6970f0bd58cb12223e943e4c"
+          },
+          {
+            "content": "What time does the class begin?",
+            "correctAnswer": "6:30",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/09/1790759713764_50c9999127a1f8a6_cau4.mp3",
+            "answerList": [
+              {
+                "content": "6:30"
+              },
+              {
+                "content": "6:15"
+              },
+              {
+                "content": "6:45"
+              }
+            ],
+            "image": null,
+            "suggestion": "<p>[{\"timestamp\":[0,2.44],\"text\":\" Hey quick message about tonight's workout class.\"},{\"timestamp\":[2.44,6.24],\"text\":\" I thought it kicked off at a quarter past 6 but I double checked the schedule and that's\"},{\"timestamp\":[6.24,8.08],\"text\":\" actually the kid's session.\"},{\"timestamp\":[8.08,10.32],\"text\":\" Our class really starts at half past 6.\"},{\"timestamp\":[10.32,14.72],\"text\":\" I might get that closer to 7 if traffic's bad so please don't wait around for me outside.\"}]</p>",
+            "_id": "6abcd32293772eddabfd3eec"
+          },
+          {
+            "content": "A woman is talking about her job. What encouraged her to become a scientist?",
+            "correctAnswer": "A large stone",
+            "file": "https://files.aptisacademy.com.vn/listening/2026/01/1768921994129_50855cd655cfe62a_audio_de12_q5.mp3",
+            "answerList": [
+              {
+                "content": "Her mother's support"
+              },
+              {
+                "content": "A large stone"
+              },
+              {
+                "content": "A book she read"
+              }
+            ],
+            "image": null,
+            "suggestion": "<p>[{\"timestamp\":[0,6],\"text\":\" I've always loved science, but there was a moment that really encouraged me to become a scientist.\"},{\"timestamp\":[6,11],\"text\":\" I remember when I was a child I found a large stone during a school trip.\"},{\"timestamp\":[11,14],\"text\":\" It sparked my curiosity about geology.\"},{\"timestamp\":[14,17],\"text\":\" My mother also inspired me to explore my interests in science.\"},{\"timestamp\":[17,null],\"text\":\" Of course, I used the computer a lot now for my research, but that stone was the beginning.\"}]</p>",
+            "_id": "697190efd158761fc1003e57"
+          }
+        ],
+        "isExample": "false",
+        "image": null,
+        "_id": "6aedf15ab0b9987f2a335d96"
+      }
+    ],
+    "questionPart": "ONE",
+    "questionType": "LISTENING",
+    "id": "6aedeba2ce225b24a1c7e661",
+    "createdAt": "2026-11-06T15:00:50.420Z",
+    "updatedAt": "2026-11-30T08:32:19.688Z",
     "__v": 0
   }
 ]

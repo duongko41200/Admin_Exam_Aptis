@@ -107,6 +107,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "6955d6815723012229d3eff0"
       },
       "skill": "READING",
@@ -114,7 +115,7 @@
       "id": "6955d6815723012229d3f001"
     },
     "createdAt": "2026-01-01T02:05:53.924Z",
-    "updatedAt": "2026-06-17T09:38:01.253Z",
+    "updatedAt": "2026-11-30T08:32:27.911Z",
     "__v": 0
   },
   {
@@ -225,6 +226,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1301027e8fed251495710"
       },
       "skill": "READING",
@@ -232,7 +234,7 @@
       "id": "69ce8f13650c2c0a4a1a722a"
     },
     "createdAt": "2026-01-01T02:40:22.514Z",
-    "updatedAt": "2026-06-17T09:38:01.296Z",
+    "updatedAt": "2026-11-30T08:32:27.958Z",
     "__v": 0
   },
   {
@@ -343,6 +345,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69c2128f683ec8b79c910378"
       },
       "skill": "READING",
@@ -350,7 +353,7 @@
       "id": "69ce8f13650c2c0a4a1a7236"
     },
     "createdAt": "2026-01-01T02:53:48.107Z",
-    "updatedAt": "2026-06-17T09:38:01.362Z",
+    "updatedAt": "2026-11-30T08:32:28.005Z",
     "__v": 0
   },
   {
@@ -461,6 +464,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b12f9d27e8fed2514954ac"
       },
       "skill": "READING",
@@ -468,7 +472,7 @@
       "id": "69ce8f13650c2c0a4a1a7242"
     },
     "createdAt": "2026-01-04T14:17:44.696Z",
-    "updatedAt": "2026-06-17T09:38:01.411Z",
+    "updatedAt": "2026-11-30T08:32:28.053Z",
     "__v": 0
   },
   {
@@ -579,6 +583,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b12fcb27e8fed25149561d"
       },
       "skill": "READING",
@@ -586,7 +591,7 @@
       "id": "69ce8f13650c2c0a4a1a724e"
     },
     "createdAt": "2026-01-04T14:19:36.737Z",
-    "updatedAt": "2026-06-17T09:38:01.462Z",
+    "updatedAt": "2026-11-30T08:32:28.098Z",
     "__v": 0
   },
   {
@@ -697,6 +702,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69c2127c683ec8b79c910310"
       },
       "skill": "READING",
@@ -704,7 +710,7 @@
       "id": "69ce8f13650c2c0a4a1a725a"
     },
     "createdAt": "2026-01-04T14:21:35.341Z",
-    "updatedAt": "2026-06-17T09:38:01.513Z",
+    "updatedAt": "2026-11-30T08:32:28.143Z",
     "__v": 0
   },
   {
@@ -815,6 +821,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b130a227e8fed25149596a"
       },
       "skill": "READING",
@@ -822,7 +829,7 @@
       "id": "69ce8f13650c2c0a4a1a7266"
     },
     "createdAt": "2026-01-04T14:24:09.320Z",
-    "updatedAt": "2026-06-17T09:38:01.557Z",
+    "updatedAt": "2026-11-30T08:32:28.191Z",
     "__v": 0
   },
   {
@@ -933,6 +940,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b130bb27e8fed2514959eb"
       },
       "skill": "READING",
@@ -940,7 +948,7 @@
       "id": "69ce8f13650c2c0a4a1a7272"
     },
     "createdAt": "2026-01-04T14:26:29.539Z",
-    "updatedAt": "2026-06-17T09:38:01.600Z",
+    "updatedAt": "2026-11-30T08:32:28.236Z",
     "__v": 0
   },
   {
@@ -1051,6 +1059,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b130d827e8fed251495a66"
       },
       "skill": "READING",
@@ -1058,7 +1067,7 @@
       "id": "69ce8f13650c2c0a4a1a727e"
     },
     "createdAt": "2026-01-04T14:29:18.404Z",
-    "updatedAt": "2026-06-17T09:38:01.643Z",
+    "updatedAt": "2026-11-30T08:32:28.281Z",
     "__v": 0
   },
   {
@@ -1169,6 +1178,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b130fc27e8fed251495adb"
       },
       "skill": "READING",
@@ -1176,7 +1186,7 @@
       "id": "69ce8f13650c2c0a4a1a728a"
     },
     "createdAt": "2026-01-04T14:34:49.213Z",
-    "updatedAt": "2026-06-17T09:38:01.691Z",
+    "updatedAt": "2026-11-30T08:32:28.326Z",
     "__v": 0
   },
   {
@@ -1287,6 +1297,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69c21264683ec8b79c9102a8"
       },
       "skill": "READING",
@@ -1294,7 +1305,7 @@
       "id": "69ce8f13650c2c0a4a1a7296"
     },
     "createdAt": "2026-01-04T14:36:48.143Z",
-    "updatedAt": "2026-06-17T09:38:01.738Z",
+    "updatedAt": "2026-11-30T08:32:28.375Z",
     "__v": 0
   },
   {
@@ -1405,6 +1416,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1318227e8fed251495d49"
       },
       "skill": "READING",
@@ -1412,7 +1424,7 @@
       "id": "69ce8f13650c2c0a4a1a72ae"
     },
     "createdAt": "2026-01-04T14:48:23.153Z",
-    "updatedAt": "2026-06-17T09:38:01.832Z",
+    "updatedAt": "2026-11-30T08:32:28.419Z",
     "__v": 0
   },
   {
@@ -1523,6 +1535,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b131a127e8fed251495db2"
       },
       "skill": "READING",
@@ -1530,7 +1543,7 @@
       "id": "69ce8f13650c2c0a4a1a72ba"
     },
     "createdAt": "2026-01-04T14:51:50.178Z",
-    "updatedAt": "2026-06-17T09:38:01.879Z",
+    "updatedAt": "2026-11-30T08:32:28.464Z",
     "__v": 0
   },
   {
@@ -1641,6 +1654,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69c2123c683ec8b79c9101c0"
       },
       "skill": "READING",
@@ -1648,7 +1662,7 @@
       "id": "69c2123c683ec8b79c9101d1"
     },
     "createdAt": "2026-03-24T04:25:32.698Z",
-    "updatedAt": "2026-06-17T09:38:01.926Z",
+    "updatedAt": "2026-11-30T08:32:28.509Z",
     "__v": 0
   },
   {
@@ -1759,6 +1773,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69d715b0616c4837526b8f17"
       },
       "skill": "READING",
@@ -1766,7 +1781,126 @@
       "id": "69d715b0616c4837526b8f28"
     },
     "createdAt": "2026-04-09T02:57:52.548Z",
-    "updatedAt": "2026-06-17T09:38:01.970Z",
+    "updatedAt": "2026-11-30T08:32:28.554Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b0d406a6ecf97ba4a591ad5",
+    "data": {
+      "title": "Using transportation",
+      "timeToDo": 35,
+      "questions": {
+        "questionTitle": "Using transportation",
+        "content": "<p><strong style=\"color: rgb(0, 0, 0);\">A:</strong><span style=\"color: rgb(92, 92, 92);\"> I try to use environmentally friendly transport whenever I can. I walk to the shops and take the tram to work, even though driving would be a little faster. I really wish more people in my city would do the same, because the air here is getting worse every year.</span></p><p><strong style=\"color: rgb(0, 0, 0);\">B:</strong><span style=\"color: rgb(92, 92, 92);\"> I usually cycle to university because it is cheap and keeps me fit. However, when it snows I have no choice but to take the bus, which is always crowded on cold days. I've heard that a new train line is going to open next year with a station right next to our campus, and I'm really looking forward to it. I might stop cycling altogether.</span></p><p><strong style=\"color: rgb(0, 0, 0);\">C:</strong><span style=\"color: rgb(92, 92, 92);\"> I normally drive to work because it is the most comfortable option for me. The problem is that it is almost impossible to find a parking space near my office, so I often waste twenty minutes driving around. On top of that, petrol has become so expensive that driving now costs me far more than it used to.</span></p><p><strong style=\"color: rgb(0, 0, 0);\">D:</strong><span style=\"color: rgb(92, 92, 92);\"> Where I live, public transport isn't very useful. I start work quite early in the morning, but the first bus doesn't begin its route until after I have already left for work, so I can't rely on it. Instead, I usually travel with some friends in one of their cars. To be honest, I enjoy it, because we chat the whole way and the journey goes by quickly.</span></p><p><br></p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "numberOrder": null,
+            "content": "Person A",
+            "_id": "6b0d406a6ecf97ba4a591ad7",
+            "id": "6b0d406a6ecf97ba4a591ad8"
+          },
+          {
+            "numberOrder": null,
+            "content": "Person B",
+            "_id": "6b0d406a6ecf97ba4a591ad9",
+            "id": "6b0d406a6ecf97ba4a591ada"
+          },
+          {
+            "numberOrder": null,
+            "content": "Person C",
+            "_id": "6b0d406a6ecf97ba4a591adb",
+            "id": "6b0d406a6ecf97ba4a591adc"
+          },
+          {
+            "numberOrder": null,
+            "content": "Person D",
+            "_id": "6b0d406a6ecf97ba4a591add",
+            "id": "6b0d406a6ecf97ba4a591ade"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.65;\"><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — Using transportation</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">A:</strong> Tôi cố gắng sử dụng phương tiện giao thông thân thiện với môi trường bất cứ khi nào có thể. Tôi đi bộ đến cửa hàng và đi tàu điện đến chỗ làm, dù lái xe sẽ nhanh hơn một chút. Tôi thực sự mong nhiều người trong thành phố cũng làm như vậy, vì không khí ở đây ngày càng tệ hơn mỗi năm.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">B:</strong> Tôi thường đạp xe đến trường đại học vì rẻ và giúp tôi khỏe mạnh. Tuy nhiên, khi trời có tuyết tôi không còn cách nào khác ngoài đi xe buýt, xe buýt lúc nào cũng đông vào những ngày lạnh. Tôi nghe nói một tuyến tàu mới sẽ mở vào năm sau với nhà ga ngay cạnh khuôn viên trường, và tôi rất mong chờ điều đó. Có thể tôi sẽ ngừng đạp xe hoàn toàn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">C:</strong> Tôi thường lái xe đi làm vì đó là lựa chọn thoải mái nhất. Vấn đề là gần như không thể tìm được chỗ đậu xe gần văn phòng, nên tôi thường mất hai mươi phút lái vòng vòng. Thêm vào đó, xăng đã trở nên đắt đỏ đến mức chi phí lái xe giờ đây tốn kém hơn nhiều so với trước.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">D:</strong> Nơi tôi sống, giao thông công cộng không hữu ích lắm. Tôi bắt đầu làm việc khá sớm vào buổi sáng, nhưng chuyến xe buýt đầu tiên không bắt đầu chạy cho đến sau khi tôi đã rời nhà đi làm rồi, nên tôi không thể dựa vào nó. Thay vào đó, tôi thường đi cùng vài người bạn trên xe của họ. Thành thật mà nói, tôi thích điều đó, vì chúng tôi trò chuyện suốt đường đi và chuyến đi trôi qua rất nhanh.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích từng câu hỏi</p><ol style=\"margin:0;padding-left:20px;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">1. Ai muốn người khác chọn phương tiện xanh hơn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I really wish more people in my city would do the same\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A nói mình đi bộ và đi tàu điện (phương tiện thân thiện môi trường) rồi bày tỏ mong muốn \"nhiều người cũng làm như vậy\" — tức là muốn người khác chọn phương tiện xanh hơn.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">2. Ai sử dụng giao thông công cộng khi thời tiết xấu?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"when it snows I have no choice but to take the bus\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B thường đạp xe, nhưng khi trời có tuyết (thời tiết xấu) thì phải chuyển sang đi xe buýt (giao thông công cộng).</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">3. Ai có thể thay đổi cách đi lại trong tương lai?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"a new train line is going to open next year… I might stop cycling altogether\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B nói rằng tuyến tàu mới sẽ mở gần trường và \"có thể ngừng đạp xe hoàn toàn\" — đây là dấu hiệu rõ ràng sẽ thay đổi cách đi lại.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">4. Ai gặp khó khăn trong việc tìm chỗ đậu xe?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"it is almost impossible to find a parking space near my office, so I often waste twenty minutes driving around\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C nói rõ ràng \"gần như không thể tìm chỗ đậu xe\" và phải mất 20 phút lái vòng vòng.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">5. Ai nghĩ giao thông công cộng ở khu vực mình không hiệu quả?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"public transport isn't very useful. I start work quite early… but the first bus doesn't begin its route until after I have already left for work\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D nói thẳng \"giao thông công cộng không hữu ích lắm\" vì xe buýt chạy muộn hơn giờ D đi làm — không đáp ứng được nhu cầu.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">6. Ai thích đi chung đường với người khác?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"we chat the whole way and the journey goes by quickly\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D đi cùng bạn bè và nói \"trò chuyện suốt đường đi, chuyến đi trôi qua rất nhanh\" — thể hiện sự thích thú khi đi chung.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">7. Ai phàn nàn rằng chi phí đi lại đã trở nên đắt hơn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"petrol has become so expensive that driving now costs me far more than it used to\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C phàn nàn giá xăng tăng khiến chi phí lái xe \"tốn kém hơn nhiều so với trước\" — đây là sự so sánh rõ ràng giữa trước và bây giờ.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "Who wants other people to choose greener transport?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d406a6ecf97ba4a591adf"
+          },
+          {
+            "content": "Who uses public transport when the weather is bad?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d406a6ecf97ba4a591ae0"
+          },
+          {
+            "content": "Who may change the way they travel in the future?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d406a6ecf97ba4a591ae1"
+          },
+          {
+            "content": "Who has difficulty finding somewhere to park?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d406a6ecf97ba4a591ae2"
+          },
+          {
+            "content": "Who thinks public transport in their area is not efficient?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d406a6ecf97ba4a591ae3"
+          },
+          {
+            "content": "Who enjoys sharing a journey with other people?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d406a6ecf97ba4a591ae4"
+          },
+          {
+            "content": "Who complains that their journey has become more expensive?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "6b0d406a6ecf97ba4a591ae5"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "THREE",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "6b0d406a6ecf97ba4a591ad6",
+        "id": "6b0d406a6ecf97ba4a591ae6"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "6b0d406a6ecf97ba4a591ae7"
+    },
+    "createdAt": "2026-11-30T09:22:50.120Z",
+    "updatedAt": "2026-11-30T09:22:50.120Z",
     "__v": 0
   },
   {
@@ -1877,6 +2011,7 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69d71716616c4837526b8f2f"
       },
       "skill": "READING",
@@ -1884,7 +2019,7 @@
       "id": "69d71716616c4837526b8f40"
     },
     "createdAt": "2026-04-09T03:03:50.835Z",
-    "updatedAt": "2026-06-17T09:38:02.010Z",
+    "updatedAt": "2026-11-30T08:32:28.599Z",
     "__v": 0
   },
   {
@@ -1997,12 +2132,13 @@
         "isExample": false,
         "questionPart": "THREE",
         "image": null,
+        "exampleSentence": null,
         "_id": "69b1315f27e8fed251495cb0"
       },
       "skill": "READING",
       "description": null,
       "id": "69ce8f13650c2c0a4a1a72a2"
     },
-    "updatedAt": "2026-06-17T09:38:01.784Z"
+    "updatedAt": "2026-11-30T08:32:28.644Z"
   }
 ]
