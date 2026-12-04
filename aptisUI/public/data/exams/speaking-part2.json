@@ -4,7 +4,6 @@
     "title": "Vội vã",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Vội vã",
@@ -54,7 +53,7 @@
     "questionType": "SPEAKING",
     "id": "68e4ee0953b4655eba3f0deb",
     "createdAt": "2025-10-07T10:40:09.092Z",
-    "updatedAt": "2026-06-17T09:38:03.704Z",
+    "updatedAt": "2026-12-01T02:30:50.244Z",
     "__v": 0
   },
   {
@@ -62,7 +61,6 @@
     "title": "Đi đâu đó với bạn bè",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Đi đâu đó với bạn bè",
@@ -110,7 +108,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d19853b4655eba3f0eb8",
     "createdAt": "2025-10-08T02:51:04.933Z",
-    "updatedAt": "2026-06-17T09:38:03.788Z",
+    "updatedAt": "2026-12-01T02:30:50.300Z",
     "__v": 0
   },
   {
@@ -118,7 +116,6 @@
     "title": "Làm việc trong văn phòng",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "The picture shows a modern open-plan office with four people working at wooden desks, all wearing face masks. On the right, a woman with long dark hair, wearing a black top with a yellow pattern, sits at a desk holding some papers/documents in her hands; in front of her on the table are an open laptop and a smartphone. Across the same table, another person wearing headphones is typing on a keyboard in front of a desktop computer monitor, with a notebook, pens, and a blue folder nearby. In the background, two more people are seated at a second desk, one in a light blue top working on a laptop; a whiteboard is visible on the far wall. Behind them are large windows with white blinds looking out onto an outdoor walkway with plants. On the right-hand wall hang three framed abstract paintings depicting mountains/desert scenery in orange, teal, and yellow tones. The office has grey carpet flooring and white ergonomic chairs.",
     "questions": [
       {
         "questionTitle": "Làm việc trong văn phòng",
@@ -166,7 +163,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d3c053b4655eba3f0ef0",
     "createdAt": "2025-10-08T03:00:16.366Z",
-    "updatedAt": "2026-06-17T09:38:03.971Z",
+    "updatedAt": "2026-12-01T02:30:50.352Z",
     "__v": 0
   },
   {
@@ -174,7 +171,6 @@
     "title": "1 người đọc sách, một người chơi game",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "1 người đọc sách, một người chơi game",
@@ -222,7 +218,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d60c53b4655eba3f0f0c",
     "createdAt": "2025-10-08T03:10:04.012Z",
-    "updatedAt": "2026-06-17T09:38:04.055Z",
+    "updatedAt": "2026-12-01T02:30:50.404Z",
     "__v": 0
   },
   {
@@ -230,7 +226,6 @@
     "title": "Xem triển lãm tranh",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Xem triển lãm tranh",
@@ -278,7 +273,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d68853b4655eba3f0f1a",
     "createdAt": "2025-10-08T03:12:08.089Z",
-    "updatedAt": "2026-06-17T09:38:04.100Z",
+    "updatedAt": "2026-12-01T02:30:50.456Z",
     "__v": 0
   },
   {
@@ -286,7 +281,6 @@
     "title": "Cô gái đi siêu thị",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "The picture shows a young woman with long dark hair, wearing a white blouse, standing in a supermarket in the fresh produce/vegetable section. She is smiling and looking down at a piece of paper (a shopping list) that she is holding and writing on with a pen. In front of her is an orange shopping trolley/basket already filled with fruits and vegetables, including pineapples, red cabbage, bananas, lettuce, and other colourful produce. To her left are shelves stocked with packaged vegetables such as mushrooms, bean sprouts, and leafy greens. In the background, a green plant display and another person can be seen faintly. The overall scene shows her carefully checking off items on her shopping list while grocery shopping.",
     "questions": [
       {
         "questionTitle": "Cô gái đi siêu thị",
@@ -334,7 +328,7 @@
     "questionType": "SPEAKING",
     "id": "68e5dafe53b4655eba3f0f52",
     "createdAt": "2025-10-08T03:31:10.212Z",
-    "updatedAt": "2026-06-17T09:38:04.285Z",
+    "updatedAt": "2026-12-01T02:30:50.509Z",
     "__v": 0
   },
   {
@@ -342,7 +336,6 @@
     "title": "Nấu ăn cho gia đình",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Nấu ăn cho gia đình",
@@ -390,7 +383,7 @@
     "questionType": "SPEAKING",
     "id": "68e5db8653b4655eba3f0f60",
     "createdAt": "2025-10-08T03:33:26.620Z",
-    "updatedAt": "2026-06-17T09:38:04.328Z",
+    "updatedAt": "2026-12-01T02:30:50.561Z",
     "__v": 0
   },
   {
@@ -398,7 +391,6 @@
     "title": "Đi du lịch theo nhóm",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Đi du lịch theo nhóm",
@@ -446,7 +438,7 @@
     "questionType": "SPEAKING",
     "id": "68e5e2ae53b4655eba3f0fe3",
     "createdAt": "2025-10-08T04:03:58.755Z",
-    "updatedAt": "2026-06-17T09:38:04.467Z",
+    "updatedAt": "2026-12-01T02:30:50.614Z",
     "__v": 0
   },
   {
@@ -454,7 +446,6 @@
     "title": "Mua sắm cùng bạn bè",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Mua sắm cùng bạn bè",
@@ -502,7 +493,7 @@
     "questionType": "SPEAKING",
     "id": "68e5e3e653b4655eba3f100d",
     "createdAt": "2025-10-08T04:09:10.666Z",
-    "updatedAt": "2026-06-17T09:38:04.559Z",
+    "updatedAt": "2026-12-01T02:30:50.669Z",
     "__v": 0
   },
   {
@@ -510,7 +501,6 @@
     "title": "3 người nằm trên cỏ đọc sách",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "3 người nằm trên cỏ đọc sách",
@@ -560,7 +550,7 @@
     "questionType": "SPEAKING",
     "id": "68f0a60753b4655eba3f27fa",
     "createdAt": "2025-10-16T08:00:07.534Z",
-    "updatedAt": "2026-06-17T09:38:05.053Z",
+    "updatedAt": "2026-12-01T02:30:50.722Z",
     "__v": 0
   },
   {
@@ -568,7 +558,6 @@
     "title": "Mẹ và con đọc sách trên giường",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Mẹ và con đọc sách trên giường",
@@ -618,7 +607,7 @@
     "questionType": "SPEAKING",
     "id": "68f0bea153b4655eba3f28db",
     "createdAt": "2025-10-16T09:45:05.397Z",
-    "updatedAt": "2026-06-17T09:38:05.735Z",
+    "updatedAt": "2026-12-01T02:30:50.777Z",
     "__v": 0
   },
   {
@@ -626,7 +615,6 @@
     "title": "Gia đình trong phòng khách",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Gia đình trong phòng khách",
@@ -676,7 +664,7 @@
     "questionType": "SPEAKING",
     "id": "68f0fbe053b4655eba3f2ac9",
     "createdAt": "2025-10-16T14:06:24.268Z",
-    "updatedAt": "2026-06-17T09:38:05.602Z",
+    "updatedAt": "2026-12-01T02:30:50.834Z",
     "__v": 0
   },
   {
@@ -684,7 +672,6 @@
     "title": "Người đàn ông viết thư",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Người đàn ông viết thư",
@@ -734,7 +721,7 @@
     "questionType": "SPEAKING",
     "id": "68f0ff6653b4655eba3f2b95",
     "createdAt": "2025-10-16T14:21:26.305Z",
-    "updatedAt": "2026-06-17T09:38:05.558Z",
+    "updatedAt": "2026-12-01T02:30:50.887Z",
     "__v": 0
   },
   {
@@ -742,7 +729,6 @@
     "title": "Hai mẹ con cưỡi ngựa",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Hai mẹ con cưỡi ngựa",
@@ -790,7 +776,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d4a953b4655eba3f0efe",
     "createdAt": "2025-10-08T03:04:09.739Z",
-    "updatedAt": "2026-06-17T09:38:04.013Z",
+    "updatedAt": "2026-12-01T02:30:50.944Z",
     "__v": 0
   },
   {
@@ -798,7 +784,6 @@
     "title": "Cô gái đọc sách trên bãi cỏ",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Cô gái đọc sách trên bãi cỏ",
@@ -846,7 +831,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d89b53b4655eba3f0f36",
     "createdAt": "2025-10-08T03:20:59.440Z",
-    "updatedAt": "2026-06-17T09:38:04.194Z",
+    "updatedAt": "2026-12-01T02:30:50.997Z",
     "__v": 0
   },
   {
@@ -854,7 +839,6 @@
     "title": "Gia đình ngồi trên ô tô",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Gia đình ngồi trên ô tô",
@@ -902,7 +886,7 @@
     "questionType": "SPEAKING",
     "id": "68e5e33853b4655eba3f0ff1",
     "createdAt": "2025-10-08T04:06:16.526Z",
-    "updatedAt": "2026-06-17T09:38:04.516Z",
+    "updatedAt": "2026-12-01T02:30:51.059Z",
     "__v": 0
   },
   {
@@ -910,7 +894,6 @@
     "title": "Ăn ở ngoài",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Ăn ở ngoài",
@@ -958,7 +941,7 @@
     "questionType": "SPEAKING",
     "id": "68e5e46153b4655eba3f101b",
     "createdAt": "2025-10-08T04:11:13.068Z",
-    "updatedAt": "2026-06-17T09:38:04.604Z",
+    "updatedAt": "2026-12-01T02:30:51.112Z",
     "__v": 0
   },
   {
@@ -966,7 +949,6 @@
     "title": "Gọi điện thoại",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Gọi điện thoại",
@@ -1014,7 +996,7 @@
     "questionType": "SPEAKING",
     "id": "68ea011253b4655eba3f1715",
     "createdAt": "2025-10-11T07:02:42.335Z",
-    "updatedAt": "2026-06-17T09:38:04.782Z",
+    "updatedAt": "2026-12-01T02:30:51.169Z",
     "__v": 0
   },
   {
@@ -1022,7 +1004,6 @@
     "title": "2 vợ chồng dọn nhà",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "2 vợ chồng dọn nhà",
@@ -1072,7 +1053,7 @@
     "questionType": "SPEAKING",
     "id": "68f0a49553b4655eba3f27d0",
     "createdAt": "2025-10-16T07:53:57.075Z",
-    "updatedAt": "2026-06-17T09:38:04.922Z",
+    "updatedAt": "2026-12-01T02:30:51.223Z",
     "__v": 0
   },
   {
@@ -1080,7 +1061,6 @@
     "title": "Ảnh cưới",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Ảnh cưới",
@@ -1130,7 +1110,7 @@
     "questionType": "SPEAKING",
     "id": "68f0b73b53b4655eba3f2839",
     "createdAt": "2025-10-16T09:13:31.555Z",
-    "updatedAt": "2026-06-17T09:38:05.141Z",
+    "updatedAt": "2026-12-01T02:30:51.275Z",
     "__v": 0
   },
   {
@@ -1138,7 +1118,6 @@
     "title": "Người đàn ông đang nhảy",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Người đàn ông đang nhảy",
@@ -1188,7 +1167,7 @@
     "questionType": "SPEAKING",
     "id": "68f0bb4b53b4655eba3f2895",
     "createdAt": "2025-10-16T09:30:51.313Z",
-    "updatedAt": "2026-06-17T09:38:05.966Z",
+    "updatedAt": "2026-12-01T02:30:51.327Z",
     "__v": 0
   },
   {
@@ -1196,7 +1175,6 @@
     "title": "Nhóm người chơi vòng lắc eo",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Nhóm người chơi vòng lắc eo",
@@ -1246,7 +1224,7 @@
     "questionType": "SPEAKING",
     "id": "68f0bc2f53b4655eba3f28a3",
     "createdAt": "2025-10-16T09:34:39.965Z",
-    "updatedAt": "2026-06-17T09:38:05.920Z",
+    "updatedAt": "2026-12-01T02:30:51.379Z",
     "__v": 0
   },
   {
@@ -1254,7 +1232,6 @@
     "title": "Gia đình đi picnic",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Gia đình đi picnic",
@@ -1304,7 +1281,7 @@
     "questionType": "SPEAKING",
     "id": "68f0bd0253b4655eba3f28bf",
     "createdAt": "2025-10-16T09:38:10.390Z",
-    "updatedAt": "2026-06-17T09:38:05.825Z",
+    "updatedAt": "2026-12-01T02:30:51.430Z",
     "__v": 0
   },
   {
@@ -1312,7 +1289,6 @@
     "title": "4 người đàn ông leo núi",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "4 người đàn ông leo núi",
@@ -1362,7 +1338,7 @@
     "questionType": "SPEAKING",
     "id": "68f0fa1f53b4655eba3f2a06",
     "createdAt": "2025-10-16T13:58:55.245Z",
-    "updatedAt": "2026-06-17T09:38:05.692Z",
+    "updatedAt": "2026-12-01T02:30:51.482Z",
     "__v": 0
   },
   {
@@ -1370,7 +1346,6 @@
     "title": "2 bố con ăn sáng",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "2 bố con ăn sáng",
@@ -1420,7 +1395,7 @@
     "questionType": "SPEAKING",
     "id": "68f1014253b4655eba3f2c10",
     "createdAt": "2025-10-16T14:29:22.219Z",
-    "updatedAt": "2026-06-17T09:38:05.511Z",
+    "updatedAt": "2026-12-01T02:30:51.535Z",
     "__v": 0
   },
   {
@@ -1428,7 +1403,6 @@
     "title": "Làm việc khi người khác ngủ",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Làm việc khi người khác ngủ",
@@ -1476,7 +1450,7 @@
     "questionType": "SPEAKING",
     "id": "68e4ef0353b4655eba3f0df9",
     "createdAt": "2025-10-07T10:44:19.372Z",
-    "updatedAt": "2026-06-17T09:38:03.746Z",
+    "updatedAt": "2026-12-01T02:30:51.588Z",
     "__v": 0
   },
   {
@@ -1484,7 +1458,6 @@
     "title": "Người đi xe Bus",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Người đi xe Bus",
@@ -1532,7 +1505,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d96653b4655eba3f0f44",
     "createdAt": "2025-10-08T03:24:22.210Z",
-    "updatedAt": "2026-06-17T09:38:04.241Z",
+    "updatedAt": "2026-12-01T02:30:51.641Z",
     "__v": 0
   },
   {
@@ -1540,7 +1513,6 @@
     "title": "Trò chuyện chân thành",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Trò chuyện chân thành",
@@ -1588,7 +1560,7 @@
     "questionType": "SPEAKING",
     "id": "68e5dc8053b4655eba3f0f7c",
     "createdAt": "2025-10-08T03:37:36.912Z",
-    "updatedAt": "2026-06-17T09:38:04.375Z",
+    "updatedAt": "2026-12-01T02:30:51.693Z",
     "__v": 0
   },
   {
@@ -1596,7 +1568,6 @@
     "title": "Nhận tin tốt",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Nhận tin tốt",
@@ -1646,7 +1617,7 @@
     "questionType": "SPEAKING",
     "id": "68e5e63c53b4655eba3f1053",
     "createdAt": "2025-10-08T04:19:08.723Z",
-    "updatedAt": "2026-06-17T09:38:04.690Z",
+    "updatedAt": "2026-12-01T02:30:51.744Z",
     "__v": 0
   },
   {
@@ -1654,7 +1625,6 @@
     "title": "Sử dụng máy tính",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Sử dụng máy tính",
@@ -1702,7 +1672,7 @@
     "questionType": "SPEAKING",
     "id": "68eb768a53b4655eba3f18f8",
     "createdAt": "2025-10-12T09:36:10.888Z",
-    "updatedAt": "2026-06-17T09:38:04.875Z",
+    "updatedAt": "2026-12-01T02:30:51.796Z",
     "__v": 0
   },
   {
@@ -1710,7 +1680,6 @@
     "title": "Điều khiển và màn hình smart TV",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Điều khiển và màn hình smart TV",
@@ -1760,7 +1729,7 @@
     "questionType": "SPEAKING",
     "id": "68f0a51f53b4655eba3f27de",
     "createdAt": "2025-10-16T07:56:15.245Z",
-    "updatedAt": "2026-06-17T09:38:04.967Z",
+    "updatedAt": "2026-12-01T02:30:51.850Z",
     "__v": 0
   },
   {
@@ -1768,7 +1737,6 @@
     "title": "Con tặng hoa mẹ",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Con tặng hoa mẹ",
@@ -1818,7 +1786,7 @@
     "questionType": "SPEAKING",
     "id": "68f0b87253b4655eba3f285d",
     "createdAt": "2025-10-16T09:18:42.763Z",
-    "updatedAt": "2026-06-17T09:38:05.186Z",
+    "updatedAt": "2026-12-01T02:30:51.902Z",
     "__v": 0
   },
   {
@@ -1826,7 +1794,6 @@
     "title": "Người đàn ông đọc báo",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Người đàn ông đọc báo",
@@ -1876,7 +1843,7 @@
     "questionType": "SPEAKING",
     "id": "68f0b90753b4655eba3f286b",
     "createdAt": "2025-10-16T09:21:11.493Z",
-    "updatedAt": "2026-06-17T09:38:05.232Z",
+    "updatedAt": "2026-12-01T02:30:51.954Z",
     "__v": 0
   },
   {
@@ -1884,7 +1851,6 @@
     "title": "Con tặng quà bố",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Con tặng quà bố",
@@ -1934,7 +1900,7 @@
     "questionType": "SPEAKING",
     "id": "68f0bac253b4655eba3f2887",
     "createdAt": "2025-10-16T09:28:34.388Z",
-    "updatedAt": "2026-06-17T09:38:05.324Z",
+    "updatedAt": "2026-12-01T02:30:52.008Z",
     "__v": 0
   },
   {
@@ -1942,7 +1908,6 @@
     "title": "Cô gái ăn đồ ăn nhanh",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Cô gái ăn đồ ăn nhanh",
@@ -1992,7 +1957,7 @@
     "questionType": "SPEAKING",
     "id": "68f0bcb453b4655eba3f28b1",
     "createdAt": "2025-10-16T09:36:52.372Z",
-    "updatedAt": "2026-06-17T09:38:05.872Z",
+    "updatedAt": "2026-12-01T02:30:52.062Z",
     "__v": 0
   },
   {
@@ -2000,7 +1965,6 @@
     "title": "Đường phố đông đúc",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Đường phố đông đúc",
@@ -2048,7 +2012,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d22b53b4655eba3f0ec6",
     "createdAt": "2025-10-08T02:53:31.104Z",
-    "updatedAt": "2026-06-17T09:38:03.833Z",
+    "updatedAt": "2026-12-01T02:30:52.114Z",
     "__v": 0
   },
   {
@@ -2056,7 +2020,6 @@
     "title": "Cuộc họp văn phòng",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Cuộc họp văn phòng",
@@ -2104,7 +2067,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d2f653b4655eba3f0ed4",
     "createdAt": "2025-10-08T02:56:54.387Z",
-    "updatedAt": "2026-06-17T09:38:03.877Z",
+    "updatedAt": "2026-12-01T02:30:52.184Z",
     "__v": 0
   },
   {
@@ -2112,7 +2075,6 @@
     "title": "Treo tranh lên tường",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Treo tranh lên tường",
@@ -2160,7 +2122,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d36453b4655eba3f0ee2",
     "createdAt": "2025-10-08T02:58:44.847Z",
-    "updatedAt": "2026-06-17T09:38:03.925Z",
+    "updatedAt": "2026-12-01T02:30:52.244Z",
     "__v": 0
   },
   {
@@ -2168,7 +2130,6 @@
     "title": "Hai bố con đang chơi bóng",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Hai bố con đang chơi bóng",
@@ -2216,7 +2177,7 @@
     "questionType": "SPEAKING",
     "id": "68e5d73153b4655eba3f0f28",
     "createdAt": "2025-10-08T03:14:57.732Z",
-    "updatedAt": "2026-06-17T09:38:04.150Z",
+    "updatedAt": "2026-12-01T02:30:52.304Z",
     "__v": 0
   },
   {
@@ -2224,7 +2185,6 @@
     "title": "Cười trong rạp chiếu phim",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Cười trong rạp chiếu phim",
@@ -2272,7 +2232,7 @@
     "questionType": "SPEAKING",
     "id": "68e5dd2b53b4655eba3f0f8a",
     "createdAt": "2025-10-08T03:40:27.982Z",
-    "updatedAt": "2026-06-17T09:38:04.421Z",
+    "updatedAt": "2026-12-01T02:30:52.390Z",
     "__v": 0
   },
   {
@@ -2280,7 +2240,6 @@
     "title": "Cô giáo và đám trẻ trong lớp học",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Cô giáo và đám trẻ trong lớp học",
@@ -2328,7 +2287,7 @@
     "questionType": "SPEAKING",
     "id": "68e5e52d53b4655eba3f1037",
     "createdAt": "2025-10-08T04:14:37.333Z",
-    "updatedAt": "2026-06-17T09:38:04.647Z",
+    "updatedAt": "2026-12-01T02:30:52.445Z",
     "__v": 0
   },
   {
@@ -2336,7 +2295,6 @@
     "title": "Ăn nhà hàng với gia đình",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Ăn nhà hàng với gia đình",
@@ -2384,7 +2342,7 @@
     "questionType": "SPEAKING",
     "id": "68e5e74353b4655eba3f1061",
     "createdAt": "2025-10-08T04:23:31.425Z",
-    "updatedAt": "2026-06-17T09:38:04.736Z",
+    "updatedAt": "2026-12-01T02:30:52.499Z",
     "__v": 0
   },
   {
@@ -2392,7 +2350,6 @@
     "title": "Ăn nhà hàng với bạn bè",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "không có sub title",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Ăn nhà hàng với bạn bè",
@@ -2440,7 +2397,7 @@
     "questionType": "SPEAKING",
     "id": "68eb6ab553b4655eba3f18ea",
     "createdAt": "2025-10-12T08:45:41.733Z",
-    "updatedAt": "2026-06-17T09:38:04.828Z",
+    "updatedAt": "2026-12-01T02:30:52.552Z",
     "__v": 0
   },
   {
@@ -2448,7 +2405,6 @@
     "title": "Người đàn ông nằm trên sofa xem TV",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Người đàn ông nằm trên sofa xem TV",
@@ -2498,7 +2454,7 @@
     "questionType": "SPEAKING",
     "id": "68f0a5b453b4655eba3f27ec",
     "createdAt": "2025-10-16T07:58:44.075Z",
-    "updatedAt": "2026-06-17T09:38:05.010Z",
+    "updatedAt": "2026-12-01T02:30:52.604Z",
     "__v": 0
   },
   {
@@ -2506,7 +2462,6 @@
     "title": "Mẹ cõng con",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Mẹ cõng con",
@@ -2556,7 +2511,7 @@
     "questionType": "SPEAKING",
     "id": "68f0b65453b4655eba3f2822",
     "createdAt": "2025-10-16T09:09:40.658Z",
-    "updatedAt": "2026-06-17T09:38:05.096Z",
+    "updatedAt": "2026-12-01T02:30:52.662Z",
     "__v": 0
   },
   {
@@ -2564,7 +2519,6 @@
     "title": "Trẻ em đi xe bus",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Trẻ em đi xe bus",
@@ -2614,7 +2568,7 @@
     "questionType": "SPEAKING",
     "id": "68f0b9f353b4655eba3f2879",
     "createdAt": "2025-10-16T09:25:07.044Z",
-    "updatedAt": "2026-06-17T09:38:05.278Z",
+    "updatedAt": "2026-12-01T02:30:52.714Z",
     "__v": 0
   },
   {
@@ -2622,7 +2576,6 @@
     "title": "Sử dụng máy tính - Version 2",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Sử dụng máy tính - Version 2",
@@ -2672,7 +2625,7 @@
     "questionType": "SPEAKING",
     "id": "68f0bdbf53b4655eba3f28cd",
     "createdAt": "2025-10-16T09:41:19.225Z",
-    "updatedAt": "2026-06-17T09:38:05.779Z",
+    "updatedAt": "2026-12-01T02:30:52.767Z",
     "__v": 0
   },
   {
@@ -2680,7 +2633,6 @@
     "title": "Hoạt động làm bánh",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "Hoạt động làm bánh",
@@ -2730,7 +2682,7 @@
     "questionType": "SPEAKING",
     "id": "68f0fad953b4655eba3f2a75",
     "createdAt": "2025-10-16T14:02:01.830Z",
-    "updatedAt": "2026-06-17T09:38:05.648Z",
+    "updatedAt": "2026-12-01T02:30:52.820Z",
     "__v": 0
   },
   {
@@ -2738,7 +2690,6 @@
     "title": " Cô gái ngồi trên du thuyền, ngắm cảnh biển",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": " Cô gái ngồi trên du thuyền, ngắm cảnh biển",
@@ -2788,7 +2739,7 @@
     "questionType": "SPEAKING",
     "id": "68f1b54753b4655eba3f2da1",
     "createdAt": "2025-10-17T03:17:27.328Z",
-    "updatedAt": "2026-06-17T09:38:05.465Z",
+    "updatedAt": "2026-12-01T02:30:52.877Z",
     "__v": 0
   },
   {
@@ -2796,7 +2747,6 @@
     "title": "1 người đàn ông mặc vest đứng đợi tàu",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "1 người đàn ông mặc vest đứng đợi tàu",
@@ -2846,7 +2796,7 @@
     "questionType": "SPEAKING",
     "id": "68f1b5af53b4655eba3f2daf",
     "createdAt": "2025-10-17T03:19:11.137Z",
-    "updatedAt": "2026-06-17T09:38:05.418Z",
+    "updatedAt": "2026-12-01T02:30:52.935Z",
     "__v": 0
   },
   {
@@ -2854,7 +2804,6 @@
     "title": "1 người đàn ông ngồi vẽ tranh",
     "timeToDo": "1970-01-01T00:00:00.050Z",
     "description": "",
-    "imageDescription": "",
     "questions": [
       {
         "questionTitle": "1 người đàn ông ngồi vẽ tranh",
@@ -2904,7 +2853,64 @@
     "questionType": "SPEAKING",
     "id": "68f1b5e753b4655eba3f2dbd",
     "createdAt": "2025-10-17T03:20:07.772Z",
-    "updatedAt": "2026-06-17T09:38:05.369Z",
+    "updatedAt": "2026-12-01T02:30:52.990Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b0e3954318b24901dfcfa91",
+    "title": "bố đá bóng với con",
+    "timeToDo": "1970-01-01T00:00:00.050Z",
+    "description": "",
+    "questions": [
+      {
+        "questionTitle": "không có sub title",
+        "content": "không có content",
+        "answerList": [],
+        "correctAnswer": "",
+        "file": "",
+        "subQuestionAnswerList": [],
+        "suggestion": "",
+        "subQuestion": [
+          {
+            "content": "Describe this picture.",
+            "correctAnswer": null,
+            "file": "",
+            "answerList": null,
+            "image": "https://files.aptisacademy.com.vn/speaking/2026/12/1796094291537_21cc975f7193834e_4_1.webp",
+            "suggestion": "",
+            "_id": "6b0e3954318b24901dfcfa93"
+          },
+          {
+            "content": "What outdoor activities do you enjoy doing?",
+            "correctAnswer": null,
+            "file": "",
+            "answerList": null,
+            "image": "https://files.aptisacademy.com.vn/speaking/2026/12/1796094291537_21cc975f7193834e_4_1.webp",
+            "suggestion": "",
+            "_id": "6b0e3954318b24901dfcfa94"
+          },
+          {
+            "content": "Why do people enjoy outdoor activities?",
+            "correctAnswer": null,
+            "file": "",
+            "answerList": null,
+            "image": "https://files.aptisacademy.com.vn/speaking/2026/12/1796094291537_21cc975f7193834e_4_1.webp",
+            "suggestion": "",
+            "_id": "6b0e3954318b24901dfcfa95"
+          }
+        ],
+        "isExample": "",
+        "image": [
+          "speaking/2026/12/1796094291537_21cc975f7193834e_4_1.webp"
+        ],
+        "_id": "6b0e3954318b24901dfcfa92"
+      }
+    ],
+    "questionPart": "TWO",
+    "questionType": "SPEAKING",
+    "id": "6b0e3954318b24901dfcfa96",
+    "createdAt": "2026-12-01T03:04:52.439Z",
+    "updatedAt": "2026-12-01T03:04:52.439Z",
     "__v": 0
   }
 ]

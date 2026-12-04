@@ -139,7 +139,7 @@
       "id": "69ce8f13650c2c0a4a1a6fcf"
     },
     "createdAt": "2026-01-01T02:13:01.789Z",
-    "updatedAt": "2026-11-30T08:32:28.692Z",
+    "updatedAt": "2026-12-01T02:30:48.244Z",
     "__v": 0
   },
   {
@@ -282,7 +282,7 @@
       "id": "69ce8f13650c2c0a4a1a6fdf"
     },
     "createdAt": "2026-01-01T02:59:33.124Z",
-    "updatedAt": "2026-11-30T08:32:28.740Z",
+    "updatedAt": "2026-12-01T02:30:48.301Z",
     "__v": 0
   },
   {
@@ -425,7 +425,7 @@
       "id": "69ce8f13650c2c0a4a1a6fef"
     },
     "createdAt": "2026-01-11T02:52:30.280Z",
-    "updatedAt": "2026-11-30T08:32:28.791Z",
+    "updatedAt": "2026-12-01T02:30:48.357Z",
     "__v": 0
   },
   {
@@ -568,7 +568,7 @@
       "id": "69ce8f13650c2c0a4a1a6fff"
     },
     "createdAt": "2026-01-11T08:48:17.797Z",
-    "updatedAt": "2026-11-30T08:32:28.836Z",
+    "updatedAt": "2026-12-01T02:30:48.419Z",
     "__v": 0
   },
   {
@@ -711,7 +711,7 @@
       "id": "69ce8f13650c2c0a4a1a700f"
     },
     "createdAt": "2026-01-11T08:53:39.906Z",
-    "updatedAt": "2026-11-30T08:32:28.882Z",
+    "updatedAt": "2026-12-01T02:30:48.474Z",
     "__v": 0
   },
   {
@@ -854,7 +854,7 @@
       "id": "69ce8f13650c2c0a4a1a701f"
     },
     "createdAt": "2026-01-11T09:00:51.824Z",
-    "updatedAt": "2026-11-30T08:32:28.929Z",
+    "updatedAt": "2026-12-01T02:30:48.528Z",
     "__v": 0
   },
   {
@@ -997,7 +997,7 @@
       "id": "69ce8f13650c2c0a4a1a702f"
     },
     "createdAt": "2026-01-11T09:07:47.203Z",
-    "updatedAt": "2026-11-30T08:32:28.978Z",
+    "updatedAt": "2026-12-01T02:30:48.583Z",
     "__v": 0
   },
   {
@@ -1140,7 +1140,7 @@
       "id": "69ce8f13650c2c0a4a1a703f"
     },
     "createdAt": "2026-01-11T09:32:33.667Z",
-    "updatedAt": "2026-11-30T08:32:29.023Z",
+    "updatedAt": "2026-12-01T02:30:48.638Z",
     "__v": 0
   },
   {
@@ -1283,7 +1283,7 @@
       "id": "69ce8f13650c2c0a4a1a704f"
     },
     "createdAt": "2026-01-11T09:39:51.306Z",
-    "updatedAt": "2026-11-30T08:32:29.068Z",
+    "updatedAt": "2026-12-01T02:30:48.692Z",
     "__v": 0
   },
   {
@@ -1426,7 +1426,7 @@
       "id": "69ce8f13650c2c0a4a1a705f"
     },
     "createdAt": "2026-01-11T09:43:44.105Z",
-    "updatedAt": "2026-11-30T08:32:29.113Z",
+    "updatedAt": "2026-12-01T02:30:48.745Z",
     "__v": 0
   },
   {
@@ -1569,7 +1569,7 @@
       "id": "69ce8f13650c2c0a4a1a706f"
     },
     "createdAt": "2026-01-11T09:48:38.824Z",
-    "updatedAt": "2026-11-30T08:32:29.158Z",
+    "updatedAt": "2026-12-01T02:30:48.798Z",
     "__v": 0
   },
   {
@@ -1712,7 +1712,7 @@
       "id": "69ce8f13650c2c0a4a1a707f"
     },
     "createdAt": "2026-01-11T09:52:18.585Z",
-    "updatedAt": "2026-11-30T08:32:29.204Z",
+    "updatedAt": "2026-12-01T02:30:48.860Z",
     "__v": 0
   },
   {
@@ -1855,7 +1855,7 @@
       "id": "69ce8f13650c2c0a4a1a708f"
     },
     "createdAt": "2026-01-11T15:24:51.979Z",
-    "updatedAt": "2026-11-30T08:32:29.250Z",
+    "updatedAt": "2026-12-01T02:30:48.914Z",
     "__v": 0
   },
   {
@@ -1998,7 +1998,7 @@
       "id": "69ce8f13650c2c0a4a1a709f"
     },
     "createdAt": "2026-01-30T09:10:51.114Z",
-    "updatedAt": "2026-11-30T08:32:29.296Z",
+    "updatedAt": "2026-12-01T02:30:48.967Z",
     "__v": 0
   },
   {
@@ -2142,7 +2142,7 @@
       "description": null,
       "id": "69ce8f13650c2c0a4a1a70af"
     },
-    "updatedAt": "2026-11-30T08:32:29.342Z"
+    "updatedAt": "2026-12-01T02:30:49.079Z"
   },
   {
     "_id": "697cc8bf6d2610a5acfd84f1",
@@ -2285,7 +2285,7 @@
       "description": null,
       "id": "69ce8f13650c2c0a4a1a70bf"
     },
-    "updatedAt": "2026-11-30T08:32:29.388Z"
+    "updatedAt": "2026-12-01T02:30:49.135Z"
   },
   {
     "_id": "6b0d40d86ecf97ba4a591aed",
@@ -2293,62 +2293,63 @@
       "title": "Responsible travel",
       "timeToDo": 35,
       "questions": {
+        "id": "6b0d40d86ecf97ba4a591b06",
         "questionTitle": "Responsible travel",
         "content": "<p><strong style=\"color: rgb(0, 0, 0);\">1.</strong><span style=\"color: rgb(92, 92, 92);\"> During the holidays, families would often travel to famous places in the city and visit well-known tourist attractions. They took photographs of the same monuments as everyone else and spent most of their time in large hotels. The aim was simply to see as many famous places as possible in a short time.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">2.</strong><span style=\"color: rgb(92, 92, 92);\"> Over the last few decades, however, travellers have become increasingly aware that mass tourism can damage the places they visit. Crowded beaches, polluted rivers and disappearing wildlife made people ask whether their holidays were doing more harm than good. Out of these concerns, a new idea was born: ecotourism.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">3.</strong><span style=\"color: rgb(92, 92, 92);\"> Ecotourism can be described as travel to natural areas that protects the environment and supports the well-being of local people. Rather than building large resorts, ecotourism projects use small, low-impact accommodation, limit the number of visitors, and educate tourists about the landscapes and wildlife around them.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">4.</strong><span style=\"color: rgb(92, 92, 92);\"> One of the biggest attractions of ecotourism is the chance to meet local communities in a more genuine way. Instead of watching staged performances, visitors may stay with families, eat home-cooked food and learn traditional skills. Many travellers say these experiences are far more memorable than any famous monument.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">5.</strong><span style=\"color: rgb(92, 92, 92);\"> Ecotourism also has clear economic benefits. Because visitors spend their money on local guides, family-run guesthouses and handmade products, more of the income stays in the area. This gives communities a strong reason to protect the forests, coasts and animals that bring tourists there in the first place.</span></p><p><strong style=\"color: rgb(0, 0, 0);\">6.</strong><span style=\"color: rgb(92, 92, 92);\"> The travel industry has started to respond to these changes. Tour operators now advertise smaller group sizes, carbon-neutral transport and partnerships with local organisations. Some companies have even stopped offering trips to places that are already overcrowded.</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">7.</strong><span style=\"color: rgb(92, 92, 92);\"> Governments are changing their approach as well, introducing protected areas and stricter rules for developers. Even so, many experts remain worried. As the number of visitors keeps rising, they fear that some fragile natural landscapes may prove almost impossible to protect.</span></p><p><br></p><p><br></p>",
         "correctAnswer": "",
         "file": null,
         "answerList": [
           {
+            "id": "6b0d40d86ecf97ba4a591af0",
             "numberOrder": null,
             "content": "A traditional approach to holidays",
-            "_id": "6b0d40d86ecf97ba4a591aef",
-            "id": "6b0d40d86ecf97ba4a591af0"
+            "_id": "6b0d40d86ecf97ba4a591aef"
           },
           {
+            "id": "6b0d40d86ecf97ba4a591af2",
             "numberOrder": null,
             "content": "Rising awareness of environmental damage",
-            "_id": "6b0d40d86ecf97ba4a591af1",
-            "id": "6b0d40d86ecf97ba4a591af2"
+            "_id": "6b0d40d86ecf97ba4a591af1"
           },
           {
+            "id": "6b0d40d86ecf97ba4a591af4",
             "numberOrder": null,
             "content": "Defining a new kind of travel",
-            "_id": "6b0d40d86ecf97ba4a591af3",
-            "id": "6b0d40d86ecf97ba4a591af4"
+            "_id": "6b0d40d86ecf97ba4a591af3"
           },
           {
+            "id": "6b0d40d86ecf97ba4a591af6",
             "numberOrder": null,
             "content": "Authentic contact with local people",
-            "_id": "6b0d40d86ecf97ba4a591af5",
-            "id": "6b0d40d86ecf97ba4a591af6"
+            "_id": "6b0d40d86ecf97ba4a591af5"
           },
           {
+            "id": "6b0d40d86ecf97ba4a591af8",
             "numberOrder": null,
             "content": "Keeping money within the community",
-            "_id": "6b0d40d86ecf97ba4a591af7",
-            "id": "6b0d40d86ecf97ba4a591af8"
+            "_id": "6b0d40d86ecf97ba4a591af7"
           },
           {
+            "id": "6b0d40d86ecf97ba4a591afa",
             "numberOrder": null,
             "content": "How tour companies are adapting",
-            "_id": "6b0d40d86ecf97ba4a591af9",
-            "id": "6b0d40d86ecf97ba4a591afa"
+            "_id": "6b0d40d86ecf97ba4a591af9"
           },
           {
+            "id": "6b0d40d86ecf97ba4a591afc",
             "numberOrder": null,
             "content": "Official action and remaining concerns",
-            "_id": "6b0d40d86ecf97ba4a591afb",
-            "id": "6b0d40d86ecf97ba4a591afc"
+            "_id": "6b0d40d86ecf97ba4a591afb"
           },
           {
+            "id": "6b0d40d86ecf97ba4a591afe",
             "numberOrder": null,
             "content": "The high cost of eco-friendly holidays",
-            "_id": "6b0d40d86ecf97ba4a591afd",
-            "id": "6b0d40d86ecf97ba4a591afe"
+            "_id": "6b0d40d86ecf97ba4a591afd"
           }
         ],
         "subQuestionAnswerList": [],
-        "suggestion": "",
+        "suggestion": "<p><strong style=\"color: rgb(33, 37, 41);\">Nhớ theo đoạn văn:</strong><span style=\"color: rgb(33, 37, 41);\">&nbsp;</span>Du lịch truyền thống (<strong>traditional</strong>) dẫn đến nhận thức về tác hại (<strong>awareness</strong>), từ đó ra đời du lịch sinh thái (<strong>definition</strong>). Du lịch sinh thái mang lại trải nghiệm bản địa (<strong>local people</strong>) và lợi ích kinh tế (<strong>economic</strong>). Ngành du lịch (<strong>industry</strong>) và chính phủ (<strong>government</strong>) cũng đang thay đổi theo.</p><p><strong>Mẹo nhớ Keyword:</strong>&nbsp;traditional → awareness → definition → local people → economic → industry → government.</p><div style=\"font-family:inherit;line-height:1.65;margin-top:18px;border-top:2px dashed #d4d4d4;padding-top:16px;\"><p style=\"margin:0 0 10px;font-size:12px;color:#757F95;font-style:italic;\">Ghi chú: đây là dạng bài nối tiêu đề cho từng đoạn văn (matching headings). Tiêu đề đôi khi được diễn đạt khái quát/trừu tượng chứ không phải lúc nào cũng trùng nguyên văn từ khóa trong đoạn — cần đọc hiểu ý chính từng đoạn rồi loại trừ dần. Có 8 tiêu đề nhưng chỉ 7 đoạn → 1 tiêu đề nhiễu (H).</p><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — Responsible travel</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 1:</strong> Vào những kỳ nghỉ, các gia đình thường đi đến những nơi nổi tiếng trong thành phố và tham quan các điểm du lịch nổi tiếng. Họ chụp ảnh những công trình giống nhau như bao người khác và dành phần lớn thời gian ở khách sạn lớn. Mục tiêu đơn giản là tham quan càng nhiều nơi nổi tiếng càng tốt trong thời gian ngắn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 2:</strong> Tuy nhiên, trong vài thập kỷ gần đây, du khách ngày càng nhận thức rằng du lịch đại trà có thể gây hại cho những nơi họ tham quan. Bãi biển đông đúc, sông bị ô nhiễm và động vật hoang dã biến mất khiến mọi người tự hỏi liệu kỳ nghỉ của họ có gây hại nhiều hơn lợi. Từ những lo ngại đó, một ý tưởng mới ra đời: du lịch sinh thái (ecotourism).</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 3:</strong> Du lịch sinh thái có thể được mô tả là du lịch đến các vùng tự nhiên nhằm bảo vệ môi trường và hỗ trợ đời sống người dân địa phương. Thay vì xây khu nghỉ dưỡng lớn, các dự án du lịch sinh thái sử dụng chỗ ở nhỏ, ít tác động, giới hạn lượng khách, và giáo dục du khách về cảnh quan và động vật xung quanh.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 4:</strong> Một trong những điểm hấp dẫn nhất của du lịch sinh thái là cơ hội gặp gỡ cộng đồng địa phương một cách chân thực hơn. Thay vì xem các buổi biểu diễn dàn dựng, du khách có thể ở cùng gia đình người dân, ăn đồ nấu tại nhà và học các nghề truyền thống. Nhiều du khách nói những trải nghiệm này đáng nhớ hơn bất kỳ công trình nổi tiếng nào.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 5:</strong> Du lịch sinh thái cũng có lợi ích kinh tế rõ ràng. Vì du khách chi tiền cho hướng dẫn viên địa phương, nhà nghỉ gia đình và sản phẩm thủ công, nhiều thu nhập hơn ở lại trong vùng. Điều này tạo cho cộng đồng lý do mạnh mẽ để bảo vệ rừng, bờ biển và động vật — chính những thứ thu hút du khách đến.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 6:</strong> Ngành du lịch đã bắt đầu phản ứng trước những thay đổi này. Các công ty lữ hành giờ quảng cáo nhóm nhỏ hơn, phương tiện trung hòa carbon và hợp tác với tổ chức địa phương. Một số công ty thậm chí ngừng cung cấp chuyến đi đến những nơi đã quá tải du khách.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 7:</strong> Chính phủ cũng đang thay đổi cách tiếp cận, thiết lập khu bảo tồn và quy định nghiêm ngặt hơn cho nhà phát triển. Dù vậy, nhiều chuyên gia vẫn lo ngại. Khi lượng du khách tiếp tục tăng, họ sợ rằng một số cảnh quan tự nhiên mong manh có thể gần như không thể bảo vệ được.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích ghép tiêu đề từng đoạn</p><ol style=\"margin:0;padding-left:20px;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 1 → <span style=\"color:#116e63;\">\"A traditional approach to holidays\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"The aim was simply to see as many famous places as possible in a short time\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn mô tả cách du lịch truyền thống: đến nơi nổi tiếng, chụp ảnh giống nhau, ở khách sạn lớn → khớp \"cách tiếp cận truyền thống với kỳ nghỉ\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 2 → <span style=\"color:#116e63;\">\"Rising awareness of environmental damage\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"travellers have become increasingly aware that mass tourism can damage the places they visit\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn nói về việc du khách nhận ra du lịch đại trà gây hại (ô nhiễm, mất động vật) → khớp \"nhận thức ngày càng tăng về tác hại môi trường\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 3 → <span style=\"color:#116e63;\">\"Defining a new kind of travel\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Ecotourism can be described as travel to natural areas that protects the environment\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn đưa ra định nghĩa du lịch sinh thái — cụm \"can be described as\" chính là dấu hiệu \"defining\" → khớp \"định nghĩa một loại hình du lịch mới\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 4 → <span style=\"color:#116e63;\">\"Authentic contact with local people\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"the chance to meet local communities in a more genuine way\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn nói về gặp gỡ cộng đồng địa phương chân thực: ở cùng gia đình, ăn đồ nhà nấu, học nghề truyền thống → khớp \"tiếp xúc chân thực với người dân địa phương\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 5 → <span style=\"color:#116e63;\">\"Keeping money within the community\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"more of the income stays in the area\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn nói tiền du khách chi cho hướng dẫn viên, nhà nghỉ, sản phẩm thủ công địa phương → thu nhập ở lại cộng đồng → khớp \"giữ tiền trong cộng đồng\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 6 → <span style=\"color:#116e63;\">\"How tour companies are adapting\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Tour operators now advertise smaller group sizes, carbon-neutral transport\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn nói về cách ngành du lịch phản ứng: nhóm nhỏ hơn, phương tiện xanh, ngừng tour đến nơi quá tải → khớp \"cách các công ty du lịch đang thích nghi\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 7 → <span style=\"color:#116e63;\">\"Official action and remaining concerns\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Governments are changing their approach... Even so, many experts remain worried\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn nói chính phủ hành động (khu bảo tồn, luật nghiêm hơn) nhưng chuyên gia vẫn lo ngại → khớp \"hành động chính thức và những lo ngại còn lại\".</div></li></ol><p style=\"margin:10px 0 0;font-size:12px;color:#757F95;font-style:italic;\">⚠️ Tiêu đề nhiễu: \"The high cost of eco-friendly holidays\" (Chi phí cao của kỳ nghỉ thân thiện với môi trường) — không đoạn nào đề cập đến chi phí hay giá cả của du lịch sinh thái.</p></div></div>",
         "subQuestion": [
           {
             "content": "aptis tien phong",
@@ -2419,15 +2420,14 @@
         "questionPart": "FOUR",
         "image": null,
         "exampleSentence": null,
-        "_id": "6b0d40d86ecf97ba4a591aee",
-        "id": "6b0d40d86ecf97ba4a591b06"
+        "_id": "6b0d40d86ecf97ba4a591aee"
       },
       "skill": "READING",
       "description": null,
       "id": "6b0d40d86ecf97ba4a591b07"
     },
     "createdAt": "2026-11-30T09:24:40.138Z",
-    "updatedAt": "2026-11-30T09:24:40.138Z",
+    "updatedAt": "2026-12-01T02:30:49.020Z",
     "__v": 0
   }
 ]

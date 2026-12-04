@@ -42,7 +42,7 @@
       {
         "partNumber": 2,
         "partLabel": "Part 2",
-        "totalQuestions": 51,
+        "totalQuestions": 52,
         "freeQuestions": 3
       },
       {
@@ -66,25 +66,25 @@
       {
         "partNumber": 1,
         "partLabel": "Part 1",
-        "totalQuestions": 19,
+        "totalQuestions": 20,
         "freeQuestions": 3
       },
       {
         "partNumber": 2,
         "partLabel": "Part 2",
-        "totalQuestions": 51,
+        "totalQuestions": 52,
         "freeQuestions": 3
       },
       {
         "partNumber": 3,
         "partLabel": "Part 3",
-        "totalQuestions": 49,
+        "totalQuestions": 50,
         "freeQuestions": 3
       },
       {
         "partNumber": 4,
         "partLabel": "Part 4",
-        "totalQuestions": 45,
+        "totalQuestions": 46,
         "freeQuestions": 3
       }
     ]

@@ -272,7 +272,7 @@
     "questionType": "LISTENING",
     "id": "695634bd0731243929b0c8fc",
     "createdAt": "2026-01-01T08:47:57.309Z",
-    "updatedAt": "2026-11-30T08:32:19.123Z",
+    "updatedAt": "2026-12-01T02:30:36.386Z",
     "__v": 0
   },
   {
@@ -548,7 +548,7 @@
     "questionType": "LISTENING",
     "id": "695639700731243929b0c911",
     "createdAt": "2026-01-01T09:08:00.336Z",
-    "updatedAt": "2026-11-30T08:32:18.832Z",
+    "updatedAt": "2026-12-01T02:30:35.991Z",
     "__v": 0
   },
   {
@@ -824,7 +824,7 @@
     "questionType": "LISTENING",
     "id": "69563db80731243929b0c926",
     "createdAt": "2026-01-01T09:26:16.483Z",
-    "updatedAt": "2026-11-30T08:32:18.975Z",
+    "updatedAt": "2026-12-01T02:30:36.161Z",
     "__v": 0
   },
   {
@@ -1100,7 +1100,7 @@
     "questionType": "LISTENING",
     "id": "695651040731243929b0c98e",
     "createdAt": "2026-01-01T10:48:36.418Z",
-    "updatedAt": "2026-11-30T08:32:19.025Z",
+    "updatedAt": "2026-12-01T02:30:36.218Z",
     "__v": 0
   },
   {
@@ -1376,7 +1376,7 @@
     "questionType": "LISTENING",
     "id": "695653de0731243929b0c9a3",
     "createdAt": "2026-01-01T11:00:46.987Z",
-    "updatedAt": "2026-11-30T08:32:18.881Z",
+    "updatedAt": "2026-12-01T02:30:36.048Z",
     "__v": 0
   },
   {
@@ -1652,7 +1652,7 @@
     "questionType": "LISTENING",
     "id": "6956576a0731243929b0c9b8",
     "createdAt": "2026-01-01T11:15:54.321Z",
-    "updatedAt": "2026-11-30T08:32:18.781Z",
+    "updatedAt": "2026-12-01T02:30:35.930Z",
     "__v": 0
   },
   {
@@ -1928,7 +1928,7 @@
     "questionType": "LISTENING",
     "id": "69565b1c0731243929b0c9cd",
     "createdAt": "2026-01-01T11:31:40.146Z",
-    "updatedAt": "2026-11-30T08:32:19.170Z",
+    "updatedAt": "2026-12-01T02:30:36.443Z",
     "__v": 0
   },
   {
@@ -2204,7 +2204,7 @@
     "questionType": "LISTENING",
     "id": "69565e420731243929b0ca73",
     "createdAt": "2026-01-01T11:45:06.375Z",
-    "updatedAt": "2026-11-30T08:32:19.073Z",
+    "updatedAt": "2026-12-01T02:30:36.329Z",
     "__v": 0
   },
   {
@@ -2480,7 +2480,7 @@
     "questionType": "LISTENING",
     "id": "69567b620731243929b0cac6",
     "createdAt": "2026-01-01T13:49:22.887Z",
-    "updatedAt": "2026-11-30T08:32:18.497Z",
+    "updatedAt": "2026-12-01T02:30:35.620Z",
     "__v": 0
   },
   {
@@ -2756,7 +2756,7 @@
     "questionType": "LISTENING",
     "id": "69567e6c0731243929b0cadb",
     "createdAt": "2026-01-01T14:02:20.487Z",
-    "updatedAt": "2026-11-30T08:32:18.929Z",
+    "updatedAt": "2026-12-01T02:30:36.105Z",
     "__v": 0
   },
   {
@@ -3032,7 +3032,7 @@
     "questionType": "LISTENING",
     "id": "695682170731243929b0caf0",
     "createdAt": "2026-01-01T14:17:59.753Z",
-    "updatedAt": "2026-11-30T08:32:19.218Z",
+    "updatedAt": "2026-12-01T02:30:36.499Z",
     "__v": 0
   },
   {
@@ -3308,7 +3308,7 @@
     "questionType": "LISTENING",
     "id": "696fa2e05f30844cf4a950b2",
     "createdAt": "2026-01-20T15:44:32.616Z",
-    "updatedAt": "2026-11-30T08:32:19.266Z",
+    "updatedAt": "2026-12-01T02:30:36.555Z",
     "__v": 0
   },
   {
@@ -3585,7 +3585,7 @@
     ],
     "timeToDo": "1970-01-01T00:00:00.035Z",
     "title": "Đề bổ sung",
-    "updatedAt": "2026-11-30T08:32:19.314Z"
+    "updatedAt": "2026-12-01T02:30:36.618Z"
   },
   {
     "_id": "6a60d8342063db93c80e1908",
@@ -3860,7 +3860,7 @@
     "questionType": "LISTENING",
     "id": "6a60d8342063db93c80e1917",
     "createdAt": "2026-07-22T14:48:20.654Z",
-    "updatedAt": "2026-11-30T08:32:19.360Z",
+    "updatedAt": "2026-12-01T02:30:36.673Z",
     "__v": 0
   },
   {
@@ -4136,7 +4136,7 @@
     "questionType": "LISTENING",
     "id": "6a70620d4ced4bde8e68babb",
     "createdAt": "2026-08-03T09:40:29.719Z",
-    "updatedAt": "2026-11-30T08:32:19.406Z",
+    "updatedAt": "2026-12-01T02:30:36.728Z",
     "__v": 0
   },
   {
@@ -4355,7 +4355,7 @@
     "questionType": "LISTENING",
     "id": "6a8fb740faae25015590c517",
     "createdAt": "2026-08-27T04:04:16.384Z",
-    "updatedAt": "2026-11-30T08:32:19.453Z",
+    "updatedAt": "2026-12-01T02:30:36.783Z",
     "__v": 0
   },
   {
@@ -4631,7 +4631,7 @@
     "questionType": "LISTENING",
     "id": "6aab9e1c1a79973c382967b1",
     "createdAt": "2026-09-17T08:00:28.060Z",
-    "updatedAt": "2026-11-30T08:32:19.500Z",
+    "updatedAt": "2026-12-01T02:30:36.837Z",
     "__v": 0
   },
   {
@@ -4774,7 +4774,7 @@
     "questionType": "LISTENING",
     "id": "6ab22742c007e40dd20f56c0",
     "createdAt": "2026-09-22T06:59:14.640Z",
-    "updatedAt": "2026-11-30T08:32:19.547Z",
+    "updatedAt": "2026-12-01T02:30:36.891Z",
     "__v": 0
   },
   {
@@ -4898,7 +4898,7 @@
     "questionType": "LISTENING",
     "id": "6abcd32293772eddabfd3eee",
     "createdAt": "2026-09-30T09:15:14.686Z",
-    "updatedAt": "2026-11-30T08:32:19.593Z",
+    "updatedAt": "2026-12-01T02:30:36.943Z",
     "__v": 0
   },
   {
@@ -5079,7 +5079,7 @@
     "questionType": "LISTENING",
     "id": "6acdb175d87a9c1eae4fb528",
     "createdAt": "2026-10-13T04:20:05.321Z",
-    "updatedAt": "2026-11-30T08:32:19.640Z",
+    "updatedAt": "2026-12-01T02:30:36.996Z",
     "__v": 0
   },
   {
@@ -5203,7 +5203,7 @@
     "questionType": "LISTENING",
     "id": "6aedeba2ce225b24a1c7e661",
     "createdAt": "2026-11-06T15:00:50.420Z",
-    "updatedAt": "2026-11-30T08:32:19.688Z",
+    "updatedAt": "2026-12-01T02:30:37.050Z",
     "__v": 0
   }
 ]
