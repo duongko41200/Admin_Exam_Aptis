@@ -42,7 +42,7 @@
       {
         "partNumber": 2,
         "partLabel": "Part 2",
-        "totalQuestions": 52,
+        "totalQuestions": 54,
         "freeQuestions": 3
       },
       {
@@ -54,7 +54,7 @@
       {
         "partNumber": 4,
         "partLabel": "Part 4",
-        "totalQuestions": 17,
+        "totalQuestions": 18,
         "freeQuestions": 3
       }
     ]
