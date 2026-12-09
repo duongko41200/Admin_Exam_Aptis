@@ -3616,5 +3616,371 @@
     "createdAt": "2026-12-04T10:03:48.589Z",
     "updatedAt": "2026-12-04T10:03:48.589Z",
     "__v": 0
+  },
+  {
+    "_id": "621cab821ff540e7539bf22a",
+    "data": {
+      "title": "Homemade Fresh Fruit Juice",
+      "timeToDo": 35,
+      "questions": {
+        "id": "84419f7028e8d1243e21b394",
+        "questionTitle": "Homemade Fresh Fruit Juice",
+        "content": "<p><span style=\"color: rgb(33, 37, 41);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "file": null,
+        "answerList": [
+          {
+            "id": "8f89c735bfb35f5a8e1d6b7c",
+            "numberOrder": 4,
+            "content": "If you prefer it thinner than that, pour in some water or ice and blend it once more.",
+            "_id": "27d222a774a0c49d7a07574e"
+          },
+          {
+            "id": "8ba9a800313b7dc8cf65c735",
+            "numberOrder": 2,
+            "content": "Next, slice a mango into portions about the same size as the pears, then place all the fruit into the blender.",
+            "_id": "4f608ae5c22b64fb76af83d8"
+          },
+          {
+            "id": "605e78a744952c4a23f9946d",
+            "numberOrder": 5,
+            "content": "Finally, pour the juice into a tall glass and serve it, adding a few ice cubes if it tastes too rich.",
+            "_id": "4d88bcfcc534b18bc41205fe"
+          },
+          {
+            "id": "4206da88cbef6a944a921f9d",
+            "numberOrder": 1,
+            "content": "First, take two ripe pears and chop them into small pieces.",
+            "_id": "54e8f1834aa169a7d285169c"
+          },
+          {
+            "id": "24553c3ab51121dc6706f523",
+            "numberOrder": 3,
+            "content": "Leave the machine running for about one minute, until the juice feels thick and smooth.",
+            "_id": "cc1f17ff69b69759447424b1"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.6;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔢 Thứ tự đúng &amp; giải thích — Topic: Homemade Fresh Fruit Juice</p><p style=\"margin:0 0 12px;font-size:12px;color:#757F95;font-style:italic;\">Đọc và dịch từng câu theo đúng thứ tự, chú ý các từ nối/đại từ (this, these, they, because, after, then, nowadays...) — đó chính là manh mối liên kết câu trước với câu sau.</p><ol style=\"margin:0;padding-left:0;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">1</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">First, take two ripe pears and chop them into small pieces.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Đầu tiên, lấy hai quả lê chín và cắt thành miếng nhỏ.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"First\" báo hiệu bước đầu tiên: chuẩn bị quả lê.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">2</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">Next, slice a mango into portions about the same size as the pears, then place all the fruit into the blender.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Tiếp theo, cắt xoài thành miếng cỡ bằng lê, rồi cho tất cả trái cây vào máy xay.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"the same size as the pears\" nhắc lại lê vừa cắt ở câu trước; \"Next\" nối tiếp bước đầu và \"all the fruit\" là cả lê lẫn xoài.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">3</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">Leave the machine running for about one minute, until the juice feels thick and smooth.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Để máy chạy khoảng một phút, cho đến khi nước ép đặc và mịn.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"the machine\" chính là \"the blender\" ở câu trước; bật máy rồi mới có nước ép \"thick and smooth\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">4</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">If you prefer it thinner than that, pour in some water or ice and blend it once more.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Nếu bạn thích loãng hơn, thêm nước hoặc đá rồi xay lại lần nữa.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"thinner than that\" đối lập với \"thick and smooth\" ở câu trước, và \"blend it once more\" cho thấy máy đã xay xong một lần.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">5</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">Finally, pour the juice into a tall glass and serve it, adding a few ice cubes if it tastes too rich.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Cuối cùng, rót nước ép vào ly cao và thưởng thức, thêm vài viên đá nếu vị quá đậm.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"Finally\" đánh dấu bước cuối cùng: rót nước ép vào ly để uống.</div></li></ol></div>",
+        "subQuestion": [],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "This is how I make fresh fruit juice at home.",
+        "_id": "d0242e8180deff15ddcaa98e"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "6685369cff6064a5f899edf3"
+    },
+    "createdAt": "2026-12-09T09:23:27.000Z",
+    "updatedAt": "2026-12-09T09:23:27.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "fdbfaa1a2ed78a5e27756eec",
+    "data": {
+      "title": "Tea the Traditional Way",
+      "timeToDo": 35,
+      "questions": {
+        "id": "b54ea75259cb0ddc0d834560",
+        "questionTitle": "Tea the Traditional Way",
+        "content": "<p><span style=\"color: rgb(33, 37, 41);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "file": null,
+        "answerList": [
+          {
+            "id": "854cd0c4fcfdddbaabff4199",
+            "numberOrder": 4,
+            "content": "After that, the host adds some hot water, and the guest chooses whether to have light or strong tea.",
+            "_id": "4ed5d724ff9e41fe9d268fc5"
+          },
+          {
+            "id": "64db1f925b4953919b90f2a5",
+            "numberOrder": 1,
+            "content": "To make it, people use two teapots, one placed on top of the other.",
+            "_id": "beb33c066647a5c26e0e688e"
+          },
+          {
+            "id": "7d24cefaa75803701385ba51",
+            "numberOrder": 5,
+            "content": "Finally, the guest adds some sugar to the tea and sips it slowly with friends.",
+            "_id": "e93509c69d65940ad3305b47"
+          },
+          {
+            "id": "0529af7be668ad27c11cdbb9",
+            "numberOrder": 3,
+            "content": "When a guest arrives, the host pours a little strong tea from the upper pot into a cup.",
+            "_id": "f0debb7e6ecea69ece594440"
+          },
+          {
+            "id": "6ebc27b86c9a44f1bc69c90c",
+            "numberOrder": 2,
+            "content": "The pot at the bottom contains hot water, and the pot on top contains strong tea.",
+            "_id": "4989002ae78e56a84302e027"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.6;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔢 Thứ tự đúng &amp; giải thích — Topic: Tea the Traditional Way</p><p style=\"margin:0 0 12px;font-size:12px;color:#757F95;font-style:italic;\">Đọc và dịch từng câu theo đúng thứ tự, chú ý các từ nối/đại từ (this, these, they, because, after, then, nowadays...) — đó chính là manh mối liên kết câu trước với câu sau.</p><ol style=\"margin:0;padding-left:0;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">1</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">To make it, people use two teapots, one placed on top of the other.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Để pha trà, người ta dùng hai ấm trà, một cái đặt lên trên cái kia.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"it\" chính là trà ở câu cho sẵn; câu này giới thiệu dụng cụ — \"two teapots\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">2</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">The pot at the bottom contains hot water, and the pot on top contains strong tea.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Ấm phía dưới chứa nước nóng, ấm phía trên chứa trà đặc.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"The pot at the bottom\" và \"the pot on top\" giải thích cho \"one placed on top of the other\" ở câu trước.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">3</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">When a guest arrives, the host pours a little strong tea from the upper pot into a cup.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Khi khách đến, chủ nhà rót một ít trà đặc từ ấm trên vào tách.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"the upper pot\" chính là ấm đựng trà đặc ở câu trước; chủ nhà rót trà trước khi làm gì khác.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">4</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">After that, the host adds some hot water, and the guest chooses whether to have light or strong tea.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Sau đó, chủ nhà thêm nước nóng, và khách chọn uống trà nhạt hay đậm.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"After that\" nối sau việc rót trà đặc; nước nóng từ ấm dưới được thêm vào để chọn trà nhạt hay đậm.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">5</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">Finally, the guest adds some sugar to the tea and sips it slowly with friends.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Cuối cùng, khách cho đường vào trà và nhấp từ từ cùng bạn bè.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"Finally\" đánh dấu bước cuối: khách thêm đường và thưởng thức trà.</div></li></ol></div>",
+        "subQuestion": [],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "In many countries, tea means more than a hot drink, as it is part of daily life.",
+        "_id": "724e35aaf63e6507946b373d"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "b7c985440608d007f8fde9ad"
+    },
+    "createdAt": "2026-12-09T09:33:18.000Z",
+    "updatedAt": "2026-12-09T09:33:18.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "07a042a19c36fe770bff2b1d",
+    "data": {
+      "title": "Submitting Your Files",
+      "timeToDo": 35,
+      "questions": {
+        "id": "be7001c9142e370568726b41",
+        "questionTitle": "Submitting Your Files",
+        "content": "<p><span style=\"color: rgb(33, 37, 41);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "answerList": [
+          {
+            "id": "c0134d8933265ae2e02e10eb",
+            "numberOrder": 3,
+            "content": "Just drag your files and place them into the marked area."
+          },
+          {
+            "id": "7b56c5d807789535cf1b4f1a",
+            "numberOrder": 5,
+            "content": "Finally, check your email to confirm that your files were sent."
+          },
+          {
+            "id": "d761e4f3bedc429ad073b169",
+            "numberOrder": 1,
+            "content": "Inside your account, select 'Open a new window'."
+          },
+          {
+            "id": "e79b2be5bed511dec5e2d1e0",
+            "numberOrder": 4,
+            "content": "After that, go back to your account and press the submit button."
+          },
+          {
+            "id": "8f94c3d2ffca35ad4aea493e",
+            "numberOrder": 2,
+            "content": "A new window appears automatically as soon as you do this."
+          }
+        ],
+        "subQuestion": [],
+        "suggestion": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #19232B;\"><h3 style=\"color: #116e63; margin-bottom: 10px;\">📖 Gợi ý sắp xếp câu – Submitting Your Files</h3><p style=\"font-style: italic; color: #757F95; margin-bottom: 10px;\">Chủ đề: Các bước nộp tập tin qua tài khoản trực tuyến.</p><ol style=\"padding-left: 20px;\"><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu cho sẵn</span> First, sign in to your account with your username and password.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Đầu tiên, đăng nhập vào tài khoản bằng tên người dùng và mật khẩu.</span></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 1</span> Inside your account, select 'Open a new window'.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Bên trong tài khoản, chọn 'Mở một cửa sổ mới'.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>Inside</b> your account – chỉ hành động bên trong tài khoản, tiếp nối sau bước đăng nhập.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 2</span> A new window appears automatically as soon as you do this.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Một cửa sổ mới xuất hiện tự động ngay khi bạn làm điều này.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>as soon as you do this</b> – 'ngay khi bạn làm điều này' nối kết quả của hành động ở câu trước.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 3</span> Just drag your files and place them into the marked area.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Chỉ cần kéo các tập tin và đặt chúng vào vùng được đánh dấu.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>Just</b> – 'Chỉ cần' chỉ hành động đơn giản tiếp theo trong cửa sổ mới.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 4</span> After that, go back to your account and press the submit button.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Sau đó, quay lại tài khoản và nhấn nút nộp.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>After that</b> – 'Sau đó' chỉ bước tiếp theo sau khi đã kéo thả tập tin.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 5</span> Finally, check your email to confirm that your files were sent.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Cuối cùng, kiểm tra email để xác nhận rằng tập tin đã được gửi.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>Finally</b> – 'Cuối cùng' đánh dấu bước kết thúc quy trình.</div></li></ol></div>",
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "First, sign in to your account with your username and password.",
+        "_id": "b916af53f17107c9a948b91b"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "5f9579398fded827365eb69a"
+    },
+    "createdAt": "2026-12-09T10:15:00.000Z",
+    "updatedAt": "2026-12-09T10:15:00.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "d458e67d75fe0a111572513c",
+    "data": {
+      "title": "Actress Oona Chaplin",
+      "timeToDo": 35,
+      "questions": {
+        "id": "709a1b99cc4a88148a8d33f4",
+        "questionTitle": "Actress Oona Chaplin",
+        "content": "<p><span style=\"color: rgb(33, 37, 41);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "answerList": [
+          {
+            "id": "0ec491082a4cd0651761e9fb",
+            "numberOrder": 4,
+            "content": "Even though her mother is still so famous, Oona did not mention her when she was on TV recently."
+          },
+          {
+            "id": "6801c5e126f9c7d67ffde172",
+            "numberOrder": 1,
+            "content": "She is mostly known for her acting career, and she has appeared in several popular TV shows."
+          },
+          {
+            "id": "44a4d7c6cb175117f6d84ee6",
+            "numberOrder": 5,
+            "content": "The reason was that she wanted people to recognize her for her own work, not for her mother's name."
+          },
+          {
+            "id": "8c6d347f1ffca9e0cbe58ca6",
+            "numberOrder": 2,
+            "content": "As well as being successful on TV, she is also well known as the daughter of a famous actress."
+          },
+          {
+            "id": "16fd20ff46f18f1820437d80",
+            "numberOrder": 3,
+            "content": "Her mother, Geraldine Chaplin, became well known for the first time in the 1960s, and people still recognize her name today."
+          }
+        ],
+        "subQuestion": [],
+        "suggestion": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #19232B;\"><h3 style=\"color: #116e63; margin-bottom: 10px;\">📖 Gợi ý sắp xếp câu – Actress Oona Chaplin</h3><p style=\"font-style: italic; color: #757F95; margin-bottom: 10px;\">Chủ đề: Nữ diễn viên Oona Chaplin và gia đình nổi tiếng của cô.</p><ol style=\"padding-left: 20px;\"><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu cho sẵn</span> The actress Oona Chaplin has a background that is partly Spanish and partly English.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Nữ diễn viên Oona Chaplin có gốc gác một phần Tây Ban Nha và một phần Anh.</span></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 1</span> She is mostly known for her acting career, and she has appeared in several popular TV shows.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Cô chủ yếu được biết đến nhờ sự nghiệp diễn xuất, và đã xuất hiện trong nhiều chương trình TV nổi tiếng.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>She</b> – đại từ nối trực tiếp với Oona Chaplin ở câu cho sẵn, giới thiệu sự nghiệp của cô.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 2</span> As well as being successful on TV, she is also well known as the daughter of a famous actress.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Ngoài việc thành công trên TV, cô còn nổi tiếng là con gái của một nữ diễn viên nổi tiếng.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>As well as</b> – 'Ngoài ra' bổ sung thêm lý do nổi tiếng, nối với 'popular TV shows' ở câu trước.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 3</span> Her mother, Geraldine Chaplin, became well known for the first time in the 1960s, and people still recognize her name today.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Mẹ cô, Geraldine Chaplin, trở nên nổi tiếng lần đầu vào những năm 1960, và mọi người vẫn nhận ra tên bà ngày nay.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>Her mother</b> – nối với 'the daughter of a famous actress' ở câu trước, cung cấp thông tin chi tiết về người mẹ.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 4</span> Even though her mother is still so famous, Oona did not mention her when she was on TV recently.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Mặc dù mẹ cô vẫn rất nổi tiếng, Oona đã không nhắc đến bà khi lên TV gần đây.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>Even though</b> – 'Mặc dù' tạo sự tương phản: mẹ vẫn nổi tiếng nhưng Oona không nhắc đến.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 5</span> The reason was that she wanted people to recognize her for her own work, not for her mother's name.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Lý do là cô muốn mọi người nhận ra cô nhờ công việc của chính mình, không phải nhờ tên tuổi của mẹ.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>The reason was that</b> – 'Lý do là' giải thích tại sao Oona không nhắc đến mẹ ở câu trước.</div></li></ol></div>",
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "The actress Oona Chaplin has a background that is partly Spanish and partly English.",
+        "_id": "bc95cec937e697d3a7e248cc"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "6e796f703419802644986ad4"
+    },
+    "createdAt": "2026-12-09T10:20:00.000Z",
+    "updatedAt": "2026-12-09T10:20:00.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "0dc1940dcf530ab41d306212",
+    "data": {
+      "title": "Applying for Jobs Online",
+      "timeToDo": 35,
+      "questions": {
+        "id": "1fb21bf6f4da6545368026b7",
+        "questionTitle": "Applying for Jobs Online",
+        "content": "<p><span style=\"color: rgb(33, 37, 41);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "answerList": [
+          {
+            "id": "a6b14e91be1b67d9bb33060d",
+            "numberOrder": 3,
+            "content": "You should also include your work experience: the names of your previous employers and your job titles."
+          },
+          {
+            "id": "20607570476d9c2ee60efa9d",
+            "numberOrder": 5,
+            "content": "Soon after, you will receive an email telling you that your application has arrived."
+          },
+          {
+            "id": "1ce916a42dbe0afd2989fa73",
+            "numberOrder": 1,
+            "content": "Open the Careers page of our website, where you will see an online form with several sections."
+          },
+          {
+            "id": "34d28c32f79cb0ac3464adc7",
+            "numberOrder": 4,
+            "content": "When you have finished every part, press the Submit button below the form."
+          },
+          {
+            "id": "76ed06926761edc689c903f6",
+            "numberOrder": 2,
+            "content": "Start with the first section and fill in personal details, for example your full name and the email you use."
+          }
+        ],
+        "subQuestion": [],
+        "suggestion": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #19232B;\"><h3 style=\"color: #116e63; margin-bottom: 10px;\">📖 Gợi ý sắp xếp câu – Applying for Jobs Online</h3><p style=\"font-style: italic; color: #757F95; margin-bottom: 10px;\">Chủ đề: Các bước nộp đơn xin việc trực tuyến.</p><ol style=\"padding-left: 20px;\"><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu cho sẵn</span> Here are the steps for sending in a job application online.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Đây là các bước để gửi đơn xin việc trực tuyến.</span></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 1</span> Open the Careers page of our website, where you will see an online form with several sections.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Mở trang Tuyển dụng trên website, nơi bạn sẽ thấy một biểu mẫu trực tuyến gồm nhiều phần.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 Bước đầu tiên trong quy trình: mở trang web và tìm biểu mẫu.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 2</span> Start with the first section and fill in personal details, for example your full name and the email you use.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Bắt đầu với phần đầu tiên và điền thông tin cá nhân, ví dụ họ tên đầy đủ và email bạn sử dụng.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>the first section</b> – nối với 'several sections' ở câu trước; bắt đầu điền từ phần đầu tiên.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 3</span> You should also include your work experience: the names of your previous employers and your job titles.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Bạn cũng nên thêm kinh nghiệm làm việc: tên các nhà tuyển dụng trước đây và chức danh công việc.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>also</b> – 'cũng' bổ sung thêm thông tin cần điền, nối tiếp phần thông tin cá nhân ở câu trước.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 4</span> When you have finished every part, press the Submit button below the form.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Khi bạn đã hoàn thành mọi phần, nhấn nút Submit bên dưới biểu mẫu.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>When you have finished every part</b> – 'Khi đã hoàn thành mọi phần' tổng kết các bước điền trước đó.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 5</span> Soon after, you will receive an email telling you that your application has arrived.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Ngay sau đó, bạn sẽ nhận được email thông báo đơn của bạn đã được gửi đến.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>Soon after</b> – 'Ngay sau đó' chỉ thời điểm sau khi nhấn Submit.</div></li></ol></div>",
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "Here are the steps for sending in a job application online.",
+        "_id": "1b964d757fa92596b71861e4"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "3e8a46fe955e50259c00083f"
+    },
+    "createdAt": "2026-12-09T10:25:00.000Z",
+    "updatedAt": "2026-12-09T10:25:00.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "5ccd4a49466498c9eda6e488",
+    "data": {
+      "title": "A Famous Film Actor",
+      "timeToDo": 35,
+      "questions": {
+        "id": "c147458fd0bc33a025b24c1a",
+        "questionTitle": "A Famous Film Actor",
+        "content": "<p><span style=\"color: rgb(33, 37, 41);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "answerList": [
+          {
+            "id": "949804bbdf6c2cd06bd17ba2",
+            "numberOrder": 2,
+            "content": "He earned a great deal of money from his films, and he soon realized that this was more than he needed."
+          },
+          {
+            "id": "f90dd95d097745eea550c4f9",
+            "numberOrder": 5,
+            "content": "Finally, they chose to give part of his money to children and families with very little money."
+          },
+          {
+            "id": "8c468d8f323989337a72272b",
+            "numberOrder": 4,
+            "content": "His wife agreed, and together they started to look for ways to help people in need."
+          },
+          {
+            "id": "509f07dc2d45ee8e9f51ab3f",
+            "numberOrder": 1,
+            "content": "His career in the cinema started over a hundred years ago, and he quickly became very popular."
+          },
+          {
+            "id": "f9dfb164a369ba1159676b66",
+            "numberOrder": 3,
+            "content": "Rather than keeping it all for himself, he wanted to use part of the money to make other people's lives better."
+          }
+        ],
+        "subQuestion": [],
+        "suggestion": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #19232B;\"><h3 style=\"color: #116e63; margin-bottom: 10px;\">📖 Gợi ý sắp xếp câu – A Famous Film Actor</h3><p style=\"font-style: italic; color: #757F95; margin-bottom: 10px;\">Chủ đề: Diễn viên điện ảnh nổi tiếng Douglas Fairbanks và hoạt động từ thiện của ông.</p><ol style=\"padding-left: 20px;\"><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu cho sẵn</span> The film actor Douglas Fairbanks was famous and had a very successful career.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Diễn viên điện ảnh Douglas Fairbanks nổi tiếng và có một sự nghiệp rất thành công.</span></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 1</span> His career in the cinema started over a hundred years ago, and he quickly became very popular.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Sự nghiệp điện ảnh của ông bắt đầu hơn một trăm năm trước, và ông nhanh chóng trở nên rất nổi tiếng.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>His career</b> – nối trực tiếp với 'a very successful career' ở câu cho sẵn, cung cấp chi tiết về sự nghiệp.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 2</span> He earned a great deal of money from his films, and he soon realized that this was more than he needed.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Ông kiếm được rất nhiều tiền từ các bộ phim, và sớm nhận ra rằng số tiền này nhiều hơn ông cần.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>his films</b> – nối với 'career in the cinema' ở câu trước; <b>this</b> chỉ số tiền kiếm được.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 3</span> Rather than keeping it all for himself, he wanted to use part of the money to make other people's lives better.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Thay vì giữ tất cả cho mình, ông muốn dùng một phần số tiền để cải thiện cuộc sống của người khác.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>Rather than</b> – 'Thay vì' tạo sự tương phản: thay vì giữ tiền, ông muốn chia sẻ; <b>it all</b> chỉ số tiền ở câu trước.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 4</span> His wife agreed, and together they started to look for ways to help people in need.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Vợ ông đồng ý, và cùng nhau họ bắt đầu tìm cách giúp đỡ những người khó khăn.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>His wife agreed</b> – đồng ý với mong muốn ở câu trước; <b>together</b> cho thấy hai vợ chồng cùng hành động.</div></li><li style=\"margin-bottom: 10px;\"><span style=\"background-color: #116e63; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-right: 6px;\">Câu 5</span> Finally, they chose to give part of his money to children and families with very little money.<br><span style=\"color: #4a5568; font-size: 13px;\">→ Cuối cùng, họ chọn tặng một phần tiền cho trẻ em và gia đình có rất ít tiền.</span><div style=\"background-color: #fff8e6; border-left: 3px solid #7a5b00; padding: 4px 8px; margin-top: 4px; font-size: 12px; color: #7a5b00;\">🔗 <b>Finally</b> – 'Cuối cùng' đánh dấu kết quả của việc tìm cách giúp đỡ ở câu trước.</div></li></ol></div>",
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "The film actor Douglas Fairbanks was famous and had a very successful career.",
+        "_id": "b1e8d70abfe6b83be25bb73c"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "d492eeaabcb1462a81de680b"
+    },
+    "createdAt": "2026-12-09T10:30:00.000Z",
+    "updatedAt": "2026-12-09T10:30:00.000Z",
+    "__v": 0
   }
 ]
