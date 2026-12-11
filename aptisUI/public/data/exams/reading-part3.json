@@ -2140,5 +2140,481 @@
       "id": "69ce8f13650c2c0a4a1a72a2"
     },
     "updatedAt": "2026-11-30T08:32:28.644Z"
+  },
+  {
+    "_id": "47f55f74b1c5f05c95b55136",
+    "data": {
+      "title": "Travelling by Public Transport",
+      "timeToDo": 35,
+      "questions": {
+        "id": "876720342066fd714ee15b65",
+        "questionTitle": "Travelling by Public Transport",
+        "content": "<p class=\"ql-align-justify\">Person A:</p><p class=\"ql-align-justify\">Most of the time I prefer my car, since I can travel wherever I want, whenever I want. The only exception is my commute to work. Parking in the city centre is very expensive and spots are difficult to find, so from Monday to Friday I take the train. I don't use public transport for anything else. At weekends I drive to the shops or to visit friends. What I really dislike about the train is how crowded it becomes during rush hour. There is never a free seat, and sometimes you can barely move. If parking close to my office were cheaper, I would drive to work as well.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person B:</p><p class=\"ql-align-justify\">Where I live there are plenty of options, with regular buses and a modern rail line. Even so, none of it suits the way I live. I never know what time I will finish work, and I frequently need to carry heavy equipment from one site to another. Having my own vehicle means I never have to rely on a timetable. When I only need to travel a short distance, I walk or cycle. I am happy the city has invested in better services, but I have not used a bus or a train for years. Public transport is simply not part of my daily routine.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person C:</p><p class=\"ql-align-justify\">My city has buses, trams and trains, and I make use of all of them. I catch a bus into the centre, a tram when I visit my family, and the train for longer journeys. Saving money is not the main reason, although it certainly helps. What concerns me more is the damage that cars cause to the air and to the climate. When I share a vehicle with other passengers, I produce less pollution. I believe that if enough people make small changes to the way they travel, it can truly benefit the planet.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person D:</p><p class=\"ql-align-justify\">I ride the metro almost every day, and I have grown to enjoy it. Many passengers stare at their phones the entire way, but I prefer to start a conversation with someone I don't know. Those brief chats sometimes develop into interesting discussions about jobs, holidays or everyday life. A few people have even recommended great places to visit. Some of my friends suggest I should buy a car, but I don't see any reason to change. Even if I earn much more money one day, I intend to keep using public transport for as long as I can.</p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "id": "8566e1a785d5649ea6686868",
+            "numberOrder": null,
+            "content": "Person A",
+            "_id": "5a04fbae7f20365ccf9b2b0e"
+          },
+          {
+            "id": "e31e1b163e4ce25cc07a6870",
+            "numberOrder": null,
+            "content": "Person B",
+            "_id": "a493962e3affe1f7d1b6fbfd"
+          },
+          {
+            "id": "0b5fded97c9487a5d7a1f488",
+            "numberOrder": null,
+            "content": "Person C",
+            "_id": "9a85eb21c88fcb7d795a164b"
+          },
+          {
+            "id": "1f06965b8936999f41287521",
+            "numberOrder": null,
+            "content": "Person D",
+            "_id": "ca5a99ee82fc343c189b2a1f"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.65;\"><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — Travelling by Public Transport</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">A:</strong> Phần lớn thời gian tôi thích lái xe hơi vì có thể đi bất cứ đâu, bất cứ lúc nào. Ngoại lệ duy nhất là đường đi làm — đỗ xe trong trung tâm rất đắt và khó tìm chỗ, nên từ thứ Hai đến thứ Sáu tôi đi tàu. Tôi không dùng phương tiện công cộng cho việc gì khác. Cuối tuần tôi lái xe đi mua sắm hoặc thăm bạn. Điều tôi ghét nhất ở tàu là quá đông đúc vào giờ cao điểm — không bao giờ có ghế trống.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">B:</strong> Nơi tôi sống có nhiều lựa chọn, xe buýt chạy thường xuyên và có tuyến đường sắt hiện đại. Tuy nhiên, không cái nào phù hợp với lối sống của tôi. Tôi không bao giờ biết mấy giờ tan làm và thường phải mang dụng cụ nặng. Xe riêng giúp tôi không phải chờ theo lịch trình. Tôi vui vì thành phố đầu tư dịch vụ, nhưng tôi đã không dùng xe buýt hay tàu nhiều năm rồi. Phương tiện công cộng hoàn toàn không thuộc cuộc sống hàng ngày của tôi.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">C:</strong> Thành phố tôi có xe buýt, xe điện và tàu hỏa, và tôi dùng tất cả. Tôi bắt xe buýt vào trung tâm, xe điện khi thăm gia đình, và tàu cho những chuyến xa. Tiết kiệm tiền không phải lý do chính, dù nó có ích. Điều tôi lo ngại hơn là tác hại của ô tô với không khí và khí hậu. Khi đi chung xe, tôi thải ít khí độc hơn. Tôi tin nếu đủ người thay đổi nhỏ, sẽ thực sự giúp ích cho hành tinh.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">D:</strong> Tôi đi metro gần như mỗi ngày và đã dần yêu thích nó. Nhiều hành khách nhìn điện thoại suốt đường, nhưng tôi thích bắt chuyện với người lạ. Những cuộc trò chuyện ngắn đôi khi trở thành cuộc thảo luận thú vị về công việc, kỳ nghỉ hay đời thường. Một số bạn khuyên tôi mua ô tô, nhưng tôi không thấy lý do phải thay đổi. Dù kiếm nhiều tiền hơn, tôi vẫn dự định tiếp tục đi phương tiện công cộng.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích từng câu hỏi</p><ol style=\"margin:0;padding-left:20px;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">1. Ai không bao giờ đi phương tiện công cộng?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I have not used a bus or a train for years\" và \"Public transport is simply not part of my daily routine\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B nói rõ đã không dùng xe buýt hay tàu nhiều năm, phương tiện công cộng không thuộc cuộc sống của B.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">2. Ai sử dụng nhiều loại phương tiện công cộng khác nhau?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"My city has buses, trams and trains, and I make use of all of them\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C liệt kê cả ba loại (xe buýt, xe điện, tàu) và nói dùng tất cả.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">3. Ai chỉ dùng phương tiện công cộng để đi làm?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"The only exception is my commute to work\" và \"I don't use public transport for anything else\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A chỉ đi tàu đến chỗ làm từ thứ Hai đến thứ Sáu, ngoài ra dùng xe hơi cho mọi việc khác.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">4. Ai dự định tiếp tục đi phương tiện công cộng?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I intend to keep using public transport for as long as I can\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D khẳng định dù kiếm nhiều tiền hơn vẫn sẽ tiếp tục đi phương tiện công cộng.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">5. Ai đi phương tiện công cộng vì lý do môi trường?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"What concerns me more is the damage that cars cause to the air and to the climate\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C lo ngại tác hại của ô tô với không khí và khí hậu, nên chọn đi chung xe để giảm ô nhiễm.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">6. Ai thấy phương tiện công cộng quá đông đúc?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"What I really dislike about the train is how crowded it becomes during rush hour\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A phàn nàn tàu quá đông vào giờ cao điểm, không bao giờ có ghế trống.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">7. Ai nói chuyện với người lạ trên phương tiện công cộng?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I prefer to start a conversation with someone I don't know\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D thích bắt chuyện với người lạ, những cuộc trò chuyện ngắn đôi khi rất thú vị.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "Who never travels by public transport?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "f00fa358f0a9623c96b8ae3d"
+          },
+          {
+            "content": "Who takes several different types of public transport?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "38103c6da4e8ac53954a4755"
+          },
+          {
+            "content": "Who only uses public transport to get to work?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "94d1003277b973e9fe444a4d"
+          },
+          {
+            "content": "Who intends to continue using public transport?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "c399bf2d20049ec747d3e286"
+          },
+          {
+            "content": "Who takes public transport for environmental reasons?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "b82fec8fc3d019bc8a8a02f4"
+          },
+          {
+            "content": "Who finds public transport too crowded?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "14a33401ab7669a758edb6d8"
+          },
+          {
+            "content": "Who chats with strangers on public transport?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "103a25056eae2b89b4ebf146"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "THREE",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "7fd468d9a28b0d9f6f56fba2"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "74604891784afdf4fd44848f"
+    },
+    "createdAt": "2026-12-10T09:06:17.000Z",
+    "updatedAt": "2026-12-10T09:06:17.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "223113b3d5b2a210d98092e4",
+    "data": {
+      "title": "Ways to Spend Holidays",
+      "timeToDo": 35,
+      "questions": {
+        "id": "12fff4c88cd915eb161883d7",
+        "questionTitle": "Ways to Spend Holidays",
+        "content": "<p class=\"ql-align-justify\">Person A:</p><p class=\"ql-align-justify\">I enjoy having time off work, but I have never understood why people feel they must fly across the globe to have a good time. Some of my workmates spend months organising a trip overseas, but I am perfectly content to explore places close to where I live. There are plenty of fascinating things to discover in my local area that I still have not seen. Remaining near home also means no lengthy journeys and no accommodation costs. For me, a proper holiday is simply a break from my everyday routine, not a trip to somewhere distant.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person B:</p><p class=\"ql-align-justify\">I live in the highlands, where life is extremely peaceful, so when I get time off I look forward to a change. For me, the greatest thing about travelling is meeting people from different backgrounds and exchanging stories with them. I have no desire to spend my entire holiday relaxing by a swimming pool. I would much rather do something helpful for the communities I visit. Last summer, for instance, I went as a volunteer and helped to restore and repaint a village school, and I accepted no payment for it. It was a wonderful way to make new friends and contribute something positive to others.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person C:</p><p class=\"ql-align-justify\">During holidays I visit places with a fascinating past. I am fond of old buildings, and I enjoy finding out how people lived centuries ago. I can spend hours in museums, reading about the events that shaped a region into what it is today. My friends occasionally invite me to join a group tour, but I prefer to arrange my own trip and travel on my own. That way I can explore things at my own pace, and I do not have to worry about what anyone else wants to do.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person D:</p><p class=\"ql-align-justify\">On holiday I used to spend most of my time in crowded cities, wandering around large shopping centres. My preferences have changed considerably, though. Nowadays I would far rather escape the noise of the city and be surrounded by forests, lakes and wide-open spaces. Being outdoors gives me a sense of calm that I rarely experience anywhere else. My sister enjoys it just as much as I do, so we frequently plan trips together. It makes my holidays even more enjoyable to share them with someone so dear to me.</p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "id": "b88a18edb41030d94db78e06",
+            "numberOrder": null,
+            "content": "Person A",
+            "_id": "6e66b2b28367621f5696cd4a"
+          },
+          {
+            "id": "c612ba348628124387005148",
+            "numberOrder": null,
+            "content": "Person B",
+            "_id": "459d896cbb7e38f06f72cfbd"
+          },
+          {
+            "id": "5b4672067da1d35c2b86ec2d",
+            "numberOrder": null,
+            "content": "Person C",
+            "_id": "a8912f31ce196ab89ef5c98a"
+          },
+          {
+            "id": "8ea2485ea81f42124f3e1c40",
+            "numberOrder": null,
+            "content": "Person D",
+            "_id": "2bae484272852695d2bca0cf"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.65;\"><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — Ways to Spend Holidays</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">A:</strong> Tôi thích được nghỉ phép, nhưng tôi không hiểu vì sao mọi người cảm thấy phải bay khắp thế giới để vui chơi. Một số đồng nghiệp dành hàng tháng lên kế hoạch đi nước ngoài, nhưng tôi hoàn toàn hài lòng khi khám phá những nơi gần nhà. Còn rất nhiều điều thú vị ở khu vực quanh chỗ tôi ở mà tôi chưa khám phá hết. Ở gần nhà cũng đồng nghĩa với không phải đi xa và không tốn tiền khách sạn. Với tôi, kỳ nghỉ tốt là được nghỉ ngơi khỏi cuộc sống thường ngày, không cần đi đâu xa.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">B:</strong> Tôi sống ở vùng cao, cuộc sống rất yên tĩnh, nên khi được nghỉ tôi mong chờ được thay đổi. Điều tốt nhất của việc du lịch là gặp gỡ những người từ nhiều nền tảng khác nhau và trao đổi câu chuyện. Tôi không muốn cả kỳ nghỉ chỉ nằm cạnh hồ bơi. Tôi thích làm điều gì đó hữu ích cho nơi mình đến. Mùa hè trước, tôi đi tình nguyện sửa chữa và sơn lại một trường học làng, không nhận bất kỳ khoản tiền nào. Đó là cách tuyệt vời để kết bạn mới và đóng góp cho cộng đồng.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">C:</strong> Trong kỳ nghỉ, tôi đến những nơi có quá khứ thú vị. Tôi yêu thích các tòa nhà cổ, và muốn tìm hiểu con người sống thế nào hàng trăm năm trước. Tôi có thể dành hàng giờ trong bảo tàng, đọc về những sự kiện đã định hình một vùng đất. Bạn bè thỉnh thoảng rủ tôi đi tour nhóm, nhưng tôi thích tự lên kế hoạch và đi một mình. Như vậy tôi khám phá mọi thứ theo tốc độ riêng và không cần lo người khác muốn làm gì.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">D:</strong> Trước đây tôi thường dành nhiều thời gian ở những thành phố đông đúc, lượn quanh các trung tâm mua sắm lớn. Nhưng sở thích của tôi đã thay đổi nhiều. Ngày nay tôi thích thoát khỏi sự ồn ào của phố thị và được bao quanh bởi rừng cây, hồ nước và những cánh đồng rộng. Ở ngoài trời cho tôi cảm giác bình yên mà hiếm khi tìm thấy ở đâu khác. Chị gái tôi cũng yêu thích điều này, nên chúng tôi thường lên kế hoạch đi cùng nhau. Được chia sẻ kỳ nghỉ với người thân yêu khiến mọi thứ còn tuyệt vời hơn.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích từng câu hỏi</p><ol style=\"margin:0;padding-left:20px;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">1. Ai thích dành thời gian giữa thiên nhiên trong kỳ nghỉ?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"get away from the noise of the city and be surrounded by forests, lakes and wide-open spaces\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D nói muốn thoát khỏi ồn ào thành phố để được ở giữa rừng, hồ và cánh đồng.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">2. Ai thích tìm hiểu lịch sử khi đi nghỉ?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I enjoy finding out how people lived centuries ago\" và \"the events that shaped a region\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C nói thích tìm hiểu con người sống thế nào hàng trăm năm trước, đọc về các sự kiện lịch sử.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">3. Ai thích làm quen với người mới khi đi nghỉ?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"meeting people from different backgrounds and exchanging stories\" và \"make new friends\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B nói điều tốt nhất của du lịch là gặp gỡ người từ nhiều nền tảng khác nhau và kết bạn mới.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">4. Ai thích ở gần nhà trong kỳ nghỉ?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"perfectly content to explore places close to where I live\" và \"Remaining near home\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A nói hoàn toàn hài lòng khám phá những nơi gần nơi mình sống, không cần đi xa.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">5. Ai thích đi nghỉ cùng người thân trong gia đình?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"My sister enjoys it just as much as I do, so we frequently plan trips together\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D nói chị gái cũng yêu thích, nên hai chị em thường lên kế hoạch đi cùng nhau.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">6. Ai thích làm tình nguyện trong kỳ nghỉ?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I went as a volunteer and helped to restore and repaint a village school, and I accepted no payment\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B kể mùa hè trước đi tình nguyện sửa trường học, không nhận tiền.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">7. Ai thích đi du lịch một mình?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I prefer to arrange my own trip and travel on my own\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C nói thích tự lên kế hoạch và đi một mình để khám phá theo tốc độ riêng.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "Who prefers spending time in nature on holiday?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "ff10bbb3d1c035882d18db40"
+          },
+          {
+            "content": "Who enjoys learning about history during holidays?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "cc6a6d4f5b1f16a07e10e9ff"
+          },
+          {
+            "content": "Who likes getting to know new people on holiday?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "2f3fdf3850cc38c15b5ae0f6"
+          },
+          {
+            "content": "Who prefers staying close to home on holiday?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "3c42623a19dca53c1b82f5b7"
+          },
+          {
+            "content": "Who enjoys holidaying with a family member?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "9a5726648b75efac6b6c905b"
+          },
+          {
+            "content": "Who likes doing volunteer work on holiday?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "fcf30b0e3f4992b5981f26f1"
+          },
+          {
+            "content": "Who prefers to travel on their own during holidays?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "e722fab24b9f8af43c826c2b"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "THREE",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "56c6fa7d5f597ac1b4081cd2"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "da69d445bfad8698b29e3476"
+    },
+    "createdAt": "2026-12-10T09:25:05.000Z",
+    "updatedAt": "2026-12-10T09:25:05.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "3e1d0f6cf5c992b7de25fa97",
+    "data": {
+      "title": "How People Spend Money",
+      "timeToDo": 35,
+      "questions": {
+        "id": "1322d21fab35fd8f4e25c731",
+        "questionTitle": "How People Spend Money",
+        "content": "<p class=\"ql-align-justify\">Person A:</p><p class=\"ql-align-justify\">My closet is almost full because I purchase so many clothes. The funny thing is that some of them still have the price labels on, since I have never actually worn them. My friends tease me about the number of shopping bags I carry home. I frequently buy items simply because they look attractive in the store, even when I have no real need for them. Recently, however, I have made up my mind to be more careful with my finances. I really want a new laptop, so each month I set part of my salary aside until I have saved enough to get it.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person B:</p><p class=\"ql-align-justify\">I would have more savings if I prepared meals at home more regularly. But after a tiring day at work I seldom feel like making dinner, so most evenings I head out to a good restaurant. By the end of the month, a large share of my salary has been spent on eating out. I am also passionate about art. Whenever a gallery opens a new exhibition of paintings, I make an effort to attend. The entry fee can be quite high, particularly for special shows, but I think the experience is worth the cost.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person C:</p><p class=\"ql-align-justify\">I am a big fan of films, but there is no television in my apartment, so I visit the cinema several times a week. I also enjoy attending concerts and live performances with my friends. Last month I watched four different bands play. All of this accounts for a large portion of my monthly spending. When it comes to clothes, though, I hardly ever pay full price for anything. I browse through second-hand shops or wait for the sales to begin. In that way I can own plenty of different outfits, and none of them costs me very much.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person D:</p><p class=\"ql-align-justify\">I live quite far from the city centre, which makes my daily commute to work rather costly. I do not mind the long trip itself, but the expense is a different story. The rent in my neighbourhood is low, yet I need a bus and then a train each morning. The fare keeps rising as the weeks pass, and travel eats up a large part of my monthly budget. My other expenses are fairly small. I usually cook for myself, and at weekends I prefer to stay home and relax.</p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "id": "403cc11ca51583ce5b4f3a2c",
+            "numberOrder": null,
+            "content": "Person A",
+            "_id": "55b96e612c408f77b02a567c"
+          },
+          {
+            "id": "1646c2ccdefa1693945b80db",
+            "numberOrder": null,
+            "content": "Person B",
+            "_id": "7afc71be5168eb90363005ba"
+          },
+          {
+            "id": "0d641dbe68d5ccceddd9776c",
+            "numberOrder": null,
+            "content": "Person C",
+            "_id": "1bf627a68b1240c1f67a6b42"
+          },
+          {
+            "id": "fe3a3858049e0b13fb5b2dd7",
+            "numberOrder": null,
+            "content": "Person D",
+            "_id": "e613f3b94ffbc91fe187e10b"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.65;\"><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — How People Spend Money</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">A:</strong> Tủ quần áo của tôi gần đầy vì tôi mua quá nhiều đồ. Điều buồn cười là một số vẫn còn nguyên nhãn giá vì tôi chưa bao giờ mặc. Bạn bè trêu tôi vì mang quá nhiều túi về nhà. Tôi thường mua đồ chỉ vì chúng trông đẹp trong cửa hàng, dù không thực sự cần. Gần đây tôi quyết định cẩn thận hơn với tài chính. Tôi rất muốn một chiếc laptop mới nên mỗi tháng tôi để dành một phần lương cho đến khi đủ tiền mua.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">B:</strong> Tôi sẽ có nhiều tiền tiết kiệm hơn nếu nấu ăn ở nhà thường xuyên hơn. Nhưng sau một ngày làm việc mệt mỏi, tôi hiếm khi muốn nấu nướng nên hầu hết các tối tôi ra nhà hàng ăn. Cuối tháng, phần lớn lương đã chi cho việc ăn ngoài. Tôi cũng đam mê nghệ thuật. Mỗi khi phòng tranh mở triển lãm mới, tôi đều cố đến xem. Phí vào cửa khá cao, đặc biệt với các triển lãm đặc biệt, nhưng tôi thấy trải nghiệm rất xứng đáng.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">C:</strong> Tôi rất thích phim nhưng căn hộ không có tivi nên tôi đến rạp chiếu phim vài lần mỗi tuần. Tôi cũng thích đi xem hòa nhạc và biểu diễn trực tiếp với bạn bè. Tháng trước tôi xem bốn ban nhạc khác nhau. Tất cả chiếm phần lớn chi tiêu hàng tháng. Nhưng về quần áo thì khác — tôi hầu như không bao giờ trả giá đầy đủ. Tôi tìm ở cửa hàng đồ cũ hoặc chờ đợt giảm giá. Nhờ vậy tôi có nhiều bộ đồ mà không tốn nhiều.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">D:</strong> Tôi sống khá xa trung tâm thành phố nên đi làm khá tốn kém. Tôi không ngại quãng đường dài nhưng chi phí lại là chuyện khác. Tiền thuê nhà khu tôi thấp, nhưng mỗi sáng tôi phải đi xe buýt rồi tàu. Giá vé ngày càng tăng và chi phí đi lại chiếm phần lớn ngân sách hàng tháng. Các chi phí khác khá thấp — tôi thường tự nấu ăn, cuối tuần thì ở nhà nghỉ ngơi.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích từng câu hỏi</p><ol style=\"margin:0;padding-left:20px;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">1. Ai chi nhiều tiền cho giải trí?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I visit the cinema several times a week\" &amp; \"attending concerts and live performances\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C đi rạp phim vài lần mỗi tuần và thường xem hòa nhạc, biểu diễn trực tiếp — chiếm phần lớn chi tiêu hàng tháng.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">2. Ai chi nhiều tiền cho việc ăn nhà hàng?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"most evenings I head out to a good restaurant\" &amp; \"a large share of my salary has been spent on eating out\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B hầu hết các tối đều ra nhà hàng, phần lớn lương chi cho ăn ngoài.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">3. Ai đang để dành tiền mua một thứ gì đó?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"each month I set part of my salary aside until I have saved enough to get it\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A đang tiết kiệm mỗi tháng để mua laptop mới.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">4. Ai chi nhiều tiền cho chi phí đi lại?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I need a bus and then a train each morning\" &amp; \"travel eats up a large part of my monthly budget\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D sống xa trung tâm, mỗi sáng phải đi bus rồi tàu, chi phí đi lại chiếm phần lớn ngân sách.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">5. Ai chi nhiều tiền cho những thứ không dùng đến?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"some of them still have the price labels on, since I have never actually worn them\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A mua nhiều quần áo nhưng một số vẫn còn nguyên nhãn giá, chưa bao giờ mặc.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">6. Ai chi nhiều tiền vào phí vào cửa triển lãm?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Whenever a gallery opens a new exhibition of paintings, I make an effort to attend\" &amp; \"The entry fee can be quite high\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B luôn cố đến xem triển lãm tranh mới, dù phí vào cửa khá cao.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">7. Ai mua nhiều quần áo giá rẻ?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I hardly ever pay full price\" &amp; \"browse through second-hand shops or wait for the sales\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C hầu như không trả giá đầy đủ, tìm cửa hàng đồ cũ hoặc chờ giảm giá, có nhiều bộ đồ mà rẻ.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "Who spends a large amount of money on entertainment?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "e495562a820823b9c02c1cc3"
+          },
+          {
+            "content": "Who spends a lot of money on dining out?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "558628baf17ba07a3f1e665c"
+          },
+          {
+            "content": "Who is setting money aside to purchase something?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "788f504d952c8765ff7b1ff2"
+          },
+          {
+            "content": "Who spends a lot of money on travel costs?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "ee76611c25a958a56226df5e"
+          },
+          {
+            "content": "Who spends a lot of money on items they never use?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "f666d689965cea3f44a07aeb"
+          },
+          {
+            "content": "Who spends a lot of money on admission to exhibitions?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "1de9c8dfd94bb56a411b069c"
+          },
+          {
+            "content": "Who purchases many inexpensive clothes?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "fd614e3d68c6bf60509e3f44"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "THREE",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "1d11a9b47d07a22583dfff23"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "a6c2e000575320aac44b9413"
+    },
+    "createdAt": "2026-12-10T09:30:07.000Z",
+    "updatedAt": "2026-12-10T09:30:07.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "ba5065fca3d8f9f808fb88d7",
+    "data": {
+      "title": "Opinions on Healthy Meals",
+      "timeToDo": 35,
+      "questions": {
+        "id": "3f8bae86ecec89ae1a95996b",
+        "questionTitle": "Opinions on Healthy Meals",
+        "content": "<p class=\"ql-align-justify\">Person A:</p><p class=\"ql-align-justify\">I have never been concerned about following a strict diet. If I fancy a slice of chocolate cake or a large pizza, I simply have it. My friends frequently tell me I ought to reduce certain foods, but I prefer to decide for myself and I do not let their opinions influence my choices. Celebrations, outdoor meals and takeaway food are all enjoyable for me. I believe that taking pleasure in food is one of the greatest things in life, though every so often I do make an effort to include a few more vegetables.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person B:</p><p class=\"ql-align-justify\">There is so much conflicting information about food on social media that I can never tell what is true. When I consider changing my diet, I only follow the guidance of qualified nutritionists. Cooking does not bother me, and I actually like doing it. I frequently prepare several dishes at once and store them for later, but on hectic days I purchase a hot meal close to my office. The number of meals I eat in a day depends on when I finish work, so it varies from one day to the next.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person C:</p><p class=\"ql-align-justify\">I prefer to cook in my own kitchen, because that way I know precisely what goes into my food. Even on special occasions, I would rather have friends over to my place than visit a restaurant. I cannot recall the last time I purchased a meal prepared elsewhere, and I try my hardest never to do so. I also enjoy planning my meals for the entire week. No matter how busy I get, I have breakfast, lunch and dinner every day, no more and no fewer. Sticking to this routine helps me maintain enough energy throughout the day.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person D:</p><p class=\"ql-align-justify\">Several years ago I developed an interest in nutrition, and ever since then I have enjoyed sharing what I have discovered with those around me. When colleagues mention they feel exhausted, I recommend they consume more fresh vegetables and whole grains. I frequently advise my friends on healthier alternatives to the snacks they normally purchase. I also believe people should learn about food from an early age. Schools ought to offer hands-on lessons in preparing balanced meals, rather than leaving young people to develop good eating habits by themselves.</p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "id": "e112b1f95c5acb5061e64a4e",
+            "numberOrder": null,
+            "content": "Person A",
+            "_id": "3f58e89514eec0a4c3a41a97"
+          },
+          {
+            "id": "25034f7eb853bbf561e63745",
+            "numberOrder": null,
+            "content": "Person B",
+            "_id": "607535e6c1102d3e849b80d3"
+          },
+          {
+            "id": "99920384cdc523b4e9a0858a",
+            "numberOrder": null,
+            "content": "Person C",
+            "_id": "23d1972936dd6f3a634369fd"
+          },
+          {
+            "id": "f706af061f4cd3fab395a2eb",
+            "numberOrder": null,
+            "content": "Person D",
+            "_id": "73e3cc92b726d12f4f6f532c"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.65;\"><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — Opinions on Healthy Meals</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">A:</strong> Tôi chưa bao giờ lo lắng về việc tuân theo chế độ ăn nghiêm ngặt. Nếu tôi thích một miếng bánh sô-cô-la hay một chiếc pizza lớn, tôi cứ ăn thôi. Bạn bè thường bảo tôi nên giảm bớt một số món, nhưng tôi thích tự quyết định và không để ý kiến của họ ảnh hưởng. Tiệc tùng, dã ngoại và đồ ăn mang về đều là niềm vui với tôi. Tận hưởng đồ ăn là một trong những điều tuyệt vời nhất cuộc sống, dù thỉnh thoảng tôi cũng cố ăn thêm rau.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">B:</strong> Có quá nhiều thông tin trái chiều về thực phẩm trên mạng xã hội nên tôi không biết tin gì. Khi muốn thay đổi chế độ ăn, tôi chỉ nghe theo lời khuyên của chuyên gia dinh dưỡng có chuyên môn. Nấu ăn không phải vấn đề với tôi, tôi thích nấu nướng. Tôi thường nấu nhiều món cùng lúc rồi cất để ăn sau, nhưng những ngày bận rộn tôi mua đồ ăn nóng gần chỗ làm. Số bữa ăn mỗi ngày phụ thuộc vào giờ tan làm nên ngày nào cũng khác.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">C:</strong> Tôi thích nấu ăn trong bếp nhà mình vì như vậy tôi biết chính xác những gì có trong đồ ăn. Ngay cả dịp đặc biệt, tôi cũng thích mời bạn đến nhà hơn là ra nhà hàng. Tôi không nhớ lần cuối mua đồ ăn bên ngoài là khi nào, và tôi cố gắng không bao giờ làm vậy. Tôi cũng thích lên kế hoạch bữa ăn cả tuần. Dù bận đến đâu, tôi luôn ăn sáng, trưa và tối mỗi ngày, không hơn không kém. Giữ thói quen này giúp tôi đủ năng lượng cả ngày.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">D:</strong> Vài năm trước tôi bắt đầu quan tâm đến dinh dưỡng, và từ đó tôi thích chia sẻ những gì mình học được với mọi người xung quanh. Khi đồng nghiệp nói họ mệt mỏi, tôi khuyên họ ăn thêm rau tươi và ngũ cốc nguyên hạt. Tôi thường gợi ý bạn bè những lựa chọn lành mạnh hơn thay cho đồ ăn vặt họ hay mua. Tôi cũng nghĩ mọi người cần học về thực phẩm từ nhỏ. Trường học nên có bài thực hành nấu bữa ăn cân bằng, thay vì để người trẻ tự tìm thói quen ăn uống lành mạnh.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích từng câu hỏi</p><ol style=\"margin:0;padding-left:20px;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">1. Ai chỉ nghe theo lời khuyên ăn uống từ chuyên gia?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I only follow the guidance of qualified nutritionists\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B nói rõ chỉ nghe lời chuyên gia dinh dưỡng có chuyên môn, không tin thông tin trên mạng xã hội.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">2. Ai thường khuyên người khác về cách ăn uống lành mạnh?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I recommend they consume more fresh vegetables and whole grains\" &amp; \"I frequently advise my friends on healthier alternatives\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D hay khuyên đồng nghiệp ăn rau và ngũ cốc, cũng gợi ý bạn bè chọn đồ ăn lành mạnh hơn.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">3. Ai ăn bất cứ thứ gì mình thích?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"If I fancy a slice of chocolate cake or a large pizza, I simply have it\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A nói nếu thích bánh hay pizza thì cứ ăn, không lo lắng về chế độ ăn kiêng.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">4. Ai luôn ăn cùng số bữa mỗi ngày?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I have breakfast, lunch and dinner every day, no more and no fewer\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C luôn ăn đúng 3 bữa mỗi ngày, không hơn không kém, bất kể bận đến đâu.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">5. Ai không bao giờ ăn ngoài?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I cannot recall the last time I purchased a meal prepared elsewhere, and I try my hardest never to do so\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C không nhớ lần cuối mua đồ ăn bên ngoài là khi nào, và cố gắng không bao giờ làm vậy.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">6. Ai không nghe lời khuyên của người khác?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I prefer to decide for myself and I do not let their opinions influence my choices\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A thích tự quyết định và không để ý kiến bạn bè thay đổi lựa chọn của mình.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">7. Ai nghĩ học sinh nên học về bữa ăn lành mạnh?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Schools ought to offer hands-on lessons in preparing balanced meals\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D cho rằng trường học nên dạy thực hành nấu bữa ăn cân bằng cho học sinh.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "Who only takes dietary guidance from experts?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "96cfd2b1ebe2cbadbdf67858"
+          },
+          {
+            "content": "Who frequently advises others on healthy eating?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "ce3f1b6891eb7ae39a284345"
+          },
+          {
+            "content": "Who eats anything they want?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "387ef7809dd6c277a3f13c7d"
+          },
+          {
+            "content": "Who always has the same number of meals every day?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "eb7f520a144dffb8d671056b"
+          },
+          {
+            "content": "Who never dines out?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "ef0cebae5c2a269034e188a3"
+          },
+          {
+            "content": "Who disregards other people's advice?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "687a7ffa093cb145d6e58aef"
+          },
+          {
+            "content": "Who believes students should learn about healthy meals?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "9dbae766d724fbea50ddda59"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "THREE",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "af40857c72abb4674c754eaa"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "faf5407566ae975356a63315"
+    },
+    "createdAt": "2026-12-10T09:33:24.196Z",
+    "updatedAt": "2026-12-10T09:33:24.196Z",
+    "__v": 0
   }
 ]
