@@ -2616,5 +2616,243 @@
     "createdAt": "2026-12-10T09:33:24.196Z",
     "updatedAt": "2026-12-10T09:33:24.196Z",
     "__v": 0
+  },
+  {
+    "_id": "96db61eb43ba416fe1c8057b",
+    "data": {
+      "title": "Trying a New Restaurant",
+      "timeToDo": 35,
+      "questions": {
+        "id": "2b527a33fc33c3f646d8a7da",
+        "questionTitle": "Trying a New Restaurant",
+        "content": "<p class=\"ql-align-justify\">Person A:</p><p class=\"ql-align-justify\">I had a really wonderful time. On Saturday evening I visited with a couple of friends, and the food was wonderful, especially the chicken and the seafood. The staff were friendly and always willing to assist us from the beginning to the end of the meal. I left feeling very pleased, and I have already made plans to return with my family next weekend.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person B:</p><p class=\"ql-align-justify\">On the weekend I went there for dinner with a few colleagues. The place looked attractive, but the lights were much too bright for me, and I felt somewhat uncomfortable under them. The music was lovely, though. The restaurant played several of my favourite songs softly in the background, so the evening felt relaxing and pleasant. My workmates enjoyed the songs as well, and we chatted about them for some time after the meal.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person C:</p><p class=\"ql-align-justify\">I was eager to visit the new restaurant as soon as I heard about it, but booking a table was difficult, because everyone wanted to go there. I had to call several times before I managed to get one. Once I was inside, I felt so comfortable that I wished I could remain for longer. Unfortunately, I had to leave early.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person D:</p><p class=\"ql-align-justify\">My evening there was not very enjoyable. The staff were slow, and I ended up waiting nearly an hour for my meal. The prices were a pleasant surprise, though. The portions were generous, so I thought the prices were reasonable and not too costly for what we received. The lengthy wait ruined the evening for me, and I was hungry and exhausted by the end, so we paid and left shortly after we had finished eating.</p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "id": "32d56b62a9a28dd44b8f70bf",
+            "numberOrder": null,
+            "content": "Person A",
+            "_id": "86ce1b62c3addddc15b4a170"
+          },
+          {
+            "id": "ce83ef81b14b1471d7244a37",
+            "numberOrder": null,
+            "content": "Person B",
+            "_id": "73f0ec991e1682e21229ff85"
+          },
+          {
+            "id": "52a6d2c6f2dbae25db6bd9b6",
+            "numberOrder": null,
+            "content": "Person C",
+            "_id": "30eab8cdfd9aa9b5aaf2f87d"
+          },
+          {
+            "id": "f4836a7a9ca8d42788faad62",
+            "numberOrder": null,
+            "content": "Person D",
+            "_id": "3d3468648299baea8581be98"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.65;\"><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — Trying a New Restaurant</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">A:</strong> Tôi đã có một khoảng thời gian thật tuyệt vời. Tối thứ Bảy tôi ghé đến cùng vài người bạn, và đồ ăn rất ngon, đặc biệt là gà và hải sản. Nhân viên thân thiện và luôn sẵn sàng hỗ trợ chúng tôi từ đầu đến cuối bữa ăn. Tôi ra về rất vui vẻ, và đã lên kế hoạch quay lại cùng gia đình vào cuối tuần tới.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">B:</strong> Cuối tuần tôi đến đó ăn tối cùng vài đồng nghiệp. Quán trông đẹp, nhưng đèn quá sáng đối với tôi, khiến tôi hơi khó chịu. Tuy nhiên, nhạc rất hay. Nhà hàng mở nhiều bài hát yêu thích của tôi nhẹ nhàng trong nền, nên buổi tối rất thư giãn và dễ chịu. Các đồng nghiệp cũng thích những bài hát đó, và chúng tôi nói chuyện về chúng khá lâu sau bữa ăn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">C:</strong> Tôi rất muốn thử nhà hàng mới ngay khi nghe tin, nhưng đặt bàn rất khó vì ai cũng muốn đến. Tôi phải gọi điện nhiều lần mới đặt được. Khi vào bên trong, tôi cảm thấy thoải mái đến mức ước gì có thể ở lại lâu hơn. Thật không may, tôi phải về sớm.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">D:</strong> Buổi tối ở đó không vui lắm. Nhân viên chậm chạp, và tôi phải đợi gần một tiếng mới có đồ ăn. Tuy nhiên, giá cả là một bất ngờ dễ chịu. Khẩu phần lớn, nên tôi thấy giá hợp lý và không quá đắt so với những gì nhận được. Việc chờ đợi lâu đã làm hỏng buổi tối, và cuối cùng tôi rất đói và mệt, nên chúng tôi trả tiền và rời đi ngay sau khi ăn xong.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích từng câu hỏi</p><ol style=\"margin:0;padding-left:20px;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">1. Ai nghĩ rằng phòng quá sáng?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"the lights were much too bright for me\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B nói đèn quá sáng (\"much too bright\") khiến cảm thấy khó chịu.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">2. Ai thấy khó đặt chỗ?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"booking a table was difficult... I had to call several times\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C gặp khó khăn khi đặt bàn, phải gọi điện nhiều lần mới được.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">3. Ai muốn quay lại đó lần nữa?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I have already made plans to return with my family next weekend\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A đã lên kế hoạch quay lại cùng gia đình vào cuối tuần tới.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">4. Ai thấy giá cả hợp lý?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"the prices were reasonable and not too costly for what we received\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D nhận xét giá hợp lý, không quá đắt so với những gì nhận được.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">5. Ai thích nhạc?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"The music was lovely\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B khen nhạc hay, nhà hàng mở nhiều bài yêu thích trong nền.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">6. Ai thích đồ ăn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"the food was wonderful, especially the chicken and the seafood\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A khen đồ ăn ngon, đặc biệt là gà và hải sản.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">7. Ai muốn ở lại lâu hơn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I wished I could remain for longer\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C ước có thể ở lại lâu hơn nhưng phải về sớm.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "Who thought the room was too bright?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "5b54c87ba3661936aa21159b"
+          },
+          {
+            "content": "Who found it difficult to make a reservation?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "a1628fd2a27e638e80ed2fc6"
+          },
+          {
+            "content": "Who would like to go there again?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "c36c7619d317030511050c11"
+          },
+          {
+            "content": "Who found the prices reasonable?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "8608d4c87570a77b43eabea4"
+          },
+          {
+            "content": "Who enjoyed the music?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "c36f9c94b86222170f368a27"
+          },
+          {
+            "content": "Who enjoyed the food?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "7b35dad82cd2d74ccf7f6888"
+          },
+          {
+            "content": "Who wanted to stay longer?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "54a5f0ff7ec350f5e944a97b"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "THREE",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "04e024f0b010b983d1c5142a"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "be9136e657a4dafdcdbe7108"
+    },
+    "createdAt": "2026-12-15T08:20:06.340Z",
+    "updatedAt": "2026-12-15T08:20:06.340Z",
+    "__v": 0
+  },
+  {
+    "_id": "55459c14c46c15dd5b06a921",
+    "data": {
+      "title": "Job Interview Experiences",
+      "timeToDo": 35,
+      "questions": {
+        "id": "469611746e02980e1b4ed016",
+        "questionTitle": "Job Interview Experiences",
+        "content": "<p class=\"ql-align-justify\">Person A:</p><p class=\"ql-align-justify\">I still recall how anxious I was before my first interview. I had just graduated from university, so I assumed they would mainly ask about my studies. To my surprise, the interviewers wanted to hear about my interests, how well I interact with others and how I handle tough situations. Until that moment I had never realised that employers valued a person's character so highly and not just academic results. The interview taught me a great deal about how candidates are selected for positions. I had no experience whatsoever, but I still landed the job, at the very first interview I ever attended.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person B:</p><p class=\"ql-align-justify\">The firm invited me to its head office for the interview. I got there early, so I grabbed a coffee while I waited. Just as I was about to take a seat, I knocked the cup over and the coffee spilled all down my shirt. There was no time to go back home and change, so I walked in looking untidy and hoping no one would notice. I was certain I had ruined any chance of landing the position. In the end, to my relief, the company offered me the role, and I was delighted to accept.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person C:</p><p class=\"ql-align-justify\">My interview was conducted online, so I wanted to ensure that nothing would go wrong. I spent a long time organising the area behind my chair, adjusting the lighting and making sure my internet connection was stable. I tested my camera and microphone several times as well. Even so, halfway through one of my responses, my screen froze and I lost the connection. Fortunately it returned after a few seconds and we continued. After that everything went smoothly, and I do not believe the interviewer even noticed the issue.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person D:</p><p class=\"ql-align-justify\">I was really excited about an interview at a large, well-known company. When I entered the room, the man seated at the table was someone I already knew, and I was not happy to see him there. He and my father were members of the same social club, and I had never liked him much. The way he posed his questions did not change my opinion, and I left the room feeling uncomfortable, not enthusiastic. A few days later they offered me the position, but I turned it down. I would rather work somewhere friendly than have a more prestigious job.</p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "id": "4da3bf59f5e214a6ee0658dd",
+            "numberOrder": null,
+            "content": "Person A",
+            "_id": "d14ace6200b4b4371cc9319f"
+          },
+          {
+            "id": "2e702476f0ad55d0a2df784c",
+            "numberOrder": null,
+            "content": "Person B",
+            "_id": "5d3f51d747bebe4ea87f42fa"
+          },
+          {
+            "id": "5581ba7e38381be6a2cd4a56",
+            "numberOrder": null,
+            "content": "Person C",
+            "_id": "0cc082dd9ff00637f7f76d13"
+          },
+          {
+            "id": "ff6a5f96fe58c2a9c3e6d19b",
+            "numberOrder": null,
+            "content": "Person D",
+            "_id": "6b20958c4cce742ab10c1117"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.65;\"><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — Job Interview Experiences</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">A:</strong> Tôi vẫn nhớ mình lo lắng thế nào trước buổi phỏng vấn đầu tiên. Tôi vừa tốt nghiệp đại học nên nghĩ họ sẽ hỏi chủ yếu về việc học. Bất ngờ là, người phỏng vấn lại muốn biết về sở thích, khả năng giao tiếp và cách xử lý khó khăn của tôi. Trước đó tôi không hề biết nhà tuyển dụng coi trọng tính cách đến vậy, không chỉ kết quả học tập. Buổi phỏng vấn dạy tôi nhiều điều về cách tuyển chọn ứng viên. Tôi không có kinh nghiệm gì nhưng vẫn được nhận, ngay lần phỏng vấn đầu tiên.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">B:</strong> Công ty mời tôi đến trụ sở chính phỏng vấn. Tôi đến sớm nên mua cà phê đợi. Vừa định ngồi xuống thì làm đổ cốc, cà phê chảy hết lên áo. Không kịp về thay, tôi đành vào phỏng vấn trong bộ dạng luộn thuộn, mong không ai để ý. Tôi chắc chắn mình đã mất cơ hội. Cuối cùng, may thay, công ty vẫn nhận tôi, và tôi rất vui được nhận lời.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">C:</strong> Buổi phỏng vấn của tôi là online, nên tôi muốn đảm bảo mọi thứ suôn sẻ. Tôi dành nhiều thời gian dọn gọn không gian phía sau ghế, chỉnh ánh sáng và kiểm tra mạng. Tôi còn thử camera và micro nhiều lần. Tuy nhiên, giữa chừng một câu trả lời, màn hình bị đơ và mất kết nối. May là vài giây sau nó trở lại và chúng tôi tiếp tục. Sau đó mọi thứ đều ổn, và tôi nghĩ người phỏng vấn cũng không nhận ra sự cố.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">D:</strong> Tôi rất mong chờ buổi phỏng vấn ở một công ty lớn, nổi tiếng. Khi bước vào phòng, người ngồi ở bàn là người tôi đã biết, và tôi không vui khi thấy anh ta. Anh ta và bố tôi cùng câu lạc bộ, và tôi chưa bao giờ thích anh ta. Cách anh ta hỏi câu hỏi không làm tôi thay đổi ý kiến, và tôi rời phòng với cảm giác khó chịu. Vài ngày sau họ mời nhưng tôi từ chối. Tôi thà làm ở nơi thân thiện hơn là có công việc tốt hơn.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích từng câu hỏi</p><ol style=\"margin:0;padding-left:20px;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">1. Ai đã chuẩn bị kỹ lưỡng cho buổi phỏng vấn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I spent a long time organising the area behind my chair, adjusting the lighting and making sure my internet connection was stable\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C dành nhiều thời gian dọn không gian, kiểm tra ánh sáng, mạng, camera và micro — chuẩn bị rất kỹ.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">2. Ai từ chối lời mời làm việc?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"they offered me the position, but I turned it down\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D được mời nhưng từ chối vì không thích người phỏng vấn, muốn làm ở nơi thân thiện hơn.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">3. Ai học được điều mới từ trải nghiệm phỏng vấn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"The interview taught me a great deal about how candidates are selected for positions\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A nhận ra nhà tuyển dụng coi trọng tính cách chứ không chỉ kết quả học tập.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">4. Ai gặp sự cố ngay trước buổi phỏng vấn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I knocked the cup over and the coffee spilled all down my shirt\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B làm đổ cà phê lên áo ngay trước khi vào phỏng vấn.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">5. Ai có ấn tượng xấu về người phỏng vấn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I had never liked him much\" và \"did not change my opinion\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D không thích người phỏng vấn từ trước, và cách hỏi của anh ta không làm D thay đổi ý kiến.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">6. Ai phát hiện điều bất ngờ trong buổi phỏng vấn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"To my surprise, the interviewers wanted to hear about my interests\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A bất ngờ khi người phỏng vấn hỏi về sở thích chứ không phải việc học.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">7. Ai gặp sự cố kỹ thuật trong buổi phỏng vấn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"my screen froze and I lost the connection\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C bị đơ màn hình và mất kết nối giữa chừng phỏng vấn online.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "Who had prepared thoroughly for their interview?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "2cd9760b6b610c5935cba1c3"
+          },
+          {
+            "content": "Who turned down a job offer?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "429ec5adc3c1ba5d368d1d96"
+          },
+          {
+            "content": "Who learnt something new from their interview experience?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "b2c7fbc972c5ad01a532a8ba"
+          },
+          {
+            "content": "Who had an accident shortly before their interview?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "b3e1874a77b6fac21aab0ca4"
+          },
+          {
+            "content": "Who formed a bad impression of their interviewer?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "fd41c757305a4493b651e2eb"
+          },
+          {
+            "content": "Who discovered something surprising during the interview?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "b207febbf37a3bdfb4de31c1"
+          },
+          {
+            "content": "Who had a technical problem during their interview?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "07b0b850b2c82bc665aaa6aa"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "THREE",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "9db81899bc6600252e5a5611"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "60744cb4f7e2dc78b578f4d6"
+    },
+    "createdAt": "2026-12-15T08:22:29.169Z",
+    "updatedAt": "2026-12-15T08:22:29.169Z",
+    "__v": 0
   }
 ]

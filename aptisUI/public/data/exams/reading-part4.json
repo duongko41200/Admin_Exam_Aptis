@@ -2718,69 +2718,69 @@
   {
     "_id": "6b15b1a218fe92639b7b2a01",
     "data": {
-      "title": "How Honey Bees Dance",
+      "title": "The Honey Bee Dance",
       "timeToDo": 35,
       "questions": {
-        "questionTitle": "How Honey Bees Dance",
-        "content": "<p>1. Heinrich Brauer, a researcher from Germany, devoted most of his career to studying honeybee behaviour. Over many years, he conducted careful experiments by placing food at various locations and observing what the workers did upon returning to the hive. Understanding their movements was challenging, but he refused to give up and continued refining his methods. Through his patience and hard work, he eventually demonstrated that bees can pass on information about food located far from the hive. His long effort also paved the way for later scientists who studied insects living in groups.</p><p><br></p><p>2. When a worker bee discovers food, it passes on precise information to other bees through its movements. During one part of the dance, it moves forward in a straight line while shaking its body rapidly. The angle of this line, measured against the upright wax comb, indicates which way to fly from the sun to reach the food. The length of the shaking reveals how far the other bees need to travel. By interpreting these two signals, the bees in the hive learn both the direction to follow and the distance to the food.</p><p><br></p><p>3. Not every dance looks the same. When a worker finds flowers close to the hive, it typically dances in small circles, prompting other bees to search the area around the nest. When the flowers are much farther away, the bee performs a different, more complicated dance that includes a shaking part. The transition from one dance to the other is gradual and smooth, not sudden. These differences inform the other bees whether the food is near or far, helping them plan their search more effectively.</p><p><br></p><p>4. Movement is not the sole way bees influence one another. They also produce chemicals that serve several purposes. Certain smells call workers to one place, helping lost bees find their way back to the group. When the hive faces danger, the bees release other chemicals. These warn nearby bees, and they may attack an enemy that approaches. In this way, bees can bring members together when necessary, and also protect the home they all share.</p><p><br></p><p>5. The dance alone may not give a bee all the information it needs to find the right place. Bees that have visited flowers carry the smell of those flowers back to the hive. The other workers detect this scent while they gather around the dancing bee. Once they fly outside, the familiar smell helps them recognise the correct flowers, particularly if several types of plants grow nearby. Their sense of smell therefore adds extra clues to the dance and makes its message easier to follow.</p><p><br></p><p>6. Although this communication system is clever, the messages are not always easy to read. Multiple bees may dance at the same time, each one pointing to a different place to find food. Moreover, a location that had plenty of nectar earlier may have much less by the time the other workers arrive. What the bees learn in the hive may then differ from what is actually happening outside. Each bee must compare the signals with its own experience and what it observes around it. This illustrates why choosing where to look can be a difficult process.</p><p><br></p><p>7. Early studies of honeybees focused mainly on how the dance indicated where food could be found. Later research revealed this was only one part of a much bigger system of communication. Chemicals, the smells of flowers, each bee's own experience and the weather all influence how information is shared and understood. By combining what they learned across these different areas, scientists gradually developed a more complete understanding of how the workers cooperate to meet the needs of the colony. Some aspects of their behaviour remain a mystery, but together these discoveries provide us with a much more complete picture of how honeybees communicate.</p>",
+        "questionTitle": "The Honey Bee Dance",
+        "content": "<p>1. For almost a century, one question about honeybees has fascinated scientists: how does a bee tell her sisters where to find flowers? The first person to answer it was the Austrian scientist Karl von Frisch. He spent much of his working life watching bees, and he was not a man who gave up easily. He built glass-sided hives so that he could see everything that happened inside, and he followed individual bees for hour after hour, year after year. Many of his colleagues thought the idea of a bee \"language\" was silly, but his patience and hard work were rewarded in 1973, when he won a Nobel Prize.</p><p><br></p><p>2. Honey bees use a special movement called the waggle dance to communicate the location of pollen sources to other members of their colony. When a worker bee finds flowers rich in pollen, it returns to the hive and performs this dance to share information. The direction of its movements indicates where the flowers are located, while the duration of the waggle dance tells other bees how far away the food source is. By observing these movements, other bees can easily find the flowers and collect pollen.</p><p><br></p><p>3. Honey bees use different dancing patterns to distinguish between nearby and distant pollen sources. When flowers are located within 50 metres of the hive, worker bees usually perform a circular dance to inform others about the food. However, when the flowers are around 150 metres away, they perform a waggle dance to provide more information about the direction and distance. These different movements help other bees decide how far they need to travel to collect pollen.</p><p><br></p><p>4. Honey bees use special chemical substances called pheromones to communicate with each other and protect their colony. The queen bee releases specific pheromones to attract male bees (drones) during mating. Worker bees also produce and recognise chemical signals that help members of the same colony identify one another. These signals are important when a bee enters another hive, as unfamiliar bees may be recognised as intruders and attacked with their stings. Therefore, pheromones play an important role in both attracting mates and defending the hive against outsiders.</p><p><br></p><p>5. Honey bees do not rely only on dancing movements to communicate with each other. They also use other senses, especially smell and sound, to exchange information. For example, bees can recognise the scent of flowers through their sense of smell and use it to identify pollen sources. They can also detect vibrations and sounds produced by other bees inside the hive. By combining these signals with the waggle dance, honey bees can understand messages more effectively and find food more easily.</p><p><br></p><p>6. Scientists once conducted an interesting experiment by introducing a small robotic bee into a honey bee colony. The robot performed movements similar to the waggle dance to guide real bees towards a field where flowers were believed to contain nectar. Surprisingly, the worker bees followed the robot and successfully arrived at the field. However, they could not find the expected food source because they could not actually see the flowers. This experiment showed that following dance instructions alone was not always enough for bees to locate food successfully.</p><p><br></p><p>7. The honey bee dance is a remarkable communication system that involves several different activities within the colony. Through their movements, bees can share information about food availability, guide other workers and coordinate their daily tasks. However, the dance is only one part of their social behaviour. Bees also cooperate in building their hive, caring for young bees and maintaining the temperature inside their home. All these activities work together to ensure the survival and development of the colony. Understanding how these different behaviours are connected helps scientists see how honey bees organise their lives as a community.</p>",
         "correctAnswer": "",
         "file": null,
         "answerList": [
           {
             "numberOrder": null,
-            "content": "Commitment to research",
+            "content": "Dedication to research",
             "_id": "6b15b1a218fe92639b7b2a03",
             "id": "6b15b1a218fe92639b7b2a04"
           },
           {
             "numberOrder": null,
-            "content": "Showing distance and direction",
+            "content": "Indicating distance and location",
             "_id": "6b15b1a218fe92639b7b2a05",
             "id": "6b15b1a218fe92639b7b2a06"
           },
           {
             "numberOrder": null,
-            "content": "Telling near from far",
+            "content": "Distinguish between far and near",
             "_id": "6b15b1a218fe92639b7b2a07",
             "id": "6b15b1a218fe92639b7b2a08"
           },
           {
             "numberOrder": null,
-            "content": "Drawing in and defending",
+            "content": "Attracting and defending",
             "_id": "6b15b1a218fe92639b7b2a09",
             "id": "6b15b1a218fe92639b7b2a0a"
           },
           {
             "numberOrder": null,
-            "content": "Supporting the dance with another sense",
+            "content": "Supplement the dance with other senses",
             "_id": "6b15b1a218fe92639b7b2a0b",
             "id": "6b15b1a218fe92639b7b2a0c"
           },
           {
             "numberOrder": null,
-            "content": "Unclear information",
+            "content": "The confusing information",
             "_id": "6b15b1a218fe92639b7b2a0d",
             "id": "6b15b1a218fe92639b7b2a0e"
           },
           {
             "numberOrder": null,
-            "content": "A fuller picture",
+            "content": "A complete picture",
             "_id": "6b15b1a218fe92639b7b2a0f",
             "id": "6b15b1a218fe92639b7b2a10"
           },
           {
             "numberOrder": null,
-            "content": "đáp án nhiễu",
+            "content": "Learning the dance moves from videos",
             "_id": "6b15b1a218fe92639b7b2a11",
             "id": "6b15b1a218fe92639b7b2a12"
           }
         ],
         "subQuestionAnswerList": [],
-        "suggestion": "<p><strong style=\"color: rgb(33, 37, 41);\">Nhớ theo đoạn văn:</strong><span style=\"color: rgb(33, 37, 41);\">&nbsp;</span>Nhà nghiên cứu tận tâm (<strong>Commitment</strong>) phát hiện ong dùng điệu múa chỉ khoảng cách và hướng (<strong>distance and direction</strong>), phân biệt gần và xa (<strong>near from far</strong>). Ong còn dùng hóa chất để thu hút và phòng thủ (<strong>Drawing in and defending</strong>), khứu giác bổ sung cho điệu múa (<strong>another sense</strong>). Thông tin đôi khi không rõ ràng (<strong>Unclear</strong>), nhưng tổng hợp lại cho bức tranh đầy đủ hơn (<strong>fuller picture</strong>).</p><p><strong>Mẹo nhớ Keyword:</strong>&nbsp;Commitment → distance/direction → near/far → Drawing in/defending → another sense → Unclear → fuller picture.</p><div style=\"font-family:inherit;line-height:1.65;margin-top:18px;border-top:2px dashed #d4d4d4;padding-top:16px;\"><p style=\"margin:0 0 10px;font-size:12px;color:#757F95;font-style:italic;\">Ghi chú: đây là dạng bài nối tiêu đề cho từng đoạn văn (matching headings). Tiêu đề đôi khi được diễn đạt khái quát/trừu tượng chứ không phải lúc nào cũng trùng nguyên văn từ khóa trong đoạn — cần đọc hiểu ý chính từng đoạn rồi loại trừ dần.</p><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — How Honey Bees Dance</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 1:</strong> Heinrich Brauer, nhà nghiên cứu người Đức, dành phần lớn sự nghiệp để nghiên cứu hành vi ong mật. Trong nhiều năm, ông tiến hành thí nghiệm cẩn thận bằng cách đặt thức ăn ở nhiều vị trí khác nhau và quan sát ong thợ làm gì khi quay về tổ. Hiểu chuyển động của chúng rất khó, nhưng ông không bỏ cuộc và tiếp tục cải thiện phương pháp. Nhờ sự kiên nhẫn và nỗ lực, ông chứng minh ong có thể truyền thông tin về thức ăn ở xa tổ. Nỗ lực lâu dài của ông cũng mở đường cho các nhà khoa học sau này nghiên cứu côn trùng sống theo nhóm.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 2:</strong> Khi ong thợ phát hiện thức ăn, nó truyền thông tin chính xác cho ong khác qua chuyển động. Trong một phần điệu múa, nó tiến thẳng về phía trước trong khi rung cơ thể rất nhanh. Góc của đường thẳng này, so với tấm sáp dựng đứng, cho biết hướng bay từ mặt trời đến thức ăn. Độ dài lần rung cho biết khoảng cách phải bay. Qua hai tín hiệu này, ong trong tổ biết cả hướng đi lẫn khoảng cách đến thức ăn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 3:</strong> Các điệu múa không giống nhau. Khi ong thợ tìm thấy hoa gần tổ, nó thường múa theo vòng tròn nhỏ, khiến ong khác tìm kiếm quanh tổ. Khi hoa ở xa hơn nhiều, ong thực hiện điệu múa khác, phức tạp hơn có phần rung. Sự chuyển đổi giữa hai điệu múa diễn ra từ từ và mượt mà, không đột ngột. Những khác biệt này cho ong khác biết thức ăn ở gần hay xa, giúp lên kế hoạch tìm kiếm hiệu quả hơn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 4:</strong> Chuyển động không phải cách duy nhất ong tác động lẫn nhau. Chúng còn tạo ra hóa chất phục vụ nhiều mục đích. Một số mùi gọi ong thợ đến một nơi, giúp ong lạc tìm đường về nhóm. Khi tổ gặp nguy hiểm, ong tiết ra hóa chất khác cảnh báo ong gần đó, và chúng có thể tấn công kẻ thù đến gần. Nhờ vậy, ong có thể tập hợp thành viên khi cần và bảo vệ ngôi nhà chung.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 5:</strong> Bản thân điệu múa có thể không cung cấp đủ thông tin để tìm đúng nơi. Ong đã ghé thăm hoa mang mùi hoa về tổ. Ong thợ khác ngửi thấy mùi khi tụ quanh ong đang múa. Khi bay ra ngoài, mùi quen thuộc giúp chúng nhận ra đúng loại hoa, đặc biệt khi nhiều loại cây mọc gần nhau. Khứu giác bổ sung thêm manh mối cho điệu múa, khiến thông điệp dễ sử dụng hơn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 6:</strong> Dù hệ thống giao tiếp này thông minh, thông tin không phải lúc nào cũng rõ ràng. Nhiều ong có thể múa cùng lúc, mỗi con chỉ một nơi khác nhau. Hơn nữa, nơi trước đó nhiều mật có thể đã cạn khi ong khác đến. Thông tin ong học trong tổ có thể khác với thực tế bên ngoài. Mỗi con ong phải so sánh tín hiệu với kinh nghiệm bản thân và quan sát xung quanh — cho thấy vì sao chọn nơi tìm kiếm là quá trình khó khăn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 7:</strong> Các nghiên cứu ban đầu về ong mật chủ yếu xem xét cách điệu múa chỉ ra vị trí thức ăn. Nghiên cứu sau cho thấy đây chỉ là một phần của hệ thống giao tiếp lớn hơn nhiều. Hóa chất, mùi hoa, kinh nghiệm riêng của mỗi con ong và thời tiết đều ảnh hưởng đến cách thông tin được chia sẻ và hiểu. Bằng cách kết hợp kiến thức từ nhiều lĩnh vực, các nhà khoa học dần xây dựng hiểu biết đầy đủ hơn về cách ong thợ hợp tác để đáp ứng nhu cầu đàn. Một số khía cạnh hành vi vẫn còn là bí ẩn, nhưng tổng hợp lại cho bức tranh toàn diện hơn nhiều về cách ong mật giao tiếp.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích ghép tiêu đề từng đoạn</p><ol style=\"margin:0;padding-left:20px;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 1 → <span style=\"color:#116e63;\">\"Commitment to research\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"he refused to give up and continued refining his methods\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn kể về sự bền bỉ, kiên nhẫn của nhà nghiên cứu trong nhiều năm thí nghiệm → khớp \"sự tận tâm với nghiên cứu\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 2 → <span style=\"color:#116e63;\">\"Showing distance and direction\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"both the direction to follow and the distance to the food\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn giải thích hai tín hiệu trong điệu múa: góc chỉ hướng, độ dài rung chỉ khoảng cách → khớp trực tiếp.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 3 → <span style=\"color:#116e63;\">\"Telling near from far\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"whether the food is near or far\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn so sánh hai kiểu múa: vòng tròn nhỏ (gần) vs điệu múa phức tạp (xa) → khớp \"phân biệt gần và xa\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 4 → <span style=\"color:#116e63;\">\"Drawing in and defending\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"call workers to one place... may attack an enemy that approaches\"</div><div style=\"font-size:13px;color:#4a5568;\">Hóa chất có hai chức năng: gọi ong lại (thu hút) và cảnh báo tấn công kẻ thù (phòng thủ) → khớp trực tiếp.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 5 → <span style=\"color:#116e63;\">\"Supporting the dance with another sense\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Their sense of smell therefore adds extra clues to the dance\"</div><div style=\"font-size:13px;color:#4a5568;\">Khứu giác (giác quan khác) bổ sung thêm manh mối cho điệu múa → khớp trực tiếp.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 6 → <span style=\"color:#116e63;\">\"Unclear information\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Multiple bees may dance at the same time, each one pointing to a different place\"</div><div style=\"font-size:13px;color:#4a5568;\">Nhiều ong múa cùng lúc + thông tin có thể lỗi thời → thông tin gây nhầm lẫn → khớp trực tiếp.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 7 → <span style=\"color:#116e63;\">\"A fuller picture\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"a much more complete picture of how honeybees communicate\"</div><div style=\"font-size:13px;color:#4a5568;\">Tổng hợp nhiều yếu tố (hóa chất, mùi, kinh nghiệm, thời tiết) → bức tranh toàn diện → khớp trực tiếp.</div></li></ol></div></div>",
+        "suggestion": "<p><strong style=\"color: rgb(33, 37, 41);\">Nhớ theo đoạn văn:</strong><span style=\"color: rgb(33, 37, 41);\">&nbsp;</span>Nhà khoa học tận tâm (<strong>Dedication</strong>) phát hiện ong dùng điệu múa chỉ khoảng cách và vị trí (<strong>distance and location</strong>), phân biệt gần và xa (<strong>far and near</strong>). Ong còn dùng pheromone để thu hút và phòng thủ (<strong>Attracting and defending</strong>), các giác quan khác bổ sung cho điệu múa (<strong>other senses</strong>). Thông tin đôi khi gây nhầm lẫn (<strong>confusing</strong>), nhưng tổng hợp lại cho bức tranh hoàn chỉnh (<strong>complete picture</strong>).</p><p><strong>Mẹo nhớ Keyword:</strong>&nbsp;Dedication → distance/location → far/near → Attracting/defending → other senses → confusing → complete picture.</p><div style=\"font-family:inherit;line-height:1.65;margin-top:18px;border-top:2px dashed #d4d4d4;padding-top:16px;\"><p style=\"margin:0 0 10px;font-size:12px;color:#757F95;font-style:italic;\">Ghi chú: đây là dạng bài nối tiêu đề cho từng đoạn văn (matching headings). Tiêu đề đôi khi được diễn đạt khái quát/trừu tượng chứ không phải lúc nào cũng trùng nguyên văn từ khóa trong đoạn — cần đọc hiểu ý chính từng đoạn rồi loại trừ dần.</p><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — The Honey Bee Dance</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 1:</strong> Gần một thế kỷ, câu hỏi về cách ong mật chỉ cho nhau nơi tìm hoa đã cuốn hút các nhà khoa học. Người đầu tiên trả lời là nhà khoa học Áo Karl von Frisch. Ông dành phần lớn sự nghiệp quan sát ong, xây tổ ong kính để theo dõi từng cá thể hàng giờ, hàng năm. Nhiều đồng nghiệp cho rằng ý tưởng về \"ngôn ngữ\" ong là ngớ ngẩn, nhưng sự kiên nhẫn của ông được đền đáp năm 1973 khi ông nhận giải Nobel.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 2:</strong> Ong mật dùng điệu múa waggle để truyền đạt vị trí nguồn phấn hoa cho các thành viên trong đàn. Khi ong thợ tìm được hoa giàu phấn, nó trở về tổ và thực hiện điệu múa này. Hướng chuyển động cho biết vị trí hoa, còn thời lượng múa waggle cho biết khoảng cách. Nhờ quan sát các chuyển động này, ong khác dễ dàng tìm hoa và thu phấn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 3:</strong> Ong mật dùng các kiểu múa khác nhau để phân biệt nguồn phấn gần và xa. Khi hoa ở trong vòng 50 mét, ong thợ thường múa tròn. Khi hoa cách khoảng 150 mét, ong thực hiện múa waggle để cung cấp thêm thông tin về hướng và khoảng cách. Các chuyển động khác nhau giúp ong khác quyết định cần bay bao xa.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 4:</strong> Ong mật dùng các chất hóa học đặc biệt gọi là pheromone để giao tiếp và bảo vệ đàn. Ong chúa tiết pheromone để thu hút ong đực (drone) trong mùa giao phối. Ong thợ cũng tạo ra tín hiệu hóa học giúp nhận diện thành viên cùng đàn. Khi một con ong lạ vào tổ khác, nó có thể bị nhận diện là kẻ xâm nhập và bị tấn công bằng nọc. Pheromone đóng vai trò quan trọng trong cả việc thu hút bạn tình và bảo vệ tổ.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 5:</strong> Ong mật không chỉ dựa vào điệu múa để giao tiếp. Chúng còn dùng các giác quan khác, đặc biệt là khứu giác và thính giác. Ong có thể nhận ra mùi hoa qua khứu giác để xác định nguồn phấn. Chúng cũng phát hiện được rung động và âm thanh do ong khác tạo ra trong tổ. Kết hợp các tín hiệu này với điệu múa waggle, ong hiểu thông điệp hiệu quả hơn và tìm thức ăn dễ dàng hơn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 6:</strong> Các nhà khoa học từng thực hiện thí nghiệm thú vị bằng cách đưa một con ong robot nhỏ vào đàn ong mật. Robot thực hiện chuyển động giống múa waggle để dẫn ong thật đến cánh đồng được cho là có hoa chứa mật. Đáng ngạc nhiên, ong thợ đi theo robot và đến được cánh đồng. Tuy nhiên, chúng không tìm thấy thức ăn vì không thực sự nhìn thấy hoa. Thí nghiệm cho thấy chỉ làm theo hướng dẫn múa không phải lúc nào cũng đủ để ong tìm được thức ăn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 7:</strong> Điệu múa của ong mật là hệ thống giao tiếp đáng chú ý bao gồm nhiều hoạt động khác nhau trong đàn. Qua chuyển động, ong chia sẻ thông tin về thức ăn, hướng dẫn ong thợ khác và phối hợp công việc hàng ngày. Tuy nhiên, điệu múa chỉ là một phần trong hành vi xã hội. Ong còn hợp tác xây tổ, chăm sóc ong non và duy trì nhiệt độ trong tổ. Tất cả hoạt động này cùng nhau đảm bảo sự sống còn và phát triển của đàn. Hiểu cách các hành vi liên kết giúp nhà khoa học thấy ong tổ chức cuộc sống cộng đồng như thế nào.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích ghép tiêu đề từng đoạn</p><ol style=\"margin:0;padding-left:20px;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 1 → <span style=\"color:#116e63;\">\"Dedication to research\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"he was not a man who gave up easily... his patience and hard work were rewarded\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn kể về sự tận tụy, kiên nhẫn của Karl von Frisch suốt sự nghiệp nghiên cứu ong → khớp \"sự cống hiến cho nghiên cứu\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 2 → <span style=\"color:#116e63;\">\"Indicating distance and location\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"The direction of its movements indicates where the flowers are located, while the duration... tells other bees how far away\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn giải thích điệu múa waggle chỉ cả hướng (location) và khoảng cách (distance) → khớp trực tiếp.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 3 → <span style=\"color:#116e63;\">\"Distinguish between far and near\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"distinguish between nearby and distant pollen sources\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn so sánh hai kiểu múa: vòng tròn (trong 50m) vs waggle (150m) → khớp \"phân biệt gần và xa\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 4 → <span style=\"color:#116e63;\">\"Attracting and defending\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"attract male bees (drones) during mating... attacked with their stings\"</div><div style=\"font-size:13px;color:#4a5568;\">Pheromone có hai chức năng: thu hút bạn tình (attracting) và phòng thủ chống kẻ xâm nhập (defending) → khớp trực tiếp.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 5 → <span style=\"color:#116e63;\">\"Supplement the dance with other senses\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"They also use other senses, especially smell and sound\"</div><div style=\"font-size:13px;color:#4a5568;\">Ong dùng khứu giác và thính giác kết hợp với điệu múa → khớp \"bổ sung điệu múa bằng các giác quan khác\".</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 6 → <span style=\"color:#116e63;\">\"The confusing information\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"they could not find the expected food source... following dance instructions alone was not always enough\"</div><div style=\"font-size:13px;color:#4a5568;\">Thí nghiệm robot bee cho thấy thông tin từ điệu múa đôi khi gây nhầm lẫn, không đủ để tìm thức ăn → khớp trực tiếp.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 7 → <span style=\"color:#116e63;\">\"A complete picture\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Understanding how these different behaviours are connected helps scientists see how honey bees organise their lives\"</div><div style=\"font-size:13px;color:#4a5568;\">Tổng hợp tất cả hoạt động (múa, xây tổ, chăm ong non, duy trì nhiệt độ) → bức tranh hoàn chỉnh về đời sống cộng đồng ong → khớp trực tiếp.</div></li></ol></div></div>",
         "subQuestion": [
           {
             "content": "aptis tien phong",
-            "correctAnswer": "Commitment to research",
+            "correctAnswer": "Dedication to research",
             "file": null,
             "answerList": null,
             "image": null,
@@ -2789,7 +2789,7 @@
           },
           {
             "content": "aptis tien phong",
-            "correctAnswer": "Showing distance and direction",
+            "correctAnswer": "Indicating distance and location",
             "file": null,
             "answerList": null,
             "image": null,
@@ -2798,7 +2798,7 @@
           },
           {
             "content": "aptis tien phong",
-            "correctAnswer": "Telling near from far",
+            "correctAnswer": "Distinguish between far and near",
             "file": null,
             "answerList": null,
             "image": null,
@@ -2807,7 +2807,7 @@
           },
           {
             "content": "aptis tien phong",
-            "correctAnswer": "Drawing in and defending",
+            "correctAnswer": "Attracting and defending",
             "file": null,
             "answerList": null,
             "image": null,
@@ -2816,7 +2816,7 @@
           },
           {
             "content": "aptis tien phong",
-            "correctAnswer": "Supporting the dance with another sense",
+            "correctAnswer": "Supplement the dance with other senses",
             "file": null,
             "answerList": null,
             "image": null,
@@ -2825,7 +2825,7 @@
           },
           {
             "content": "aptis tien phong",
-            "correctAnswer": "Unclear information",
+            "correctAnswer": "The confusing information",
             "file": null,
             "answerList": null,
             "image": null,
@@ -2834,7 +2834,7 @@
           },
           {
             "content": "aptis tien phong",
-            "correctAnswer": "A fuller picture",
+            "correctAnswer": "A complete picture",
             "file": null,
             "answerList": null,
             "image": null,
@@ -3284,6 +3284,292 @@
     },
     "createdAt": "2026-12-08T11:30:00.000Z",
     "updatedAt": "2026-12-08T11:30:00.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "1d4c631f2920345a483dc86b",
+    "data": {
+      "title": "Film Critics",
+      "timeToDo": 35,
+      "questions": {
+        "id": "2c96ec5c21aa239ec7a08ffa",
+        "questionTitle": "What Film Critics Do",
+        "content": "<p>1. Professional film critics do far more than simply state whether they enjoyed a film. Their writing draws on a deep knowledge of how films are produced, how narratives are constructed and how cinema has evolved. A critic familiar with a director's previous work, for instance, may spot recurring themes that most viewers overlook. Critics back up their views with clear examples, so their opinions are well founded. This is what sets professional criticism apart from a personal reaction based purely on taste.</p><p><br></p><p>2. A film that critics rate highly does not always perform well at the box office. Similarly, some films that critics dislike attract enormous audiences and generate large profits. One reason may be that experts focus mainly on originality, artistic quality and technical skill, whereas ordinary viewers often simply want to be entertained and enjoy the storyline. These contrasting responses demonstrate that the judgement of professionals does not always match what most people prefer.</p><p><br></p><p>3. After watching a film, many people leave the cinema with strong feelings about it, yet they struggle to explain what created those feelings. A well-written review can show them how to talk about it. The reviewer examines the characters, the visuals, the dialogue and the soundtrack one by one, and supports each point with a particular scene. Readers who observe how this is done can adopt the same approach for their own opinions. In this way a review serves as a model to follow, making it much easier to talk about films.</p><p><br></p><p>4. Hundreds of new films are released every year, so many people consult reviews before deciding how to spend their time and money. A favourable review from a well-known critic can persuade someone to watch a film they would otherwise have overlooked. A negative review, on the other hand, can discourage people from purchasing tickets. Small independent films with limited advertising budgets can benefit greatly from positive reviews. In this way, critics hold real power to affect what people choose to watch and which films receive attention.</p><p><br></p><p>5. Critics frequently connect today's films with those produced many decades ago. They may point out that contemporary directors have borrowed ideas from early filmmakers or adopted styles from older artistic movements. Observations like these can make readers curious about old classics they might never have considered watching. By demonstrating where a new release sits in the long story of cinema, critics help people understand how films have changed over the years and appreciate the contributions of earlier generations of filmmakers.</p><p><br></p><p>6. In earlier times, a film review meant an article in a newspaper, a magazine or a television programme. Then the internet changed everything. Nowadays anyone can launch a blog, record a podcast or upload a review on a video platform, and many of them attract large audiences without any formal training as critics. Readers and viewers can also respond to a review immediately and engage with the writer. As a result, people no longer rely solely on professional critics, and there is far more room for everyone to participate.</p><p><br></p><p>7. In spite of all the reviews and online ratings readily available today, many cinema-goers still trust people they know more than any professional. Friends, family members and colleagues often understand what you enjoy and can recommend films that suit your tastes. A casual conversation with someone who shares the same interests may therefore be more persuasive than an article by a well-known journalist. Ultimately, a personal recommendation remains one of the best ways to help people discover and enjoy films.</p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "id": "78d27fc76062531a33141034",
+            "numberOrder": null,
+            "content": "A trustworthy analysis grounded in knowledge",
+            "_id": "a38454a493853656e5181dce"
+          },
+          {
+            "id": "e4b62b011aa75e9d61530e92",
+            "numberOrder": null,
+            "content": "Not always in agreement with popular opinion",
+            "_id": "a3bc8fc11342c860de7e2bd5"
+          },
+          {
+            "id": "1bfd5a6cf2703a18b1ce788d",
+            "numberOrder": null,
+            "content": "Offering a model for discussing films",
+            "_id": "5e06091aade56e829adadcbf"
+          },
+          {
+            "id": "5669ea470aff68470ea10564",
+            "numberOrder": null,
+            "content": "The power to influence what people watch",
+            "_id": "554c5bd816b43d8385007139"
+          },
+          {
+            "id": "99551fc8a83bbb3d0cebab3d",
+            "numberOrder": null,
+            "content": "Encouraging an appreciation of film history",
+            "_id": "21526de9ed619236c542c5f9"
+          },
+          {
+            "id": "051e7690acc1f822545d6a74",
+            "numberOrder": null,
+            "content": "The effect of technology on film criticism",
+            "_id": "c2dc1b8281717b08f3a88f5c"
+          },
+          {
+            "id": "e7518e0bd87c80252847ade2",
+            "numberOrder": null,
+            "content": "Word of mouth as the best recommendation",
+            "_id": "51302c8aa0ddaf05da28de54"
+          },
+          {
+            "id": "73e292dc094069db2eabf3b4",
+            "numberOrder": null,
+            "content": "đáp án nhiễu",
+            "_id": "2aab864b6110a7b68ed1cebe"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<p><strong style=\"color: rgb(33, 37, 41);\">Nhớ theo đoạn văn:</strong><span style=\"color: rgb(33, 37, 41);\">&nbsp;</span>Phê bình phim chuyên nghiệp dựa trên <strong>kiến thức sâu rộng</strong> (knowledge), tạo ra phân tích <strong>đáng tin cậy</strong> (trustworthy analysis). Đánh giá của chuyên gia không phải lúc nào cũng <strong>đồng ý với công chúng</strong> (agreement with popular opinion). Bài phê bình là <strong>mô hình</strong> (model) giúp mọi người thảo luận phim. Nhà phê bình có <strong>sức ảnh hưởng</strong> (power to influence) đến việc người ta xem gì. Họ khuyến khích <strong>trân trọng lịch sử điện ảnh</strong> (appreciation of film history). <strong>Công nghệ</strong> (technology) đã thay đổi ngành phê bình phim. Nhưng cuối cùng, <strong>truyền miệng</strong> (word of mouth) vẫn là lời giới thiệu tốt nhất.</p><p><strong>Mẹo nhớ Keyword:</strong>&nbsp;Knowledge → Popular opinion → Model → Power to influence → Film history → Technology → Word of mouth.</p><div style=\"font-family:inherit;line-height:1.65;margin-top:18px;border-top:2px dashed #d4d4d4;padding-top:16px;\"><p style=\"margin:0 0 10px;font-size:12px;color:#757F95;font-style:italic;\">Ghi chú: đây là dạng bài nối tiêu đề cho từng đoạn văn (matching headings). Tiêu đề đôi khi được diễn đạt khái quát/trừu tượng chứ không phải lúc nào cũng trùng nguyên văn từ khóa trong đoạn — cần đọc hiểu ý chính từng đoạn rồi loại trừ dần.</p><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — What Film Critics Do</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 1:</strong> Nhà phê bình phim chuyên nghiệp không chỉ nói họ có thích phim hay không. Họ viết dựa trên kiến thức sâu về cách làm phim, kể chuyện và lịch sử điện ảnh. Một nhà phê bình quen thuộc với các tác phẩm trước của đạo diễn có thể phát hiện chủ đề lặp lại mà hầu hết khán giả bỏ qua. Họ minh chứng ý kiến bằng ví dụ rõ ràng, nên quan điểm của họ có cơ sở vững chắc. Đây là điều phân biệt phê bình chuyên nghiệp với phản ứng cá nhân chỉ dựa trên sở thích.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 2:</strong> Phim được chuyên gia đánh giá cao không phải lúc nào cũng thành công tại phòng vé. Tương tự, một số phim bị chê lại thu hút lượng khán giả khổng lồ. Lý do có thể là chuyên gia chú trọng sự sáng tạo, chất lượng nghệ thuật và kỹ thuật, trong khi khán giả thường chỉ muốn được giải trí. Những phản ứng trái ngược cho thấy đánh giá của chuyên gia không phải lúc nào cũng khớp với sở thích của đa số.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 3:</strong> Sau khi xem phim, nhiều người rời rạp với cảm xúc mạnh nhưng không giải thích được lý do. Một bài phê bình hay có thể chỉ cho họ cách nói về phim. Người viết phân tích nhân vật, hình ảnh, lời thoại và nhạc phim từng phần, minh chứng bằng cảnh cụ thể. Người đọc có thể áp dụng cách tiếp cận tương tự cho ý kiến của mình. Bài phê bình như một mô hình để noi theo, giúp việc thảo luận về phim dễ dàng hơn nhiều.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 4:</strong> Hàng trăm phim mới ra mỗi năm, nên nhiều người đọc bài phê bình trước khi quyết định xem gì. Bài đánh giá tích cực từ nhà phê bình nổi tiếng có thể thuyết phục ai đó xem phim mà họ đã bỏ qua. Đánh giá tiêu cực có thể khiến người ta không mua vé. Phim độc lập nhỏ với ngân sách quảng cáo hạn chế được hưởng lợi lớn từ đánh giá tích cực. Nhà phê bình có sức mạnh thực sự ảnh hưởng đến việc mọi người chọn xem gì.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 5:</strong> Nhà phê bình thường kết nối phim hôm nay với phim làm cách đây nhiều thập kỷ. Họ có thể chỉ ra rằng đạo diễn đương đại đã vay mượn ý tưởng từ những nhà làm phim tiên phong hoặc phong cách nghệ thuật trước đó. Những nhận xét này có thể khiến người đọc tò mò về những bộ phim kinh điển cũ. Bằng cách cho thấy phim mới nằm ở đâu trong lịch sử điện ảnh, nhà phê bình giúp mọi người hiểu phim đã thay đổi như thế nào và trân trọng đóng góp của các thế hệ trước.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 6:</strong> Trước đây, bài phê bình phim là bài báo trên báo giấy, tạp chí hoặc chương trình truyền hình. Rồi internet thay đổi mọi thứ. Ngày nay ai cũng có thể lập blog, thu podcast hoặc đăng bài phê bình trên nền tảng video, nhiều người thu hút lượng lớn khán giả mà không cần đào tạo chuyên nghiệp. Người đọc và xem cũng có thể phản hồi ngay lập tức. Kết quả là mọi người không còn chỉ nghe theo nhà phê bình chuyên nghiệp, và có nhiều không gian hơn cho tất cả mọi người tham gia.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 7:</strong> Dù có nhiều bài phê bình và đánh giá trực tuyến dễ tìm, nhiều khán giả vẫn tin tưởng người quen hơn bất kỳ chuyên gia nào. Bạn bè, gia đình và đồng nghiệp thường hiểu bạn thích gì và có thể gợi ý phim phù hợp. Cuộc trò chuyện thoải mái với người cùng sở thích có thể thuyết phục hơn bài viết của nhà báo nổi tiếng. Cuối cùng, lời giới thiệu cá nhân vẫn là một trong những cách tốt nhất để giúp mọi người tìm và thưởng thức phim.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích ghép tiêu đề từng đoạn</p><ol style=\"margin:0;padding-left:20px;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 1 → <span style=\"color:#116e63;\">\"A trustworthy analysis grounded in knowledge\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Their writing draws on a deep knowledge... their opinions are well founded. This is what sets professional criticism apart from a personal reaction\"</div><div style=\"font-size:13px;color:#4a5568;\">Phê bình dựa trên kiến thức sâu rộng, có ví dụ minh chứng → phân tích đáng tin cậy dựa trên kiến thức.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 2 → <span style=\"color:#116e63;\">\"Not always in agreement with popular opinion\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"the judgement of professionals does not always match what most people prefer\"</div><div style=\"font-size:13px;color:#4a5568;\">Phim chuyên gia khen có thể không ăn khách, phim bị chê lại đông khán giả → không phải lúc nào cũng đồng ý với công chúng.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 3 → <span style=\"color:#116e63;\">\"Offering a model for discussing films\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"a review serves as a model to follow, making it much easier to talk about films\"</div><div style=\"font-size:13px;color:#4a5568;\">Bài phê bình phân tích từng yếu tố, giúp người đọc có mẫu để thảo luận về phim → cung cấp mô hình thảo luận.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 4 → <span style=\"color:#116e63;\">\"The power to influence what people watch\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"critics hold real power to affect what people choose to watch and which films receive attention\"</div><div style=\"font-size:13px;color:#4a5568;\">Đánh giá tốt/xấu ảnh hưởng quyết định mua vé, đặc biệt với phim độc lập → sức mạnh ảnh hưởng đến việc mọi người xem gì.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 5 → <span style=\"color:#116e63;\">\"Encouraging an appreciation of film history\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"critics help people understand how films have changed over the years and appreciate the contributions of earlier generations\"</div><div style=\"font-size:13px;color:#4a5568;\">Nhà phê bình kết nối phim mới với phim cũ, khiến người đọc tò mò về phim kinh điển → khuyến khích trân trọng lịch sử điện ảnh.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 6 → <span style=\"color:#116e63;\">\"The effect of technology on film criticism\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"the internet changed everything... people no longer rely solely on professional critics\"</div><div style=\"font-size:13px;color:#4a5568;\">Internet cho phép mọi người viết blog, podcast, review video → công nghệ thay đổi ngành phê bình phim.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 7 → <span style=\"color:#116e63;\">\"Word of mouth as the best recommendation\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"a personal recommendation remains one of the best ways to help people discover and enjoy films\"</div><div style=\"font-size:13px;color:#4a5568;\">Nhiều người tin tưởng lời giới thiệu từ người quen hơn chuyên gia → truyền miệng là lời giới thiệu tốt nhất.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "A trustworthy analysis grounded in knowledge",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "039063a46673c20ad3b48a83"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Not always in agreement with popular opinion",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "4687756d3e6b77c9b57dd714"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Offering a model for discussing films",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "48035f24b73626cc52d3165a"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "The power to influence what people watch",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "e70c71816b212b1543f44ea1"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Encouraging an appreciation of film history",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "d91c95cd61575d8b2f07cb97"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "The effect of technology on film criticism",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "ccc289478c1e9463a4b88cb1"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Word of mouth as the best recommendation",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "7c315a24defa15db2ef60d73"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "FOUR",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "5669ea470aff68470ea10565"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "554c5bd816b43d8385007140"
+    },
+    "createdAt": "2026-12-14T10:00:00.000Z",
+    "updatedAt": "2026-12-14T10:00:00.000Z",
+    "__v": 0
+  },
+  {
+    "_id": "c79b6c6c89181567ee954c5e",
+    "data": {
+      "title": "Frozen Antarctica",
+      "timeToDo": 35,
+      "questions": {
+        "id": "2e7979b99f7e5a7408ec88c7",
+        "questionTitle": "Frozen Antarctica",
+        "content": "<p>1. This continent is governed by an international agreement called the Antarctic Treaty System, which came into effect in 1961. This treaty ensures that the region is used for peaceful purposes and promotes worldwide scientific cooperation. Although no nation officially owns this territory, several countries—Brazil, Australia, Chile, France, New Zealand, Norway, and the United Kingdom—maintain territorial claims. The treaty prohibits military activity, resource extraction, and nuclear testing, reserving the area for research and conservation. Consequently, scientists from many nations come together to investigate this remarkable environment, sharing their findings for the benefit of all.</p><p><br></p><p>2. Setting foot on Antarctica is a remarkable event for any explorer or researcher. The journey usually starts in South America, where travellers board a vessel or aircraft to cross the Drake Passage. Upon arrival, the first step on the ice is both exhilarating and intimidating. Visitors are immediately struck by the endless stretch of white, the sharp cold air, and the stunning scenery. The sound of ice crunching beneath their feet serves as a reminder of the isolated and pristine nature of this continent, a place where human footprints remain rare.</p><p><br></p><p>3. Situated around the South Pole, Antarctica marks the southernmost point on the planet. The continent's remoteness adds to its mystery, attracting both adventurers and researchers. The severe conditions, including intense cold and unrelenting winds, produce a sense of otherworldliness. In many respects, it feels like the last frontier on Earth, where the terrain remains largely untouched and the natural world flourishes in its purest form.</p><p><br></p><p>4. Beneath the enormous ice sheets lies a concealed landscape that reveals a great deal about the planet's geological history. This region contains the largest ice mass on Earth, covering roughly 98 percent of its surface. The ice hides a range of geological formations, including mountains and valleys. Scientists study ice cores drawn from deep within the layers to discover information about past climates and atmospheric conditions. These studies yield essential data for understanding global climate change and its possible consequences for our world.</p><p><br></p><p>5. The pursuit of the southernmost point in the early 20th century fascinated many people. Explorers such as Ernest Shackleton and Roald Amundsen embarked on perilous journeys to reach this milestone. Amundsen's triumphant expedition in 1911 represented a landmark achievement in exploration, while Shackleton's dramatic story highlighted the dangers of such undertakings. These accounts of bravery and determination continue to motivate modern explorers, underscoring the allure that this harsh terrain holds.</p><p><br></p><p>6. Recent advances in technology have made reaching this icy expanse easier than it once was. Modern icebreakers and sophisticated aircraft allow safer and more efficient travel. This improved accessibility has sparked a rise in tourism, enabling more people to witness the stunning beauty of the landscape. Nevertheless, the growing number of visitors raises concerns about potential environmental impact, highlighting the need for sustainable practices to protect this fragile ecosystem.</p><p><br></p><p>7. The extreme low temperatures in this region are caused primarily by its high elevation and geographic location. Being positioned over the South Pole means it receives very little direct sunlight, particularly during the extended winter months of darkness. Average temperatures can drop below -60°C (-76°F), with summer still remaining quite cold. The reflective quality of ice further adds to the freezing climate. Grasping these climatic factors is essential for scientists investigating global weather patterns and shifts in climate.</p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "id": "452fb5deeab89d11fcb3d821",
+            "numberOrder": null,
+            "content": "Who is in charge",
+            "_id": "9269fc071fc83235cf1b7eae"
+          },
+          {
+            "id": "05a6e73779c6615ada9d1bd6",
+            "numberOrder": null,
+            "content": "The first step on the ice",
+            "_id": "6f48d378df49c8ee80a529e9"
+          },
+          {
+            "id": "b8c7aeff6d69b8e045a3231b",
+            "numberOrder": null,
+            "content": "Where the end of the earth lies",
+            "_id": "5c49e163903b35bfe489a666"
+          },
+          {
+            "id": "df459c8c08b2e4106d666b5e",
+            "numberOrder": null,
+            "content": "Hidden landscape beneath",
+            "_id": "b8dadd1af53388a1da7652b2"
+          },
+          {
+            "id": "e5515b049d2f3487fe89d1ae",
+            "numberOrder": null,
+            "content": "The race to the pole",
+            "_id": "cc3728aae9a1464ccc422c34"
+          },
+          {
+            "id": "046c83784394970c0664d88a",
+            "numberOrder": null,
+            "content": "Less effort required",
+            "_id": "da058849f5a8f88e1d04099f"
+          },
+          {
+            "id": "500e72ae7a3db2d507e3a33b",
+            "numberOrder": null,
+            "content": "Why it is so cold",
+            "_id": "9f83d7e4814ced63f902c636"
+          },
+          {
+            "id": "caf10c7a1ceb78efa6765925",
+            "numberOrder": null,
+            "content": "đáp án nhiễu",
+            "_id": "7bd87a9c5c4b577bd71503c5"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<p><strong style=\"color: rgb(33, 37, 41);\">Nhớ theo đoạn văn:</strong><span style=\"color: rgb(33, 37, 41);\">&nbsp;</span>Nam Cực được <strong>quản lý</strong> (in charge) bởi Hiệp ước quốc tế. <strong>Bước chân đầu tiên lên băng</strong> (first step on the ice) là trải nghiệm đáng nhớ cho mọi nhà thám hiểm. Đây là <strong>điểm tận cùng trái đất</strong> (end of the earth), nằm ở Nam Cực. Dưới lớp băng là <strong>địa hình ẩn giấu</strong> (hidden landscape) với núi, thung lũng và lõi băng. Đầu thế kỷ 20 là <strong>cuộc đua tới cực</strong> (race to the pole) giữa các nhà thám hiểm. <strong>Công nghệ</strong> hiện đại giúp đến Nam Cực <strong>dễ dàng hơn</strong> (less effort required). Và cuối cùng, giải thích <strong>vì sao nơi đây lạnh</strong> (why so cold) — do độ cao và vị trí địa lý.</p><p><strong>Mẹo nhớ Keyword:</strong>&nbsp;In charge → First step → End of the earth → Hidden landscape → Race to the pole → Less effort → So cold.</p><div style=\"font-family:inherit;line-height:1.65;margin-top:18px;border-top:2px dashed #d4d4d4;padding-top:16px;\"><p style=\"margin:0 0 10px;font-size:12px;color:#757F95;font-style:italic;\">Ghi chú: đây là dạng bài nối tiêu đề cho từng đoạn văn (matching headings). Tiêu đề đôi khi được diễn đạt khái quát/trừu tượng chứ không phải lúc nào cũng trùng nguyên văn từ khóa trong đoạn — cần đọc hiểu ý chính từng đoạn rồi loại trừ dần.</p><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — Frozen Antarctica</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 1:</strong> Lục địa này được quản lý bởi một hiệp ước quốc tế gọi là Hệ thống Hiệp ước Nam Cực, có hiệu lực từ năm 1961. Hiệp ước đảm bảo khu vực được dùng cho mục đích hòa bình và thúc đẩy hợp tác khoa học toàn cầu. Dù không quốc gia nào chính thức sở hữu, nhiều nước vẫn tuyên bố chủ quyền. Hiệp ước cấm hoạt động quân sự, khai thác tài nguyên và thử nghiệm hạt nhân.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 2:</strong> Đặt chân lên Nam Cực là sự kiện đáng nhớ cho mọi nhà thám hiểm. Hành trình thường bắt đầu từ Nam Mỹ, vượt qua eo biển Drake. Bước chân đầu tiên trên băng vừa phấn khích vừa đáng sợ. Du khách bị ấn tượng bởi khoảng trắng bao la, không khí lạnh buốt và cảnh đẹp ngoạn mục.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 3:</strong> Nằm quanh Nam Cực, lục địa này là điểm cực nam của hành tinh. Sự xa xôi hẻo lánh tạo nên vẻ bí ẩn, thu hút cả nhà thám hiểm lẫn nhà nghiên cứu. Điều kiện khắc nghiệt tạo cảm giác như một thế giới khác — biên giới cuối cùng của Trái Đất.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 4:</strong> Dưới các tảng băng khổng lồ là một cảnh quan ẩn giấu tiết lộ nhiều về lịch sử địa chất. Khu vực chứa khối băng lớn nhất thế giới, phủ khoảng 98% diện tích. Nhà khoa học phân tích lõi băng để tìm hiểu khí hậu và bầu khí quyển trong quá khứ.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 5:</strong> Cuộc theo đuổi điểm cực nam đầu thế kỷ 20 cuốn hút nhiều người. Các nhà thám hiểm như Shackleton và Amundsen thực hiện những hành trình nguy hiểm. Chuyến thám hiểm thành công của Amundsen năm 1911 là thành tựu lớn, trong khi câu chuyện kịch tính của Shackleton cho thấy rủi ro.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 6:</strong> Những tiến bộ công nghệ gần đây giúp đến vùng băng giá dễ dàng hơn trước. Tàu phá băng và máy bay hiện đại cho phép di chuyển an toàn và hiệu quả hơn. Điều này dẫn đến du lịch tăng vọt, nhưng cũng gây lo ngại về tác động môi trường.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">Đoạn 7:</strong> Nhiệt độ cực thấp ở đây chủ yếu do độ cao và vị trí địa lý. Nằm trên Nam Cực nên nhận rất ít ánh sáng mặt trời trực tiếp. Nhiệt độ trung bình có thể xuống dưới -60°C, mùa hè vẫn rất lạnh. Tính phản chiếu của băng càng làm tăng thêm cái lạnh.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích ghép tiêu đề từng đoạn</p><ol style=\"margin:0;padding-left:20px;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 1 → <span style=\"color:#116e63;\">\"Who is in charge\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"This continent is governed by an international agreement... This treaty ensures that the region is used for peaceful purposes\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn nói về hiệp ước quốc tế quản lý Nam Cực — ai phụ trách (in charge) lục địa này, cấm hoạt động quân sự, khai thác, chỉ dùng cho nghiên cứu.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 2 → <span style=\"color:#116e63;\">\"The first step on the ice\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"the first step on the ice is both exhilarating and intimidating... The sound of ice crunching beneath their feet\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn mô tả trải nghiệm lần đầu đặt chân (first step) lên Nam Cực — hành trình từ Nam Mỹ, cảm giác phấn khích và choáng ngợp.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 3 → <span style=\"color:#116e63;\">\"Where the end of the earth lies\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Antarctica marks the southernmost point on the planet... it feels like the last frontier on Earth\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn nói về vị trí Nam Cực — điểm cực nam (southernmost), biên giới cuối cùng (last frontier) của Trái Đất, tức là \"tận cùng thế giới\" (end of the earth).</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 4 → <span style=\"color:#116e63;\">\"Hidden landscape beneath\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Beneath the enormous ice sheets lies a concealed landscape... The ice hides a range of geological formations\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn nói về địa hình ẩn giấu (hidden/concealed landscape) dưới lớp băng — núi, thung lũng, lõi băng tiết lộ lịch sử địa chất.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 5 → <span style=\"color:#116e63;\">\"The race to the pole\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"The pursuit of the southernmost point in the early 20th century fascinated many people... perilous journeys to reach this milestone\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn kể về cuộc đua (race/pursuit) tới cực nam (pole) đầu thế kỷ 20 — Shackleton, Amundsen và những hành trình nguy hiểm.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 6 → <span style=\"color:#116e63;\">\"Less effort required\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"Recent advances in technology have made reaching this icy expanse easier than it once was\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn nói về công nghệ hiện đại (tàu phá băng, máy bay) giúp đến Nam Cực dễ dàng hơn — tức ít nỗ lực hơn (less effort) so với trước.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">Đoạn 7 → <span style=\"color:#116e63;\">\"Why it is so cold\"</span></div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"The extreme low temperatures in this region are caused primarily by its high elevation and geographic location\"</div><div style=\"font-size:13px;color:#4a5568;\">Đoạn giải thích nguyên nhân nhiệt độ cực thấp (why so cold) — do độ cao, vị trí Nam Cực, ít ánh sáng mặt trời, băng phản chiếu.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Who is in charge",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "27df416cc6a3f202663a2fab"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "The first step on the ice",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "2912dc566d14b287e863d037"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Where the end of the earth lies",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "238f07b9addabc3e1fa20e86"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Hidden landscape beneath",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "5106096fa17f3192c7b38d08"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "The race to the pole",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "80e66012ef821c66998dcb68"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Less effort required",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "4dba0680a22b5c520677ae6b"
+          },
+          {
+            "content": "aptis tien phong",
+            "correctAnswer": "Why it is so cold",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "ea0a545e84258b10b5aaace9"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "FOUR",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "f2020bdc142debf3dcdd25e7"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "6d02fc7bc1b22ffb85808786"
+    },
+    "createdAt": "2026-12-14T09:41:58.000+00:00",
+    "updatedAt": "2026-12-14T09:41:58.000+00:00",
     "__v": 0
   }
 ]
