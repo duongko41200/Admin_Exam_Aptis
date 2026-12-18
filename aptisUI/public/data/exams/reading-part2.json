@@ -3982,5 +3982,206 @@
     "createdAt": "2026-12-09T10:30:00.000Z",
     "updatedAt": "2026-12-09T10:30:00.000Z",
     "__v": 0
+  },
+  {
+    "_id": "cad8940cebf3e4c5d83a23e4",
+    "data": {
+      "title": "Main Road",
+      "timeToDo": 35,
+      "questions": {
+        "id": "87b18f44fa09b4f3250ba735",
+        "questionTitle": "Main Road",
+        "content": "<p><span style=\"color: rgb(33, 37, 41);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "file": null,
+        "answerList": [
+          {
+            "id": "bba37197dab51ad5bf81b57c",
+            "numberOrder": 4,
+            "content": "We therefore suggest putting up more road signs.",
+            "_id": "ceb8baa85cfc5c7a0ce60a1a"
+          },
+          {
+            "id": "7f281c026d1748772cdc267b",
+            "numberOrder": 1,
+            "content": "The road gets busy in summer when holidaymakers arrive.",
+            "_id": "bbbc0a24c8619b9c3c37e290"
+          },
+          {
+            "id": "f1dcfcbeac412376b64a2be6",
+            "numberOrder": 5,
+            "content": "Extra signs would help guide visitors into the town.",
+            "_id": "875f395bd6d047a44ec2f554"
+          },
+          {
+            "id": "ccc730022530543a3c61ef64",
+            "numberOrder": 3,
+            "content": "As a result, they can easily take a wrong turn and get lost.",
+            "_id": "19b7ce6d870f0100b83a0624"
+          },
+          {
+            "id": "c0c266a0ef7fd940c5a1db02",
+            "numberOrder": 2,
+            "content": "Many visitors are unfamiliar with the area and do not know the route.",
+            "_id": "80083852f8484cb63b2af304"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.6;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔢 Thứ tự đúng &amp; giải thích — Topic: Main Road</p><p style=\"margin:0 0 12px;font-size:12px;color:#757F95;font-style:italic;\">Đọc và dịch từng câu theo đúng thứ tự, chú ý các từ nối/đại từ (this, these, they, because, after, then, nowadays...) — đó chính là manh mối liên kết câu trước với câu sau.</p><ol style=\"margin:0;padding-left:0;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">1</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">The road gets busy in summer when holidaymakers arrive.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Con đường trở nên đông đúc vào mùa hè khi khách du lịch đến.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ Tiếp nối câu example về “traffic on the main road” — giải thích tại sao đường đông.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">2</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">Many visitors are unfamiliar with the area and do not know the route.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Nhiều du khách chưa quen khu vực và không biết đường.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ “Many visitors” nối với “holidaymakers” ở câu trước.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">3</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">As a result, they can easily take a wrong turn and get lost.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Vì vậy, họ dễ rẽ nhầm và bị lạc.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ “As a result” + “they” chỉ visitors ở câu 2 — hậu quả của việc không biết đường.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">4</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">We therefore suggest putting up more road signs.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Vì vậy chúng tôi đề xuất dựng thêm biển báo đường.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ “therefore” — kết luận/giải pháp từ vấn đề ở câu 3.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">5</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">Extra signs would help guide visitors into the town.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Biển báo bổ sung sẽ giúp dẫn du khách vào thị trấn.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ “Extra signs” nối với “more road signs” ở câu 4 — giải thích lợi ích.</div></li></ol></div>",
+        "subQuestion": [],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "Our local council has received complaints about traffic on the main road.",
+        "_id": "6566cd2c7be8222f551e9819"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "1546bade98b66dffb8709503"
+    },
+    "createdAt": "2026-12-18T10:29:22.414Z",
+    "updatedAt": "2026-12-18T10:29:22.414Z",
+    "__v": 0
+  },
+  {
+    "_id": "7d90ebc1ae77e38f2f60f9cd",
+    "data": {
+      "title": "Finding Hotels",
+      "timeToDo": 35,
+      "questions": {
+        "id": "1e23fd17798a1411a4eb14eb",
+        "questionTitle": "Finding Hotels",
+        "content": "<p><span style=\"color: rgb(33, 37, 41);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "file": null,
+        "answerList": [
+          {
+            "id": "460cc7c2912363975eb74061",
+            "numberOrder": 3,
+            "content": "From the rental shop, follow the signs and stay on the same road for about three kilometres, until you see two cafés.",
+            "_id": "9b5f7e719675fa4d136593a6"
+          },
+          {
+            "id": "de743be63279941bc653ca72",
+            "numberOrder": 5,
+            "content": "Once you have made that turn, keep going straight until you arrive at the entrance to the pale yellow building.",
+            "_id": "c35cb59ad13485c16c6b71ca"
+          },
+          {
+            "id": "a95f11990f4ab508ed75efcd",
+            "numberOrder": 2,
+            "content": "To reach that building, get off the bus at the final stop and pick up the motorbike you have rented.",
+            "_id": "80e053f3e71229939a37afb8"
+          },
+          {
+            "id": "9b1d640e19a6f6aeab6e2a63",
+            "numberOrder": 4,
+            "content": "When you get to those two cafés, turn left onto the road between them.",
+            "_id": "3b6468cc26ff133422fe2c9f"
+          },
+          {
+            "id": "e1e53d1c9e8cecb435e59cbb",
+            "numberOrder": 1,
+            "content": "You can recognise the hotel by its pale yellow walls and dark green shutters.",
+            "_id": "42b95511701f266a1f3b3191"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.6;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔢 Thứ tự đúng &amp; giải thích — Topic: Finding Hotels</p><p style=\"margin:0 0 12px;font-size:12px;color:#757F95;font-style:italic;\">Đọc và dịch từng câu theo đúng thứ tự, chú ý các từ nối/đại từ (this, these, they, because, after, then, nowadays...) — đó chính là manh mối liên kết câu trước với câu sau.</p><ol style=\"margin:0;padding-left:0;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">1</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">You can recognise the hotel by its pale yellow walls and dark green shutters.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Bạn nhận ra khách sạn nhờ tường vàng nhạt và cửa chớp xanh đậm.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ Mô tả đặc điểm khách sạn được nhắc ở câu example.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">2</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">To reach that building, get off the bus at the final stop and pick up the motorbike you have rented.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Để đến tòa nhà đó, xuống xe buýt ở trạm cuối và lấy xe máy đã thuê.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ “that building” chỉ khách sạn ở câu 1 — bắt đầu chỉ đường.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">3</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">From the rental shop, follow the signs and stay on the same road for about three kilometres, until you see two cafés.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Từ tiệm cho thuê, đi theo biển báo khoảng 3km cho đến khi thấy hai quán cà phê.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ “the rental shop” nối với việc thuê xe ở câu 2.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">4</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">When you get to those two cafés, turn left onto the road between them.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Khi đến hai quán cà phê đó, rẽ trái vào đường giữa chúng.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ “those two cafés” chỉ lại hai quán ở câu 3.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">5</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">Once you have made that turn, keep going straight until you arrive at the entrance to the pale yellow building.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Sau khi rẽ, đi thẳng cho đến khi đến lối vào tòa nhà vàng nhạt.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ “that turn” chỉ việc rẽ trái ở câu 4; “pale yellow building” quay lại mô tả khách sạn ở câu 1.</div></li></ol></div>",
+        "subQuestion": [],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "Below are the directions to the hotel where you will be staying.",
+        "_id": "a1fe28d92d782e52d85785e0"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "ccff21ab98edd7098303006f"
+    },
+    "createdAt": "2026-12-18T10:29:22.414Z",
+    "updatedAt": "2026-12-18T10:29:22.414Z",
+    "__v": 0
+  },
+  {
+    "_id": "cbb8582e79bf56b99d136ea2",
+    "data": {
+      "title": "Sandwich",
+      "timeToDo": 35,
+      "questions": {
+        "id": "d9a7989af81eb6007113e508",
+        "questionTitle": "Sandwich",
+        "content": "<p><span style=\"color: rgb(33, 37, 41);\">Put the sentences below in the right order. The first sentence is done for you.</span></p>",
+        "correctAnswer": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "file": null,
+        "answerList": [
+          {
+            "id": "dcc778b41e38d22195d1b524",
+            "numberOrder": 3,
+            "content": "Everyone will gather at the meeting spot.",
+            "_id": "e33fbb2bbe0eb28e2188c64e"
+          },
+          {
+            "id": "55ce2a29be44e65fbabc8589",
+            "numberOrder": 5,
+            "content": "After eating, everyone will feel more energized to carry on with the trip.",
+            "_id": "d693c2c4d85335fa5b268235"
+          },
+          {
+            "id": "6c783862bccd1d527bb2bd78",
+            "numberOrder": 1,
+            "content": "We will depart at 9 a.m. to begin our tour.",
+            "_id": "b80c640d93b6cb7dc83a1f5e"
+          },
+          {
+            "id": "2e54e961ae0f7eda6befd9a8",
+            "numberOrder": 4,
+            "content": "We will stop and have sandwiches together.",
+            "_id": "64d28d4a086215868af4320e"
+          },
+          {
+            "id": "b7c228afc7dce8c5fd2fff93",
+            "numberOrder": 2,
+            "content": "We will take 15 minutes to prepare for the journey.",
+            "_id": "e5747830f01484f02399b02e"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.6;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔢 Thứ tự đúng &amp; giải thích — Topic: Sandwich</p><p style=\"margin:0 0 12px;font-size:12px;color:#757F95;font-style:italic;\">Đọc và dịch từng câu theo đúng thứ tự, chú ý các từ nối/đại từ (this, these, they, because, after, then, nowadays...) — đó chính là manh mối liên kết câu trước với câu sau.</p><ol style=\"margin:0;padding-left:0;list-style:none;\"><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">1</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">We will depart at 9 a.m. to begin our tour.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Chúng tôi sẽ khởi hành lúc 9 giờ sáng để bắt đầu chuyến tham quan.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ Câu này nối tiếp câu mẫu, cho biết thời gian khởi hành cụ thể của chuyến đi.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">2</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">We will take 15 minutes to prepare for the journey.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Chúng tôi sẽ dành 15 phút để chuẩn bị cho chuyến đi.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ Sau khi biết giờ khởi hành, bước tiếp theo là chuẩn bị — logic thời gian liên tục.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">3</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">Everyone will gather at the meeting spot.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Mọi người sẽ tập trung tại điểm hẹn.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ Sau khi chuẩn bị xong, mọi người cần tập trung lại — \"Everyone\" chỉ cả nhóm.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">4</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">We will stop and have sandwiches together.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Chúng tôi sẽ dừng lại và ăn bánh sandwich cùng nhau.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ Trong chuyến đi sẽ có lúc nghỉ ăn — đây là hoạt động giữa chuyến.</div></li><li style=\"margin-bottom:14px;\"><div style=\"display:flex;gap:8px;align-items:baseline;\"><span style=\"flex-shrink:0;width:20px;height:20px;border-radius:50%;background:#116e63;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">5</span><div style=\"font-weight:600;color:#19232B;font-size:13.5px;\">After eating, everyone will feel more energized to carry on with the trip.</div></div><div style=\"margin:4px 0 4px 28px;color:#4a5568;font-size:13px;\">Sau khi ăn, mọi người sẽ cảm thấy có thêm năng lượng để tiếp tục chuyến đi.</div><div style=\"margin-left:28px;padding:6px 10px;background:#fff8e6;border-radius:8px;font-size:12.5px;color:#7a5b00;\">→ \"After eating\" liên kết trực tiếp với câu trước (ăn sandwich) — kết quả sau bữa ăn.</div></li></ol></div>",
+        "subQuestion": [],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "TWO",
+        "image": null,
+        "exampleSentence": "Our class is going on a field trip this weekend.",
+        "_id": "a4d2ac5cf80797a2305726d7"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "2a1e11b537fe94c5d7f3582d"
+    },
+    "createdAt": "2026-12-18T10:36:01.220Z",
+    "updatedAt": "2026-12-18T10:36:01.220Z",
+    "__v": 0
   }
 ]

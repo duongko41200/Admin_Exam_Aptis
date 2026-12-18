@@ -2854,5 +2854,124 @@
     "createdAt": "2026-12-15T08:22:29.169Z",
     "updatedAt": "2026-12-15T08:22:29.169Z",
     "__v": 0
+  },
+  {
+    "_id": "140876088d8da3a75ea337ce",
+    "data": {
+      "title": "A new restaurant in town",
+      "timeToDo": 35,
+      "questions": {
+        "id": "a685494a45253f006f15dfa8",
+        "questionTitle": "A new restaurant in town",
+        "content": "<p class=\"ql-align-justify\">Person A:</p><p class=\"ql-align-justify\">The chicken was among the finest I have tasted in this city for years, and the seafood my partner ordered was just as delicious; he kept sharing bites with me. I have already called to reserve a table for next Saturday, and this time I am bringing my mother and my brother. There were a few things I would change about the restaurant, but the kitchen is not one of them. For the food alone, I would return every month.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person B:</p><p class=\"ql-align-justify\">Somebody needs to turn the lights down. The ceiling is fitted with small spotlights and each one was turned up to maximum, which made the white tablecloths nearly painful to look at; I spent much of the dinner sitting with my back to the wall. The music, however, was just right: gentle jazz, never loud enough to disturb a conversation, and it made the room feel peaceful even when every table was taken.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person C:</p><p class=\"ql-align-justify\">Getting a table was the difficult part. I rang four times across two weeks and was told every time that nothing was available, and in the end I only secured a table because someone cancelled at the last minute. Once we were inside, I did not want to go. We had finished by half past nine and I would gladly have stayed another two hours, but another party was already waiting for our table.</p><p class=\"ql-align-justify\"><br></p><p class=\"ql-align-justify\">Person D:</p><p class=\"ql-align-justify\">I went expecting to pay a lot and I did not. Three courses and a bottle of wine for two guests came to less than I normally spend on a basic lunch in the town centre, and the portions were not small either. My cousin checked the receipt twice because he believed something had been missed. Whatever else people say about this restaurant, no one can call it expensive for what you receive.</p>",
+        "correctAnswer": "",
+        "file": null,
+        "answerList": [
+          {
+            "id": "913bb0bf773140661ef72d48",
+            "numberOrder": null,
+            "content": "Person A",
+            "_id": "74896cd1b3407ea3df71be08"
+          },
+          {
+            "id": "66a619c8ba8c2276df1b553e",
+            "numberOrder": null,
+            "content": "Person B",
+            "_id": "96bc1ab0554a68e6ca2adf92"
+          },
+          {
+            "id": "6a3a41875f2ed26eae14f607",
+            "numberOrder": null,
+            "content": "Person C",
+            "_id": "32877b92007c5e34422c1520"
+          },
+          {
+            "id": "217aaf9dd58d060ab6782e96",
+            "numberOrder": null,
+            "content": "Person D",
+            "_id": "e5b759d39d32f909919310ff"
+          }
+        ],
+        "subQuestionAnswerList": [],
+        "suggestion": "<div style=\"font-family:inherit;line-height:1.65;\"><div style=\"background:#f0f9f8;border-left:3px solid #116e63;border-radius:8px;padding:14px 16px;margin-bottom:16px;\"><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">📖 Dịch đoạn văn — A new restaurant in town</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">A:</strong> Gà là món ngon nhất tôi được ăn ở thành phố này nhiều năm nay, và hải sản chồng tôi gọi cũng ngon không kém; anh ấy liên tục chia sẻ cho tôi. Tôi đã gọi đặt bàn cho thứ Bảy tới, lần này mang theo mẹ và anh trai. Có vài thứ tôi muốn thay đổi ở nhà hàng, nhưng bếp thì không. Chỉ riêng đồ ăn thôi, tôi sẽ quay lại mỗi tháng.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">B:</strong> Cần ai đó giảm đèn xuống. Trần nhà gắn đầy đèn chiếu nhỏ và tất cả đều bật hết cỡ, khiến khăn trải bàn trắng gần như chói mắt; tôi ngồi quay lưng vào tường suốt bữa ăn. Tuy nhiên nhạc thì rất tuyệt: jazz nhẹ nhàng, không bao giờ quá to để làm phiền cuộc trò chuyện, và tạo cảm giác yên bình dù mọi bàn đều kín chỗ.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">C:</strong> Đặt bàn là phần khó nhất. Tôi gọi 4 lần trong 2 tuần và lần nào cũng được báo hết chỗ, cuối cùng chỉ có bàn vì ai đó hủy phút chót. Vào rồi thì không muốn về. Chúng tôi ăn xong lúc 9 rưỡi và tôi sẵn lòng ngồi thêm 2 tiếng nữa, nhưng nhóm khác đang chờ bàn.</p><p style=\"margin:0 0 8px;\"><strong style=\"color:#19232B;\">D:</strong> Tôi đến nghĩ sẽ tốn kém lắm nhưng không. Ba món và một chai rượu cho hai người còn rẻ hơn bữa trưa bình thường ở trung tâm, và khẩu phần cũng không nhỏ. Anh họ tôi kiểm tra hóa đơn hai lần vì nghĩ thiếu món. Dù người ta nói gì về nhà hàng này, không ai có thể gọi nó là đắt so với những gì nhận được.</p></div><div><p style=\"margin:0 0 10px;font-weight:700;color:#116e63;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;\">🔍 Phân tích từng câu hỏi</p><ol style=\"margin:0;padding-left:20px;\"><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">1. Ai nghĩ rằng phòng quá sáng?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"the white tablecloths nearly painful to look at\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B nói đèn trần bật hết cỡ khiến khăn trải bàn chói mắt.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">2. Ai thấy khó đặt chỗ?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I rang four times across two weeks and was told every time that nothing was available\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C gọi 4 lần trong 2 tuần đều hết chỗ, cuối cùng chỉ có bàn vì người khác hủy.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">3. Ai muốn quay lại đó lần nữa?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I have already called to reserve a table for next Saturday... I would return every month\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A đã đặt bàn cho tuần tới và sẵn sàng quay lại mỗi tháng.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">4. Ai thấy giá cả hợp lý?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"no one can call it expensive for what you receive\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person D</strong> — D nói 3 món + rượu cho 2 người còn rẻ hơn bữa trưa bình thường.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">5. Ai thích nhạc?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"The music, however, was just right: gentle jazz\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person B</strong> — B khen nhạc jazz nhẹ nhàng, tạo cảm giác yên bình.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">6. Ai thích đồ ăn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"The chicken was among the finest I have tasted in this city for years\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person A</strong> — A khen gà ngon nhất nhiều năm, hải sản cũng tuyệt.</div></li><li style=\"margin-bottom:14px;\"><div style=\"font-weight:600;color:#19232B;\">7. Ai muốn ở lại lâu hơn?</div><div style=\"margin:6px 0;padding:8px 12px;background:#fff8e6;border-radius:8px;font-style:italic;color:#7a5b00;font-size:13px;\">\"I would gladly have stayed another two hours\"</div><div style=\"font-size:13px;color:#4a5568;\">→ Đáp án: <strong style=\"color:#116e63;\">Person C</strong> — C muốn ngồi thêm 2 tiếng nhưng nhóm khác đang chờ bàn.</div></li></ol></div></div>",
+        "subQuestion": [
+          {
+            "content": "Who thought the room was too bright?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "71ac52fa33eaf7ef560fcd00"
+          },
+          {
+            "content": "Who found it difficult to make a reservation?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "9d08f80593a2ba3625d749b3"
+          },
+          {
+            "content": "Who would like to go there again?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "cb99ca753e1f320958546bba"
+          },
+          {
+            "content": "Who found the prices reasonable?",
+            "correctAnswer": "Person D",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "574f6a603b91c42861d57e6f"
+          },
+          {
+            "content": "Who enjoyed the music?",
+            "correctAnswer": "Person B",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "0ce0c58aa5e0e2cfbbfcc6d6"
+          },
+          {
+            "content": "Who enjoyed the food?",
+            "correctAnswer": "Person A",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "ec213c842c4102b3f4bb7fb2"
+          },
+          {
+            "content": "Who wanted to stay longer?",
+            "correctAnswer": "Person C",
+            "file": null,
+            "answerList": null,
+            "image": null,
+            "suggestion": null,
+            "_id": "ae4a5e233cad8f3086c58263"
+          }
+        ],
+        "questionType": "READING",
+        "isExample": false,
+        "questionPart": "THREE",
+        "image": null,
+        "exampleSentence": null,
+        "_id": "23b2fe3389ccf317e0be693e"
+      },
+      "skill": "READING",
+      "description": null,
+      "id": "a9f19b4fe6c6f860395f3ad5"
+    },
+    "createdAt": "2026-12-18T09:59:33.762Z",
+    "updatedAt": "2026-12-18T09:59:33.762Z",
+    "__v": 0
   }
 ]
